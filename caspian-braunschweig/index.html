@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <!-- premium-editorial-v3 -->
+<!-- outstanding-v4 -->
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Caspian — Persisches Restaurant und Catering — Demo-Entwurf</title><meta name="description" content="Demo-Entwurf für Caspian — Persisches Restaurant und Catering. 4,9 Sterne bei 217 Google-Bewertungen.">
 <style>:root{--cream:#fbf3e2;--ink:#1d2b2e;--dark:#0b3238;--primary:#0e4a52;--accent:#b7791f;--accent2:#e0a32e;--line:#e5d5b5}
@@ -67,9 +68,26 @@ details{border-top:1px solid rgba(255,255,255,.22);padding:20px 0}summary{cursor
 .sticky .a{background:var(--dark);color:#fff}.sticky .b{background:#fff;border:2px solid var(--dark)}.sticky .w{background:#1faa55;color:#fff}
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}.reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+.value-panel{background:var(--dark);color:#f7eeda;border-radius:34px;padding:clamp(34px,6vw,64px);position:relative;overflow:hidden}
+.value-panel:before{content:"";position:absolute;inset:auto -90px -130px auto;width:340px;height:340px;border-radius:50%;background:var(--accent2);opacity:.18}
+.value-panel .kicker{color:var(--accent2)}
+.value-panel h2{color:#fff;max-width:820px}.value-panel h2 em{color:var(--accent2)}
+.value-lead{font-size:18px;line-height:1.65;color:#efe3cb;max-width:760px;position:relative;z-index:1}
+.value-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:36px;position:relative;z-index:1}
+.value-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:26px;transition:transform .25s ease,background .25s ease}
+.value-card:hover{transform:translateY(-5px);background:rgba(255,255,255,.12)}
+.value-card .num{font:700 12px Arial;letter-spacing:.24em;color:var(--accent2)}
+.value-card h3{font-size:23px;line-height:1.2;margin:12px 0 10px;color:#fff}
+.value-card p{font:15px/1.65 Arial;color:#e9dcbf}
+.value-cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:34px;position:relative;z-index:1}
+.value-cta .btn{background:var(--accent2);color:var(--dark)}
+.value-cta .ghost{border:1px solid rgba(255,255,255,.45);color:#fff;background:transparent}
+.value-rating{font:700 14px Arial;color:#fff}
+.credit{margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18);font:13px/1.8 Arial;color:#cbbd9f}
+.credit a{color:var(--accent2);font-weight:700}
 </style></head><body>
 <div class="demo">Demo-Entwurf — nicht die offizielle Website</div>
-<nav><a class="logo" href="#top">Caspian<em>.</em></a><div class="links"><a href="#speisekarte">Speisekarte</a><a href="#ueber-uns">Über uns</a><a href="#bewertungen">Bewertungen</a><a href="#kontakt">Kontakt</a></div><a class="call" href="tel:+4953112882410">☎ +49 531 12882410</a></nav>
+<nav><a class="logo" href="#top">Caspian<em>.</em></a><div class="links"><a href="#speisekarte">Speisekarte</a><a href="#ueber-uns">Über uns</a><a href="#bewertungen">Bewertungen</a><a href="#ihre-website">Ihre Website</a><a href="#kontakt">Kontakt</a></div><a class="call" href="tel:+4953112882410">☎ +49 531 12882410</a></nav>
 <header class="hero" id="top"><div><p class="eyebrow">Persische Küche · Braunschweig</p><h1>Familiensache aus <em>Mazandaran</em></h1><p class="sub">Traditionelle persische Küche, Grill und Catering — familiengeführt, mit Wurzeln in Mazandaran am Kaspischen Meer. Empfohlen von Restaurant Guru 2026.</p>
 <div><span class="pill"><span class="stars">★★★★★</span> 4,9 · 217 Google-Bewertungen</span><span class="openbadge" id="openBadge">Öffnungszeiten prüfen …</span></div>
 <div class="ctas"><a class="btn dark" href="tel:+4953112882410">Anrufen</a><a class="btn outline" href="https://www.google.com/maps/search/?api=1&query=Salzdahlumer+Straße+193A,+38126+Braunschweig" target="_blank" rel="noopener">Route planen</a></div></div>
@@ -93,8 +111,9 @@ details{border-top:1px solid rgba(255,255,255,.22);padding:20px 0}summary{cursor
 <label for="a">Anliegen</label><select id="a" name="Anliegen"><option>Reservierung</option><option>Feier / Catering</option><option>Sonstige Anfrage</option></select>
 <label for="msg">Nachricht</label><textarea id="msg" name="Nachricht" rows="4" placeholder="Datum, Uhrzeit, Personen …"></textarea>
 <button class="btn dark submit" type="submit">Per E-Mail anfragen</button><p style="margin-top:12px;color:#655b4c;font-size:14px">Öffnet Ihr E-Mail-Programm an caspianrestaurantbs@gmail.com.</p></form></div></section>
+<section id="ihre-website"><div class="value-panel"><p class="kicker">Der Wert für Ihr Haus</p><h2>Eine Website, die für Caspian <em>arbeitet</em></h2><p class="value-lead">Persische Küche und Catering verdienen mehr als einen Eintrag im Verzeichnis: Diese Seite macht aus Suchenden in Braunschweig Gäste — und aus Gästen Anfragen für Tisch und Feier.</p><div class="value-grid"><article class="value-card"><p class="num">01</p><h3>In Braunschweig gefunden werden</h3><p>Wer in Braunschweig persisch essen oder Catering sucht, landet auf einer Seite mit Ihrem Namen, Ihrer Küche und Ihrem Ort — statt bei der Konkurrenz.</p></article><article class="value-card"><p class="num">02</p><h3>Speisekarte & Zeiten immer aktuell</h3><p>[Speisekarte], [Preise] und [Öffnungszeiten] stehen an einem Ort und lassen sich jederzeit anpassen — keine veralteten Angaben mehr.</p></article><article class="value-card"><p class="num">03</p><h3>Ein Tipp: Anrufen oder Route</h3><p>Telefonnummer und Anfahrt zur Salzdahlumer Straße sind auf dem Handy sofort griffbereit — ohne Suchen, ohne Umwege.</p></article><article class="value-card"><p class="num">04</p><h3>Reservierung & Catering-Anfragen</h3><p>Tisch, Feier oder Catering: Das Anfrageformular sammelt Name, Telefon und Anliegen und sendet es direkt an Ihre E-Mail.</p></article><article class="value-card"><p class="num">05</p><h3>Vertrauen, das man sieht</h3><p>4,9 Sterne bei 217 Google-Bewertungen stehen prominent bei den Kontakt-Buttons — Ihr stärkstes Argument, genau dort, wo Gäste entscheiden.</p></article><article class="value-card"><p class="num">06</p><h3>Schnell auf jedem Handy</h3><p>Mobil zuerst gebaut und leichtgewichtig: Die Seite lädt zügig und führt Besucher in wenigen Sekunden vom ersten Blick zum Anruf.</p></article></div><div class="value-cta"><a class="btn" href="tel:+4953112882410">☎ Jetzt anrufen</a><a class="btn ghost" href="#kontakt">Anfrage senden</a><span class="value-rating">★ 4,9 · 217 Google-Bewertungen</span></div></div></section>
 <footer><div class="inner"><p class="kicker">Häufige Fragen</p><h2>Gut zu <em>wissen</em></h2><details><summary>Gibt es halal und glutenfreie Optionen?</summary><p>Ja — halal und glutenfreie Optionen sind für das Caspian verzeichnet. Fragen Sie bei der Reservierung gern nach Details.</p></details><details><summary>Gibt es vegane Gerichte?</summary><p>Ja, u. a. Adam Polo, Salad Shirazi, Mirza Ghazemi und Torshi Makhloot sind verzeichnet.</p></details><details><summary>Bieten Sie Catering an?</summary><p>Ja — Catering und private Veranstaltungen sind möglich. [Details bitte bestätigen]</p></details><details><summary>Wie kann ich reservieren?</summary><p>Am einfachsten per Telefon unter +49 531 12882410.</p></details>
-<p class="legal"><strong>Demo-Entwurf — nicht die offizielle Website.</strong> Alle Angaben aus öffentlichen Verzeichnissen, vor Veröffentlichung mit dem Inhaber zu bestätigen.<br>Caspian — Persisches Restaurant und Catering · Salzdahlumer Straße 193A, 38126 Braunschweig · +49 531 12882410<br>[Impressum] · [Datenschutz] · [Speisekarte] · [Fotos] · [Öffnungszeiten]</p></div></footer>
+<details><summary>Wann ist geöffnet — und wo finde ich das Caspian?</summary><p>Salzdahlumer Straße 193A, 38126 Braunschweig. [Öffnungszeiten bitte bestätigen] [Parkmöglichkeiten in der Nähe bitte bestätigen]</p></details><p class="legal"><strong>Demo-Entwurf — nicht die offizielle Website.</strong> Alle Angaben aus öffentlichen Verzeichnissen, vor Veröffentlichung mit dem Inhaber zu bestätigen.<br>Caspian — Persisches Restaurant und Catering · Salzdahlumer Straße 193A, 38126 Braunschweig · +49 531 12882410<br>[Impressum] · [Datenschutz] · [Speisekarte] · [Fotos] · [Öffnungszeiten]</p><p class="credit">Entwurf erstellt von Iyanu David Digital Revenue System · <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/" target="_blank" rel="noopener">iyanudavidstandardteckhome.github.io/Revenue-System</a></p></div></footer>
 <div class="sticky"><a class="a" href="tel:+4953112882410">☎ Anrufen</a><a class="b" href="https://www.google.com/maps/search/?api=1&query=Salzdahlumer+Straße+193A,+38126+Braunschweig" target="_blank" rel="noopener">Route</a></div>
 <script>
 var SCHED=[[[12, 0, 22, 0]], [[16, 30, 22, 0]], [[16, 30, 22, 0]], [[16, 30, 22, 0]], [[16, 30, 22, 0]], [[12, 0, 22, 0]], [[12, 0, 22, 0]]];

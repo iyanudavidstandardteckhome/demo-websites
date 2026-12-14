@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<!-- outstanding-v4 -->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alep Salon — Coiffeur homme &amp; enfant à Biel/Bienne | Rue de Morat 10</title>
+<meta name="description" content="Alep Salon à Biel/Bienne : coupes homme et enfant précises, travail majoritairement aux ciseaux, barbe soignée. Note Google 5,0 sur 643 avis. Rue de Morat 10, 2502 Biel/Bienne.">
+<style>
+:root{--cream:#f7f1e5;--paper:#fffaf0;--teal:#0d3b34;--teal2:#14534a;--brass:#c49a3f;--ink:#1d2422;--muted:#5c665f;--line:#e3d7bd}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--ink);line-height:1.6}
+a{color:inherit}
+.demo-bar{background:var(--brass);color:#231a05;text-align:center;font-family:Arial,sans-serif;font-size:.82rem;font-weight:700;letter-spacing:.04em;padding:.55rem 1rem}
+nav{position:sticky;top:0;z-index:50;background:rgba(247,241,229,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:.9rem 5vw}
+.logo{font-size:1.45rem;letter-spacing:.14em;font-weight:700;color:var(--teal)}
+.logo em{color:var(--brass);font-style:italic}
+.nav-links{font-family:Arial,sans-serif;font-size:.85rem;display:flex;gap:1.4rem}
+.nav-links a{text-decoration:none}
+.btn{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;font-family:Arial,sans-serif;font-weight:700;padding:.85rem 1.5rem;border-radius:999px;transition:.25s}
+.btn:hover{background:var(--teal2);transform:translateY(-2px)}
+.btn.gold{background:var(--brass);color:#231a05}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center;padding:4.5rem 5vw 3.5rem;max-width:1280px;margin:auto}
+.eyebrow{font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:.28em;font-size:.72rem;color:var(--brass);font-weight:700}
+h1{font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.05;color:var(--teal);margin:.7rem 0}
+h1 em{color:var(--brass)}
+.lead{font-size:1.15rem;color:var(--muted);max-width:34rem}
+.rating{display:inline-flex;gap:.6rem;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:.55rem 1.1rem;margin:1.4rem 0;font-family:Arial,sans-serif;font-weight:700}
+.stars{color:var(--brass);letter-spacing:.15em}
+.hero-cta{display:flex;gap:1rem;flex-wrap:wrap}
+.panel{position:relative;background:linear-gradient(150deg,var(--teal),#082620);border-radius:28px;min-height:440px;color:#f3ead2;padding:2.4rem;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.panel:before{content:"✂";position:absolute;font-size:17rem;right:-2rem;top:-4rem;opacity:.14;transform:rotate(-18deg)}
+.panel h2{font-size:2rem;line-height:1.15}
+.panel p{color:#d8cfae}
+.badge{position:absolute;top:1.6rem;left:1.6rem;background:var(--brass);color:#231a05;font-family:Arial,sans-serif;font-weight:800;border-radius:50%;width:104px;height:104px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:.78rem;transform:rotate(-10deg);padding:.6rem}
+.marquee{background:var(--teal);color:#e9dcb8;overflow:hidden;white-space:nowrap;padding:.8rem 0;font-family:Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;font-size:.8rem}
+.marquee span{display:inline-block;animation:scroll 26s linear infinite}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:4rem 5vw;max-width:1280px;margin:auto}
+h2.title{font-size:clamp(2rem,4vw,3rem);color:var(--teal);margin:.5rem 0 1rem}
+h2.title em{color:var(--brass)}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.feat{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:1.5rem;transition:.25s}
+.feat:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(13,59,52,.12)}
+.feat b{color:var(--brass);font-family:Arial,sans-serif}
+.feat h3{color:var(--teal);margin:.4rem 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.path{border-radius:24px;padding:2.2rem}
+.path.a{background:var(--teal);color:#f3ead2}
+.path.b{background:var(--paper);border:1px solid var(--line)}
+.path h3{font-size:1.7rem;margin-bottom:.6rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(13,59,52,.14)}
+.card .art{height:150px;display:flex;align-items:center;justify-content:center;font-size:3.4rem;color:#fff}
+.card .body{padding:1.4rem}
+.tag{font-family:Arial,sans-serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);font-weight:700}
+.price{font-size:1.35rem;color:var(--teal);font-weight:700;margin:.5rem 0 1rem}
+.darkband{background:var(--teal);color:#f3ead2;border-radius:28px;padding:3rem;text-align:center}
+.darkband h2{font-size:clamp(1.9rem,4vw,3rem)}
+.darkband em{color:var(--brass)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.step{background:var(--paper);border-top:4px solid var(--brass);border-radius:16px;padding:1.6rem}
+.step b{font-size:2.2rem;color:var(--brass)}
+.value{background:#efe5cf;border-radius:28px}
+footer{background:#082620;color:#d8cfae;padding:3.5rem 5vw 7rem}
+footer .cols{max-width:1280px;margin:auto;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:2.5rem}
+footer h3{color:#fff;margin-bottom:.8rem}
+details{border-bottom:1px solid #1d4a41;padding:.8rem 0}
+summary{cursor:pointer;color:#fff}
+.credit{max-width:1280px;margin:2.5rem auto 0;border-top:1px solid #1d4a41;padding-top:1.2rem;font-family:Arial,sans-serif;font-size:.85rem}
+.credit a{color:var(--brass)}
+.stickybar{position:fixed;bottom:0;left:0;right:0;z-index:60;background:rgba(8,38,32,.96);display:flex;gap:.7rem;padding:.7rem 1rem}
+.stickybar a{flex:1;text-align:center;text-decoration:none;font-family:Arial,sans-serif;font-weight:700;padding:.85rem;border-radius:999px;background:var(--brass);color:#231a05}
+.stickybar a.alt{background:transparent;color:#fff;border:1px solid #3d6b60}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s}
+.reveal.on{opacity:1;transform:none}
+.ph{font-family:Arial,sans-serif;font-size:.8rem;color:var(--muted)}
+@media(max-width:860px){.hero,.two{grid-template-columns:1fr}.strip,.cards,.steps{grid-template-columns:1fr 1fr}footer .cols{grid-template-columns:1fr}.nav-links{display:none}}
+@media(max-width:560px){.strip,.cards,.steps{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="demo-bar">Maquette de démonstration — ce n'est pas le site officiel d'Alep Salon</div>
+<nav>
+  <div class="logo">ALEP <em>Salon</em></div>
+  <div class="nav-links"><a href="#services">Prestations</a><a href="#salon">Le salon</a><a href="#ihre-website">Votre site web</a><a href="#contact">Contact</a></div>
+  <a class="btn" href="tel:+41766124333">Appeler</a>
+</nav>
+
+<header class="hero">
+  <div>
+    <p class="eyebrow">Coiffeur homme &amp; enfant · Biel/Bienne</p>
+    <h1>La coupe précise, <em>aux ciseaux,</em> au cœur de Bienne.</h1>
+    <p class="lead">Chez Alep Salon, le style masculin est mis en valeur par des coupes précises et soignées — un travail majoritairement aux ciseaux (70&nbsp;%) pour un résultat naturel et personnalisé.</p>
+    <div class="rating"><span class="stars">★★★★★</span> 5,0 sur Google · 643 avis</div>
+    <div class="hero-cta">
+      <a class="btn gold" href="tel:+41766124333">Réserver par téléphone</a>
+      <a class="btn" href="#services">Voir les prestations</a>
+    </div>
+  </div>
+  <div class="panel">
+    <div class="badge">5,0 ★<br>643 avis Google</div>
+    <h2>Rue de Morat 10<br>2502 Biel/Bienne</h2>
+    <p>Hommes et enfants · Coupes, fades et barbe · [Photo du salon à ajouter par le propriétaire]</p>
+  </div>
+</header>
+
+<div class="marquee"><span>Coupe homme ✂ Coupe enfant ✂ Barbe ✂ Taper fade ✂ Burst fade ✂ Modern mullet ✂ Travail aux ciseaux ✂&nbsp;</span><span>Coupe homme ✂ Coupe enfant ✂ Barbe ✂ Taper fade ✂ Burst fade ✂ Modern mullet ✂ Travail aux ciseaux ✂&nbsp;</span></div>
+
+<section class="reveal">
+  <p class="eyebrow">Pourquoi Alep Salon</p>
+  <h2 class="title">Quatre raisons de <em>pousser la porte</em></h2>
+  <div class="strip">
+    <div class="feat"><b>01</b><h3>Précision aux ciseaux</h3><p>Un travail majoritairement aux ciseaux (70&nbsp;%) pour un résultat naturel, adapté à chaque tête.</p></div>
+    <div class="feat"><b>02</b><h3>Hommes &amp; enfants</h3><p>Spécialisé dans les coiffures pour hommes et enfants, du classique au fade moderne.</p></div>
+    <div class="feat"><b>03</b><h3>Réputation prouvée</h3><p>5,0 sur Google avec 643 avis — une confiance construite client après client à Bienne.</p></div>
+    <div class="feat"><b>04</b><h3>Au centre-ville</h3><p>Rue de Morat 10, à deux pas du centre de Biel/Bienne. Un appel suffit pour réserver.</p></div>
+  </div>
+</section>
+
+<section class="reveal" id="salon">
+  <div class="two">
+    <div class="path a"><p class="eyebrow">Pour les hommes</p><h3>Net, précis, sans effort</h3><p>Coupe, dégradé ou coupe + barbe : repartez avec une ligne propre qui tient entre deux rendez-vous.</p><br><a class="btn gold" href="tel:+41766124333">Prendre rendez-vous</a></div>
+    <div class="path b"><p class="eyebrow">Pour les enfants</p><h3>Une première coupe en confiance</h3><p>Des coupes enfant soignées, dans une ambiance calme — parce qu'un enfant détendu, c'est une coupe réussie.</p><br><a class="btn" href="tel:+41766124333">Appeler le salon</a></div>
+  </div>
+</section>
+
+<section class="reveal" id="services">
+  <p class="eyebrow">Prestations &amp; tarifs</p>
+  <h2 class="title">Des prix clairs, <em>sans surprise</em></h2>
+  <div class="cards">
+    <article class="card"><div class="art" style="background:linear-gradient(140deg,#14534a,#0d3b34)">✂</div><div class="body"><p class="tag">Coupe</p><h3>Coupe homme / enfant</h3><p>Coupe précise aux ciseaux, finition soignée.</p><p class="price">dès CHF 35.–</p><a class="btn" href="tel:+41766124333">Réserver</a></div></article>
+    <article class="card"><div class="art" style="background:linear-gradient(140deg,#c49a3f,#9a742a)">♛</div><div class="body"><p class="tag">Le complet</p><h3>Coupe + Barbe</h3><p>La coupe et la barbe taillée dans le même rendez-vous.</p><p class="price">dès CHF 45.–</p><a class="btn" href="tel:+41766124333">Réserver</a></div></article>
+    <article class="card"><div class="art" style="background:linear-gradient(140deg,#2b2b26,#111)">✦</div><div class="body"><p class="tag">Barbe</p><h3>Taille de barbe</h3><p>Contours nets et barbe structurée, à l'ancienne ou moderne.</p><p class="price">dès CHF 27.–</p><a class="btn" href="tel:+41766124333">Réserver</a></div></article>
+  </div>
+  <p class="ph" style="margin-top:1rem">Tarifs « dès » publiés par le salon. [Autres prestations et tarifs à confirmer par le propriétaire]</p>
+</section>
+
+<section class="reveal">
+  <div class="darkband">
+    <p class="eyebrow">643 avis · 5,0 sur Google</p>
+    <h2>Le salon que Bienne <em>recommande</em> déjà.</h2>
+    <p>Merci d'arriver 10 minutes avant votre rendez-vous.</p><br>
+    <a class="btn gold" href="tel:+41766124333">+41 76 612 43 33</a>
+  </div>
+</section>
+
+<section class="reveal">
+  <p class="eyebrow">Simple comme bonjour</p>
+  <h2 class="title">Votre rendez-vous en <em>3 étapes</em></h2>
+  <div class="steps">
+    <div class="step"><b>1</b><h3>Appelez</h3><p>Un appel au +41 76 612 43 33 pour choisir votre moment.</p></div>
+    <div class="step"><b>2</b><h3>Venez</h3><p>Rue de Morat 10, 2502 Biel/Bienne — arrivez 10 minutes en avance.</p></div>
+    <div class="step"><b>3</b><h3>Repartez net</h3><p>Une coupe précise, pensée pour durer jusqu'au prochain passage.</p></div>
+  </div>
+</section>
+
+<section class="reveal value" id="ihre-website">
+  <p class="eyebrow">Pour le propriétaire</p>
+  <h2 class="title">Un site web qui <em>travaille pour Alep Salon</em></h2>
+  <div class="cards">
+    <div class="feat"><b>01</b><h3>Trouvé sur Google à Bienne</h3><p>« Coiffeur homme Bienne » : votre salon apparaît avec adresse, horaires et avis — pas seulement sur les plateformes de réservation.</p></div>
+    <div class="feat"><b>02</b><h3>643 avis mis en avant</h3><p>Votre note de 5,0 devient votre meilleur argument, visible dès la première seconde, près de chaque bouton d'appel.</p></div>
+    <div class="feat"><b>03</b><h3>Appel &amp; itinéraire en un geste</h3><p>Sur mobile, un client appelle ou lance l'itinéraire vers la Rue de Morat en un seul toucher.</p></div>
+    <div class="feat"><b>04</b><h3>Tarifs toujours à jour</h3><p>Coupe dès CHF 35.–, coupe + barbe dès CHF 45.– : vos prix, vos règles, modifiables à tout moment.</p></div>
+    <div class="feat"><b>05</b><h3>Moins d'appels, plus de rendez-vous</h3><p>Horaires, prestations et réponses fréquentes en ligne : le téléphone sonne pour réserver, pas pour se renseigner.</p></div>
+    <div class="feat"><b>06</b><h3>Rapide, mobile, bilingue possible</h3><p>Une page légère qui charge vite, pensée pour le téléphone — et déclinable en français et en allemand pour Bienne.</p></div>
+  </div>
+</section>
+
+<section class="reveal" id="contact">
+  <p class="eyebrow">Contact &amp; horaires</p>
+  <h2 class="title">Passez nous <em>voir</em></h2>
+  <div class="two">
+    <div class="path b">
+      <h3>Alep Salon Sàrl</h3>
+      <p>Rue de Morat 10 / Murtenstrasse 10<br>2502 Biel/Bienne<br>
+      Tél. : <a href="tel:+41766124333">+41 76 612 43 33</a><br>
+      E-mail : <a href="mailto:alep.salon@gmail.com">alep.salon@gmail.com</a></p>
+      <br><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Alep+Salon+Rue+de+Morat+10+2502+Biel%2FBienne">Itinéraire</a>
+    </div>
+    <div class="path b">
+      <h3>Horaires</h3>
+      <p>Lundi : 09h00 – 18h00<br>Mardi – Samedi : 09h00 – 19h00<br>Dimanche : fermé</p>
+      <p class="ph">[Horaires à confirmer par le propriétaire avant mise en ligne]</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="cols">
+    <div>
+      <h3>ALEP Salon</h3>
+      <p>Coiffeur homme &amp; enfant à Biel/Bienne.<br>Rue de Morat 10, 2502 Biel/Bienne<br>+41 76 612 43 33</p>
+    </div>
+    <div>
+      <h3>Questions fréquentes</h3>
+      <details><summary>Faut-il réserver ?</summary><p>La réservation par téléphone est recommandée. Merci d'arriver 10 minutes avant votre rendez-vous.</p></details>
+      <details><summary>Quels sont les tarifs ?</summary><p>Coupe dès CHF 35.–, coupe + barbe dès CHF 45.–, barbe dès CHF 27.–.</p></details>
+      <details><summary>Où se garer ?</summary><p>[Stationnement à préciser par le propriétaire]</p></details>
+      <details><summary>Quels moyens de paiement ?</summary><p>[Moyens de paiement à préciser par le propriétaire]</p></details>
+    </div>
+    <div>
+      <h3>Navigation</h3>
+      <p><a href="#services">Prestations</a><br><a href="#salon">Le salon</a><br><a href="#ihre-website">Votre site web</a><br><a href="#contact">Contact</a></p>
+    </div>
+  </div>
+  <p class="credit">Maquette créée par Iyanu David Digital Revenue System — <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/">voir le portfolio</a>. Mise en ligne : nom de domaine, Google Search Console et statistiques à configurer pour le site officiel.</p>
+</footer>
+
+<div class="stickybar">
+  <a href="tel:+41766124333">Appeler le salon</a>
+  <a class="alt" href="https://www.google.com/maps/search/?api=1&amp;query=Alep+Salon+Rue+de+Morat+10+2502+Biel%2FBienne">Itinéraire</a>
+</div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

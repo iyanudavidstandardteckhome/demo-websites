@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<!-- outstanding-v4 -->
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BARBERKAAN — Barbershop in Solothurn | Löwengasse 3</title>
+<meta name="description" content="BARBERKAAN in Solothurn: Präzisions-Haarschnitte, Bartpflege und Dauerwelle von Kaan Kandemir, gelernter Friseur mit Spezialisierung aufs Barbering. Google 5,0 aus 56 Bewertungen. Löwengasse 3, 4500 Solothurn.">
+<style>
+:root{--bg:#141210;--panel:#1e1a16;--cream:#f2ead9;--copper:#c97b3d;--copper2:#e09a55;--muted:#b8ab94;--line:#38302a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--cream);line-height:1.65}
+a{color:inherit}
+.demo-bar{background:var(--copper);color:#1c1206;text-align:center;font-size:.82rem;font-weight:800;letter-spacing:.05em;padding:.55rem 1rem}
+nav{position:sticky;top:0;z-index:50;background:rgba(20,18,16,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:1rem 5vw}
+.logo{font-size:1.35rem;font-weight:900;letter-spacing:.22em}
+.logo span{color:var(--copper)}
+.nav-links{display:flex;gap:1.6rem;font-size:.85rem;text-transform:uppercase;letter-spacing:.12em}
+.nav-links a{text-decoration:none;color:var(--muted)}
+.nav-links a:hover{color:var(--cream)}
+.btn{display:inline-block;background:var(--copper);color:#1c1206;text-decoration:none;font-weight:800;padding:.9rem 1.7rem;border-radius:4px;text-transform:uppercase;letter-spacing:.08em;font-size:.85rem;transition:.25s}
+.btn:hover{background:var(--copper2);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--cream);border:1px solid var(--line)}
+.hero{max-width:1280px;margin:auto;padding:5rem 5vw 4rem;display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.eyebrow{text-transform:uppercase;letter-spacing:.32em;font-size:.72rem;color:var(--copper);font-weight:800}
+h1{font-size:clamp(2.7rem,6.5vw,5rem);line-height:1.02;font-weight:900;text-transform:uppercase;margin:.8rem 0}
+h1 em{color:var(--copper);font-style:normal}
+.lead{color:var(--muted);font-size:1.12rem;max-width:33rem}
+.rating{display:inline-flex;gap:.6rem;align-items:center;border:1px solid var(--line);border-radius:999px;padding:.55rem 1.1rem;margin:1.5rem 0;font-weight:700;background:var(--panel)}
+.stars{color:var(--copper);letter-spacing:.15em}
+.hero-cta{display:flex;gap:1rem;flex-wrap:wrap}
+.panel{position:relative;background:linear-gradient(160deg,#2a211a,#171310);border:1px solid var(--line);border-radius:8px;min-height:460px;padding:2.4rem;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.panel:before{content:"K";position:absolute;font-size:22rem;font-weight:900;right:-2.5rem;top:-6rem;color:rgba(201,123,61,.13)}
+.panel h2{font-size:1.9rem;text-transform:uppercase;line-height:1.15}
+.panel p{color:var(--muted)}
+.badge{position:absolute;top:1.6rem;left:1.6rem;background:var(--copper);color:#1c1206;font-weight:900;border-radius:50%;width:108px;height:108px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:.78rem;transform:rotate(9deg);padding:.6rem}
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:.85rem 0;text-transform:uppercase;letter-spacing:.26em;font-size:.8rem;color:var(--muted)}
+.marquee span{display:inline-block;animation:scroll 28s linear infinite}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:4.2rem 5vw;max-width:1280px;margin:auto}
+h2.title{font-size:clamp(2rem,4.5vw,3.2rem);text-transform:uppercase;font-weight:900;line-height:1.1;margin:.5rem 0 1.2rem}
+h2.title em{color:var(--copper);font-style:normal}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.feat{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:1.6rem;transition:.25s}
+.feat:hover{transform:translateY(-5px);border-color:var(--copper)}
+.feat b{color:var(--copper);font-size:1.5rem}
+.feat h3{margin:.5rem 0;text-transform:uppercase;letter-spacing:.05em}
+.feat p{color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.path{border-radius:8px;padding:2.4rem}
+.path.a{background:var(--copper);color:#1c1206}
+.path.b{background:var(--panel);border:1px solid var(--line)}
+.path h3{font-size:1.7rem;text-transform:uppercase;margin-bottom:.6rem}
+.path.b p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:var(--copper)}
+.card .art{height:150px;display:flex;align-items:center;justify-content:center;font-size:3.2rem;color:#fff}
+.card .body{padding:1.5rem}
+.tag{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--copper);font-weight:800}
+.card p{color:var(--muted)}
+.price{font-size:1.5rem;font-weight:900;color:var(--cream);margin:.6rem 0 1.1rem}
+.band{background:linear-gradient(140deg,#2a211a,#171310);border:1px solid var(--line);border-radius:8px;padding:3.2rem;text-align:center}
+.band h2{font-size:clamp(1.9rem,4vw,3rem);text-transform:uppercase;font-weight:900}
+.band em{color:var(--copper);font-style:normal}
+.band p{color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.step{background:var(--panel);border-top:4px solid var(--copper);border-radius:8px;padding:1.7rem}
+.step b{font-size:2.4rem;color:var(--copper)}
+.step p{color:var(--muted)}
+.value{background:#1a1611;border:1px solid var(--line);border-radius:8px}
+footer{background:#0d0b09;border-top:1px solid var(--line);color:var(--muted);padding:3.5rem 5vw 7rem}
+footer .cols{max-width:1280px;margin:auto;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:2.5rem}
+footer h3{color:var(--cream);text-transform:uppercase;letter-spacing:.1em;margin-bottom:.8rem}
+details{border-bottom:1px solid var(--line);padding:.8rem 0}
+summary{cursor:pointer;color:var(--cream)}
+.credit{max-width:1280px;margin:2.5rem auto 0;border-top:1px solid var(--line);padding-top:1.2rem;font-size:.85rem}
+.credit a{color:var(--copper)}
+.stickybar{position:fixed;bottom:0;left:0;right:0;z-index:60;background:rgba(13,11,9,.96);display:flex;gap:.7rem;padding:.7rem 1rem;border-top:1px solid var(--line)}
+.stickybar a{flex:1;text-align:center;text-decoration:none;font-weight:800;padding:.9rem;border-radius:4px;background:var(--copper);color:#1c1206;text-transform:uppercase;letter-spacing:.06em;font-size:.85rem}
+.stickybar a.alt{background:transparent;color:var(--cream);border:1px solid var(--line)}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s}
+.reveal.on{opacity:1;transform:none}
+.ph{font-size:.82rem;color:var(--muted)}
+@media(max-width:860px){.hero,.two{grid-template-columns:1fr}.strip,.cards,.steps{grid-template-columns:1fr 1fr}footer .cols{grid-template-columns:1fr}.nav-links{display:none}}
+@media(max-width:560px){.strip,.cards,.steps{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="demo-bar">Demo-Entwurf — nicht die offizielle Website von BARBERKAAN</div>
+<nav>
+  <div class="logo">BARBER<span>KAAN</span></div>
+  <div class="nav-links"><a href="#leistungen">Leistungen</a><a href="#ueber">Über Kaan</a><a href="#ihre-website">Ihre Website</a><a href="#kontakt">Kontakt</a></div>
+  <a class="btn" href="tel:+41768148426">Anrufen</a>
+</nav>
+
+<header class="hero">
+  <div>
+    <p class="eyebrow">Barbershop · Solothurn</p>
+    <h1>Präzision ist <em>kein Zufall.</em></h1>
+    <p class="lead">Kaan Kandemir — gelernter Friseur, spezialisiert aufs Barbering. 2023 aus Deutschland in die Schweiz gekommen, um sein Handwerk auf ein anderes Level zu bringen. Jetzt an der Löwengasse 3 in Solothurn.</p>
+    <div class="rating"><span class="stars">★★★★★</span> 5,0 auf Google · 56 Bewertungen</div>
+    <div class="hero-cta">
+      <a class="btn" href="tel:+41768148426">Termin anfragen</a>
+      <a class="btn ghost" href="#leistungen">Leistungen &amp; Preise</a>
+    </div>
+  </div>
+  <div class="panel">
+    <div class="badge">5,0 ★<br>56 Google-Bewertungen</div>
+    <h2>Löwengasse 3<br>4500 Solothurn</h2>
+    <p>5 Min. vom Westbahnhof · 10 Min. vom Hauptbahnhof<br>[Foto des Salons vom Inhaber einzufügen]</p>
+  </div>
+</header>
+
+<div class="marquee"><span>Haarschnitt ✂ Bart ✂ Dauerwelle ✂ Präzision ✂ Solothurn ✂ BARBERKAAN ✂&nbsp;</span><span>Haarschnitt ✂ Bart ✂ Dauerwelle ✂ Präzision ✂ Solothurn ✂ BARBERKAAN ✂&nbsp;</span></div>
+
+<section class="reveal">
+  <p class="eyebrow">Warum BARBERKAAN</p>
+  <h2 class="title">Handwerk, das man <em>sieht</em></h2>
+  <div class="strip">
+    <div class="feat"><b>01</b><h3>Gelerntes Handwerk</h3><p>Ausgebildeter Friseur mit Spezialisierung aufs Barbering — keine Zufallsschnitte.</p></div>
+    <div class="feat"><b>02</b><h3>5,0 auf Google</h3><p>56 Google-Bewertungen, alle mit Bestnote. Dazu 5 Sterne aus über 60 verifizierten Buchungsbewertungen.</p></div>
+    <div class="feat"><b>03</b><h3>Umformung &amp; Dauerwelle</h3><p>Vom klassischen Schnitt bis zur Dauerwelle mit Schnitt — Struktur, die bleibt.</p></div>
+    <div class="feat"><b>04</b><h3>Mitten in Solothurn</h3><p>Löwengasse 3, wenige Gehminuten von West- und Hauptbahnhof.</p></div>
+  </div>
+</section>
+
+<section class="reveal" id="ueber">
+  <div class="two">
+    <div class="path a"><p class="eyebrow" style="color:#1c1206">Der Inhaber</p><h3>Kaan Kandemir</h3><p>«Ich bin ein ehemals gelernter Friseur, welcher sich auf's Barbering spezialisiert hat. Im Jahr 2023 bin ich von Deutschland in die Schweiz ausgewandert, um mein Handwerk auf ein anderes Level zu bringen!»</p><br><a class="btn ghost" style="border-color:#1c1206;color:#1c1206" href="tel:+41768148426">Termin bei Kaan</a></div>
+    <div class="path b"><p class="eyebrow">Auch im Haus</p><h3>LB Hair &amp; Makeup</h3><p>Lara Bierich — LB Hair and Makeup Artist — arbeitet ebenfalls an der Löwengasse 3: Waschen, Schneiden, Brushing, Farbe und Balayage. Buchung direkt über Instagram (@L.BIERICH).</p><br><a class="btn ghost" href="#kontakt">Kontakt &amp; Anfahrt</a></div>
+  </div>
+</section>
+
+<section class="reveal" id="leistungen">
+  <p class="eyebrow">Leistungen &amp; Preise</p>
+  <h2 class="title">Klare Preise. <em>Klare Arbeit.</em></h2>
+  <div class="cards">
+    <article class="card"><div class="art" style="background:linear-gradient(140deg,#3a2c20,#1e1a16)">✂</div><div class="body"><p class="tag">Haare</p><h3>Haarschnitt</h3><p>Präzisionsschnitt, abgestimmt auf Kopfform und Stil.</p><p class="price">CHF 100.–</p><a class="btn" href="tel:+41768148426">Buchen</a></div></article>
+    <article class="card"><div class="art" style="background:linear-gradient(140deg,#c97b3d,#8a5222)">♛</div><div class="body"><p class="tag">Das Komplettpaket</p><h3>Haarschnitt + Bart</h3><p>Schnitt und Bartpflege in einem Termin — der volle Look.</p><p class="price">CHF 120.–</p><a class="btn" href="tel:+41768148426">Buchen</a></div></article>
+    <article class="card"><div class="art" style="background:linear-gradient(140deg,#26221e,#100e0c)">✦</div><div class="body"><p class="tag">Umformung</p><h3>Dauerwelle + Haarschnitt</h3><p>Struktur und Volumen, die Wochen bleiben — inkl. Schnitt.</p><p class="price">CHF 370.–</p><a class="btn" href="tel:+41768148426">Buchen</a></div></article>
+  </div>
+  <p class="ph" style="margin-top:1rem">Preise gemäss veröffentlichter Preisliste des Salons. [Weitere Leistungen/Afterhour-Termine beim Inhaber zu bestätigen]</p>
+</section>
+
+<section class="reveal">
+  <div class="band">
+    <p class="eyebrow">56 Bewertungen · 5,0 auf Google</p>
+    <h2>Solothurn hat schon <em>entschieden.</em></h2>
+    <p>Absagen sind bis 4 Tage vor dem Termin möglich.</p><br>
+    <a class="btn" href="tel:+41768148426">+41 76 814 84 26</a>
+  </div>
+</section>
+
+<section class="reveal">
+  <p class="eyebrow">So einfach geht's</p>
+  <h2 class="title">Ihr Termin in <em>3 Schritten</em></h2>
+  <div class="steps">
+    <div class="step"><b>1</b><h3>Anfragen</h3><p>Anruf oder Nachricht — wir finden Ihren Slot, auch früh morgens.</p></div>
+    <div class="step"><b>2</b><h3>Ankommen</h3><p>Löwengasse 3, 4500 Solothurn. Parkhäuser Basel-, Bern-, Bieltor in der Nähe.</p></div>
+    <div class="step"><b>3</b><h3>Rausgehen wie neu</h3><p>Präziser Schnitt, klarer Look — bereit für alles.</p></div>
+  </div>
+</section>
+
+<section class="reveal value" id="ihre-website">
+  <p class="eyebrow">Für den Inhaber</p>
+  <h2 class="title">Eine Website, die für <em>BARBERKAAN arbeitet</em></h2>
+  <div class="cards">
+    <div class="feat"><b>01</b><h3>Gefunden in Solothurn</h3><p>«Barbershop Solothurn» auf Google: Ihr Salon mit Adresse, Preisen und Bewertungen — nicht nur auf Buchungsplattformen.</p></div>
+    <div class="feat"><b>02</b><h3>5,0 als Verkaufsargument</h3><p>Ihre Bestnote steht neben jedem Buchungs-Button und überzeugt, bevor der Kunde überhaupt anruft.</p></div>
+    <div class="feat"><b>03</b><h3>Preise, die Premium rechtfertigen</h3><p>CHF 100.– für den Schnitt wirkt anders, wenn Handwerk, Geschichte und Bewertungen danebenstehen.</p></div>
+    <div class="feat"><b>04</b><h3>Ein Tipp: Anruf &amp; Route</h3><p>Auf dem Handy ruft der Kunde an oder startet die Route zur Löwengasse — ohne Suchen, ohne Umwege.</p></div>
+    <div class="feat"><b>05</b><h3>Ihre Marke, Ihre Regeln</h3><p>Kein Plattform-Layout, keine fremden Konkurrenten daneben. BARBERKAAN pur, wie auf Instagram — nur buchbar.</p></div>
+    <div class="feat"><b>06</b><h3>Schnell &amp; mobil zuerst</h3><p>Eine leichte Seite, die in Sekunden lädt und auf dem Telefon genauso stark aussieht wie am Bildschirm.</p></div>
+  </div>
+</section>
+
+<section class="reveal" id="kontakt">
+  <p class="eyebrow">Kontakt &amp; Öffnungszeiten</p>
+  <h2 class="title">Kommen Sie <em>vorbei</em></h2>
+  <div class="two">
+    <div class="path b">
+      <h3>BARBERKAAN</h3>
+      <p>Löwengasse 3<br>4500 Solothurn<br>
+      Tel.: <a href="tel:+41768148426">+41 76 814 84 26</a><br>
+      E-Mail: <a href="mailto:management.barberkaan@gmail.com">management.barberkaan@gmail.com</a><br>
+      Instagram/TikTok: @barberkaan</p>
+      <br><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=BARBERKAAN+L%C3%B6wengasse+3+4500+Solothurn">Route planen</a>
+    </div>
+    <div class="path b">
+      <h3>Öffnungszeiten</h3>
+      <p>Montag &amp; Sonntag: geschlossen<br>
+      Dienstag: 08:00 – 17:00<br>
+      Mittwoch: 09:00 – 19:00<br>
+      Donnerstag: 08:00 – 19:00<br>
+      Freitag: 07:00 – 19:00<br>
+      Samstag: 06:00 – 22:00</p>
+      <p class="ph">[Öffnungszeiten vor Go-live beim Inhaber zu bestätigen]</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="cols">
+    <div>
+      <h3>BARBERKAAN</h3>
+      <p>Barbershop von Kaan Kandemir.<br>Löwengasse 3, 4500 Solothurn<br>+41 76 814 84 26</p>
+    </div>
+    <div>
+      <h3>Häufige Fragen</h3>
+      <details><summary>Wie buche ich einen Termin?</summary><p>Per Telefon oder Nachricht. Absagen sind bis 4 Tage vor dem Termin möglich; bei über 15 Minuten Verspätung kann der Termin nicht mehr wahrgenommen werden.</p></details>
+      <details><summary>Was kostet ein Haarschnitt?</summary><p>Haarschnitt CHF 100.–, Haarschnitt + Bart CHF 120.–, Dauerwelle + Haarschnitt CHF 370.–.</p></details>
+      <details><summary>Wo kann ich parkieren?</summary><p>Parkhäuser Basel-, Bern-, Bieltor sowie Coop &amp; Migros in der Nähe (Zonen 28, 33, 19).</p></details>
+      <details><summary>Welche Zahlungsarten?</summary><p>[Zahlungsarten beim Inhaber zu bestätigen]</p></details>
+    </div>
+    <div>
+      <h3>Navigation</h3>
+      <p><a href="#leistungen">Leistungen</a><br><a href="#ueber">Über Kaan</a><br><a href="#ihre-website">Ihre Website</a><br><a href="#kontakt">Kontakt</a></p>
+    </div>
+  </div>
+  <p class="credit">Entwurf erstellt von Iyanu David Digital Revenue System — <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/">Portfolio ansehen</a>. Go-live: eigene Domain, Google Search Console und Analytics werden für die offizielle Website eingerichtet.</p>
+</footer>
+
+<div class="stickybar">
+  <a href="tel:+41768148426">Termin anfragen</a>
+  <a class="alt" href="https://www.google.com/maps/search/?api=1&amp;query=BARBERKAAN+L%C3%B6wengasse+3+4500+Solothurn">Route</a>
+</div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

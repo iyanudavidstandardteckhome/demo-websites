@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<!-- outstanding-v4 -->
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kurt Döner Ingolstadt — Hausgemachter Kalb-Döner in Unsernherrn</title>
+<meta name="description" content="Kurt Döner in Ingolstadt-Unsernherrn: hausgemachte Kalb-Döner, Kurt Super Döner &amp; Dürüm. 4,9 Sterne aus 2.180 Google-Bewertungen. Münchener Str. 231, 85051 Ingolstadt.">
+<style>
+:root{--bg:#fdf6ec;--ink:#241a12;--primary:#7a1f1f;--accent:#d97706;--muted:#6b5a4a;--card:#ffffff;--radius:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:76px}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.12;font-weight:700}
+h1{font-size:clamp(2.2rem,6vw,4rem)}
+h2{font-size:clamp(1.7rem,4.5vw,2.7rem);margin-bottom:.6rem}
+h1 em,h2 em{font-style:italic;color:var(--accent)}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.72rem;font-weight:700;color:var(--accent);margin-bottom:.7rem}
+.demo-note{background:var(--ink);color:#fff;text-align:center;font-size:.8rem;padding:.45rem 1rem;letter-spacing:.04em}
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,white);backdrop-filter:blur(8px);border-bottom:1px solid rgba(0,0,0,.08)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 20px;max-width:1140px;margin:0 auto}
+.logo{font-family:Georgia,'Times New Roman',serif;font-size:1.25rem;font-weight:800;text-decoration:none}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:1.2rem;font-size:.92rem}
+.nav-links a{text-decoration:none;font-weight:600}
+.nav-links a:hover{color:var(--accent)}
+@media(max-width:720px){.nav-links{display:none}}
+.btn{display:inline-block;padding:.8rem 1.5rem;border-radius:999px;text-decoration:none;font-weight:700;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-dark{background:var(--ink);color:#fff;padding:.55rem 1.1rem;font-size:.9rem}
+.btn-ghost{border:2px solid var(--ink);color:var(--ink)}
+.hero{padding:3.2rem 0 2.6rem}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.hero p.lead{font-size:1.12rem;color:var(--muted);margin:1rem 0 1.5rem;max-width:34rem}
+.hero-ctas{display:flex;gap:.8rem;flex-wrap:wrap}
+.rating-badge{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:999px;padding:.45rem 1rem;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.08);margin-bottom:1.1rem}
+.rating-badge .stars{color:#e8a13a;letter-spacing:.1em}
+.hero-art{position:relative;border-radius:26px;min-height:340px;background:linear-gradient(135deg,#7a1f1f,#b45309 60%,#d97706);display:flex;align-items:center;justify-content:center;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.18)}
+.hero-art .big{font-size:7rem;filter:drop-shadow(0 14px 24px rgba(0,0,0,.3))}
+.sticker{position:absolute;right:18px;bottom:18px;background:var(--accent);color:#fff;font-weight:800;border-radius:14px;padding:.7rem 1rem;transform:rotate(-3deg);box-shadow:0 12px 26px rgba(0,0,0,.25);text-align:center;line-height:1.25}
+.sticker small{display:block;font-weight:600;font-size:.72rem;opacity:.9}
+.marquee{overflow:hidden;background:var(--primary);color:#fff;padding:.65rem 0;font-weight:700;letter-spacing:.06em;white-space:nowrap}
+.marquee div{display:inline-block;animation:scroll 26s linear infinite}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+section{padding:3.4rem 0}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+@media(max-width:860px){.features{grid-template-columns:repeat(2,1fr)}}
+.feature{background:var(--card);border-radius:var(--radius);padding:1.4rem;box-shadow:0 8px 24px rgba(0,0,0,.06);transition:transform .25s}
+.feature:hover{transform:translateY(-5px)}
+.num{font-family:Georgia,'Times New Roman',serif;font-size:2rem;font-weight:800;color:var(--accent)}
+.feature p,.card p,.benefit p,.step p{color:var(--muted);font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;margin-top:1.6rem}
+@media(max-width:920px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:0 10px 28px rgba(0,0,0,.07);transition:transform .25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px)}
+.card-art{height:130px;display:flex;align-items:center;justify-content:center;font-size:3.4rem;background:linear-gradient(135deg,#fde8cf,#fbd9a8)}
+.card .tag{align-self:flex-start;margin:1rem 1.2rem 0;background:color-mix(in srgb,var(--accent) 14%,white);color:var(--accent);font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:.25rem .7rem;border-radius:999px}
+.card h3{margin:.6rem 1.2rem .3rem;font-size:1.2rem}
+.card p{margin:0 1.2rem;flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;margin:1.1rem 1.2rem 1.3rem}
+.price{font-weight:800;color:var(--primary)}
+.dark-band{background:var(--primary);color:#fff;border-radius:28px;padding:2.6rem;margin:0 20px}
+.dark-band p{color:rgba(255,255,255,.85);max-width:44rem}
+.dark-band .btn{margin-top:1.3rem}
+.two-path{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem;margin-top:1.6rem}
+@media(max-width:720px){.two-path{grid-template-columns:1fr}}
+.path{border-radius:var(--radius);padding:1.8rem;background:var(--card);box-shadow:0 10px 28px rgba(0,0,0,.07)}
+.path.alt{background:var(--ink);color:#fff}
+.path.alt p{color:rgba(255,255,255,.82)}
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1.6rem}
+@media(max-width:920px){.benefits{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.benefits{grid-template-columns:1fr}}
+.benefit{background:var(--card);border-top:4px solid var(--accent);border-radius:14px;padding:1.4rem;box-shadow:0 8px 22px rgba(0,0,0,.06);transition:transform .25s}
+.benefit:hover{transform:translateY(-5px)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1.6rem}
+@media(max-width:720px){.steps{grid-template-columns:1fr}}
+.step{background:var(--card);border-radius:var(--radius);padding:1.6rem;box-shadow:0 8px 24px rgba(0,0,0,.06)}
+.banner{border-radius:28px;margin:0 20px;padding:3.4rem 2rem;text-align:center;color:#fff;background:linear-gradient(135deg,#7a1f1f,#b45309 60%,#d97706)}
+.banner h2{color:#fff}
+.banner p{color:rgba(255,255,255,.88)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:1.4rem}
+@media(max-width:820px){.contact-grid{grid-template-columns:1fr}}
+table.hours{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 8px 22px rgba(0,0,0,.06)}
+table.hours td{padding:.65rem 1rem;border-bottom:1px solid rgba(0,0,0,.06)}
+table.hours td:last-child{text-align:right;font-weight:700}
+.contact-card{background:#fff;border-radius:var(--radius);padding:1.6rem;box-shadow:0 8px 24px rgba(0,0,0,.06)}
+.contact-card p{margin:.4rem 0;color:var(--muted)}
+.contact-card .btn{margin-top:1rem;margin-right:.6rem}
+footer{background:var(--ink);color:rgba(255,255,255,.85);padding:3rem 0 2rem;margin-top:2rem}
+footer h2{color:#fff;font-size:1.5rem}
+.faq{border-bottom:1px solid rgba(255,255,255,.15);padding:.9rem 0}
+.faq summary{cursor:pointer;font-weight:700;color:#fff}
+.faq p{margin-top:.5rem;font-size:.94rem}
+.credit{margin-top:2rem;font-size:.85rem;border-top:1px solid rgba(255,255,255,.15);padding-top:1.2rem}
+.credit a{color:var(--accent);font-weight:700}
+.sticky-bar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-top:1px solid rgba(0,0,0,.1);display:flex;gap:.6rem;padding:.65rem .8rem}
+.sticky-bar a{flex:1;text-align:center;padding:.8rem .4rem;border-radius:12px;text-decoration:none;font-weight:800}
+.sticky-bar .call{background:var(--primary);color:#fff}
+.sticky-bar .route{background:var(--accent);color:#fff}
+.sticky-bar .mail{border:2px solid var(--ink);color:var(--ink)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.visible{opacity:1;transform:none}
+.photo-note{font-size:.78rem;color:var(--muted);margin-top:.6rem}
+</style>
+</head>
+<body>
+<div class="demo-note">Demo-Entwurf — nicht die offizielle Website</div>
+<nav><div class="nav-in">
+<a class="logo" href="#top">KURT <span>DÖNER</span></a>
+<div class="nav-links">
+<a href="#leistungen">Speisekarte</a>
+<a href="#ihre-website">Ihre Website</a>
+<a href="#kontakt">Kontakt &amp; Zeiten</a>
+</div>
+<a class="btn btn-accent" href="tel:+4915215630337">01521 5630337</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap hero-grid">
+<div>
+<div class="rating-badge"><span class="stars">★★★★★</span> 4,9 auf Google · 2.180 Bewertungen</div>
+<p class="eyebrow">Türkischer Imbiss · Ingolstadt-Unsernherrn</p>
+<h1>Hausgemachter Döner, <em>seit 20 Jahren</em> ein Ingolstädter Original</h1>
+<p class="lead">In der Münchener Straße 231 — direkt neben dem Hausler Getränkemarkt — gibt es den Kalb-Döner, für den Ingolstadt Schlange steht: 4,9 Sterne aus über 2.100 Google-Bewertungen.</p>
+<div class="hero-ctas">
+<a class="btn btn-primary" href="tel:+4915215630337">Jetzt anrufen</a>
+<a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Kurt+D%C3%B6ner+M%C3%BCnchener+Str.+231+85051+Ingolstadt" target="_blank" rel="noopener">Route planen</a>
+</div>
+</div>
+<div class="hero-art" aria-hidden="true"><div class="big">🥙</div>
+<div class="sticker">4,9 ★<small>2.180 Google-Bewertungen</small></div></div>
+</div></header>
+
+<div class="marquee" aria-hidden="true"><div>Hausgemachte Kalb-Döner &nbsp;✦&nbsp; Kurt Super Döner &nbsp;✦&nbsp; Kurt Super Dürüm &nbsp;✦&nbsp; Döner Box &nbsp;✦&nbsp; Hähnchen-Döner &nbsp;✦&nbsp; 20 Jahre Kurt Döner &nbsp;✦&nbsp; Hausgemachte Kalb-Döner &nbsp;✦&nbsp; Kurt Super Döner &nbsp;✦&nbsp; Kurt Super Dürüm &nbsp;✦&nbsp; Döner Box &nbsp;✦&nbsp; Hähnchen-Döner &nbsp;✦&nbsp; 20 Jahre Kurt Döner &nbsp;✦&nbsp; </div></div>
+
+<section><div class="wrap">
+<p class="eyebrow">Warum Kurt Döner</p>
+<h2>Warum Ingolstadt <em>hier</em> isst</h2>
+<div class="features"><div class="feature reveal"><span class="num">01</span><h3>20 Jahre Erfahrung</h3><p>Seit rund zwei Jahrzehnten steht der Name Kurt für Döner in Ingolstadt — 2026 wurde das 20-jährige Jubiläum gefeiert.</p></div><div class="feature reveal"><span class="num">02</span><h3>Hausgemacht</h3><p>Kalb-Döner aus eigener Herstellung statt Fertigware — der Unterschied, den man schmeckt.</p></div><div class="feature reveal"><span class="num">03</span><h3>4,9 von 5 Sternen</h3><p>Über 2.100 Google-Bewertungen sprechen eine klare Sprache: Hier stimmt Qualität und Freundlichkeit.</p></div><div class="feature reveal"><span class="num">04</span><h3>Mitten in Unsernherrn</h3><p>Münchener Straße 231, leicht zu finden und schnell erreicht — auch für die Mittagspause.</p></div></div>
+</div></section>
+
+<section id="leistungen" style="padding-top:0"><div class="wrap">
+<p class="eyebrow">Speisekarte</p>
+<h2>Die Klassiker <em>vom Spieß</em></h2>
+<p style="color:var(--muted);max-width:42rem">Vom hausgemachten Kalb-Döner bis zur Döner Box — hier sind die Gerichte, für die Kurt Döner bekannt ist.</p>
+<div class="grid"><article class="card reveal"><div class="card-art" aria-hidden="true">🥙</div><span class="tag">Klassiker</span><h3>Hausgemachte Kalb-Döner</h3><p>Das Herzstück des Hauses: Kalb-Döner aus eigener Herstellung, frisch geschnitten und großzügig gefüllt.</p><div class="card-foot"><span class="price">[Preis]</span><a class="btn btn-dark" href="tel:+4915215630337">Anrufen</a></div></article><article class="card reveal"><div class="card-art" aria-hidden="true">⭐</div><span class="tag">Haus-Spezialität</span><h3>Kurt Super Döner</h3><p>Die Super-Version für alle, die es richtig satt mögen — der Namensgeber des Hauses.</p><div class="card-foot"><span class="price">[Preis]</span><a class="btn btn-dark" href="tel:+4915215630337">Anrufen</a></div></article><article class="card reveal"><div class="card-art" aria-hidden="true">🌯</div><span class="tag">Gerollt</span><h3>Kurt Super Dürüm</h3><p>Alles Gute, eingerollt: Der Super Dürüm für unterwegs und für den großen Hunger.</p><div class="card-foot"><span class="price">[Preis]</span><a class="btn btn-dark" href="tel:+4915215630337">Anrufen</a></div></article><article class="card reveal"><div class="card-art" aria-hidden="true">🍟</div><span class="tag">Box</span><h3>Döner Box</h3><p>Döner-Fleisch mit Pommes in der Box — der Favorit für die schnelle Pause.</p><div class="card-foot"><span class="price">[Preis]</span><a class="btn btn-dark" href="tel:+4915215630337">Anrufen</a></div></article><article class="card reveal"><div class="card-art" aria-hidden="true">🍗</div><span class="tag">Alternative</span><h3>Hähnchen-Döner</h3><p>Für alle, die es leichter mögen: Hähnchen-Döner, ebenso frisch vom Spieß.</p><div class="card-foot"><span class="price">[Preis]</span><a class="btn btn-dark" href="tel:+4915215630337">Anrufen</a></div></article><article class="card reveal"><div class="card-art" aria-hidden="true">🥩</div><span class="tag">Vom Grill</span><h3>Kalb-Steak-Gerichte</h3><p>Gerichte auf Basis von Kalb-Steak-Fleisch — mehr als nur Döner. [Speisekarte ergänzen]</p><div class="card-foot"><span class="price">[Preis]</span><a class="btn btn-dark" href="tel:+4915215630337">Anrufen</a></div></article></div>
+<p class="photo-note">[Fotos und Preise werden vor dem Livegang durch echte Bilder und die aktuelle Preisliste ersetzt.]</p>
+</div></section>
+
+<div class="wrap"><div class="dark-band">
+<p class="eyebrow" style="color:#fff;opacity:.85">20 Jahre Kurt Döner</p>
+<h2 style="color:#fff">Ein Familienbetrieb, <em>den Ingolstadt liebt</em></h2>
+<p>Vom ersten Spieß bis zum 20-jährigen Jubiläum 2026: Kurt Döner ist ein familiengeführter Betrieb, der von Stammkunden lebt. Diese Website würde dafür sorgen, dass auch neue Gäste in Ingolstadt den Weg in die Münchener Straße finden — statt nur über Instagram und Lieferportale.</p>
+<a class="btn btn-accent" href="tel:+4915215630337">Vorbestellen: 01521 5630337</a>
+</div></div>
+
+<section><div class="wrap">
+<p class="eyebrow">Zwei Wege zu uns</p>
+<h2>Vorbeikommen oder <em>vorbestellen</em></h2>
+<div class="two-path">
+<div class="path"><h3>Direkt vorbeikommen</h3><p>Münchener Str. 231 in Unsernherrn, neben dem Hausler Getränkemarkt. Montag bis Freitag 9–21 Uhr, Samstag 9–20 Uhr.</p>
+<p style="margin-top:1rem"><a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=Kurt+D%C3%B6ner+M%C3%BCnchener+Str.+231+85051+Ingolstadt" target="_blank" rel="noopener">Route öffnen</a></p></div>
+<div class="path alt"><h3>Kurz anrufen, abholen</h3><p>Ein Anruf genügt und Ihr Döner wartet frisch auf Sie — ohne Wartezeit in der Mittagspause.</p>
+<p style="margin-top:1rem"><a class="btn btn-accent" href="mailto:ahmetkurt63123@gmail.com">E-Mail schreiben</a></p></div>
+</div>
+</div></section>
+
+<section id="ihre-website" style="padding-top:0"><div class="wrap">
+<p class="eyebrow">Für den Inhaber</p>
+<h2>Eine Website, die für <em>Kurt Döner</em> arbeitet</h2>
+<p style="color:var(--muted);max-width:44rem">Dieser Entwurf zeigt, wie Kurt Döner Ingolstadt in Ingolstadt online gefunden wird — mit den echten Stärken Ihres Betriebs: 4,9 Sterne aus 2.180 Google-Bewertungen.</p>
+<div class="benefits"><article class="benefit reveal"><h3>Gefunden in Ingolstadt</h3><p>Wer in Ingolstadt nach Döner in Ingolstadt sucht, findet Sie zuerst — mit Adresse, Zeiten und einem Anruf-Button statt nur einem Verzeichnis-Eintrag.</p></article><article class="benefit reveal"><h3>Zeiten &amp; Angebot immer aktuell</h3><p>Öffnungszeiten, Leistungen und Aktionen pflegen Sie an einem Ort — keine veralteten Angaben mehr in fremden Portalen.</p></article><article class="benefit reveal"><h3>Ein Tipp: Anruf oder Route</h3><p>Kunden rufen direkt an oder starten die Navigation — ohne Umweg über soziale Netzwerke oder Lieferportale.</p></article><article class="benefit reveal"><h3>Anfragen ohne Telefonklingeln</h3><p>Ein einfaches Anfrageformular per E-Mail nimmt Wünsche entgegen, auch wenn gerade viel los ist.</p></article><article class="benefit reveal"><h3>Vertrauen durch echte Bewertung</h3><p>Ihre 4,9 Sterne aus 2.180 Google-Bewertungen stehen prominent neben jedem Kontakt-Button.</p></article><article class="benefit reveal"><h3>Schnell auf jedem Handy</h3><p>Mobile-first gebaut, lädt in unter zwei Sekunden — genau dort, wo Ihre Kunden suchen.</p></article></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<p class="eyebrow">So einfach geht es</p>
+<h2>In drei Schritten <em>online</em></h2>
+<div class="steps"><div class="step reveal"><span class="num">1</span><h3>Entwurf ansehen</h3><p>Sie sehen sich diesen Entwurf in Ruhe an — Farben, Texte und Bilder passen wir an Ihren Betrieb an.</p></div><div class="step reveal"><span class="num">2</span><h3>Fotos &amp; Preise einsetzen</h3><p>Echte Fotos Ihres Betriebs und Ihre aktuelle Preisliste ersetzen die Platzhalter.</p></div><div class="step reveal"><span class="num">3</span><h3>Live gehen</h3><p>Ihre eigene Adresse geht online, Google-Eintrag wird verknüpft — ab dann arbeiten Website und Bewertung zusammen.</p></div></div>
+</div></section>
+
+<div class="wrap"><div class="banner">
+<h2>Hunger? <em>Der Spieß dreht sich.</em></h2>
+<p>Montag bis Freitag 9–21 Uhr, Samstag 9–20 Uhr — Münchener Str. 231, Ingolstadt-Unsernherrn.</p>
+<p style="margin-top:1.3rem"><a class="btn btn-accent" href="tel:+4915215630337">01521 5630337 anrufen</a></p>
+</div></div>
+
+<section id="kontakt"><div class="wrap">
+<p class="eyebrow">Kontakt &amp; Öffnungszeiten</p>
+<h2>Hier finden Sie <em>Kurt Döner</em></h2>
+<div class="contact-grid">
+<div>
+<table class="hours"><tr><td>Montag – Freitag</td><td>09:00 – 21:00 Uhr</td></tr><tr><td>Samstag</td><td>09:00 – 20:00 Uhr</td></tr><tr><td>Sonntag</td><td>geschlossen</td></tr></table>
+<p class="photo-note">[Öffnungszeiten vor dem Livegang final bestätigen.]</p>
+</div>
+<div class="contact-card">
+<h3>Kurt Döner Ingolstadt</h3>
+<p>Münchener Str. 231, 85051 Ingolstadt (Unsernherrn) — neben Hausler Getränkemarkt</p>
+<p>Telefon: <a href="tel:+4915215630337"><strong>01521 5630337</strong></a></p>
+<p>E-Mail: <a href="mailto:ahmetkurt63123@gmail.com"><strong>ahmetkurt63123@gmail.com</strong></a></p>
+<p>Google-Bewertung: <strong>4,9 ★ (2.180 Bewertungen)</strong></p>
+<a class="btn btn-primary" href="tel:+4915215630337">Anrufen</a>
+<a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Kurt+D%C3%B6ner+M%C3%BCnchener+Str.+231+85051+Ingolstadt" target="_blank" rel="noopener">Route</a>
+</div>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<h2>Häufige Fragen</h2>
+<details class="faq"><summary>Wo genau ist Kurt Döner?</summary><p>Münchener Str. 231, 85051 Ingolstadt (Unsernherrn), direkt neben dem Hausler Getränkemarkt.</p></details><details class="faq"><summary>Kann ich vorbestellen?</summary><p>Ja — einfach unter 01521 5630337 anrufen und abholen.</p></details><details class="faq"><summary>Was ist der Kurt Super Döner?</summary><p>Die Haus-Spezialität: die besonders großzügige Version des hausgemachten Kalb-Döners. [Details &amp; Preis ergänzen]</p></details><details class="faq"><summary>Gibt es auch Hähnchen?</summary><p>Ja, neben Kalb gibt es auch Hähnchen-Döner.</p></details>
+<div class="credit">
+<p>Demo-Entwurf — nicht die offizielle Website. Entwurf erstellt von Iyanu David Digital Revenue System · <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/" target="_blank" rel="noopener">Portfolio ansehen</a></p>
+<p style="margin-top:.4rem">Kurt Döner Ingolstadt · Münchener Str. 231, 85051 Ingolstadt (Unsernherrn) — neben Hausler Getränkemarkt · 01521 5630337</p>
+</div>
+</div></footer>
+
+<div class="sticky-bar">
+<a class="call" href="tel:+4915215630337">Anrufen</a>
+<a class="route" href="https://www.google.com/maps/search/?api=1&query=Kurt+D%C3%B6ner+M%C3%BCnchener+Str.+231+85051+Ingolstadt" target="_blank" rel="noopener">Route</a>
+<a class="mail" href="mailto:ahmetkurt63123@gmail.com">E-Mail</a>
+</div>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

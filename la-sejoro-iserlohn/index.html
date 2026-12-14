@@ -1,51 +1,117 @@
 <!DOCTYPE html>
+<!-- outstanding-v4 -->
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>La Sejoro — Spanische Küche &amp; Cocktails in Iserlohn</title>
-<meta name="description" content="La Sejoro, Von-Scheibler-Straße 7 in Iserlohn: spanische Küche, Frühstück, Fajitas und Cocktail-Day. 4,8 Sterne bei über 265 Google-Bewertungen.">
-<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Trebuchet MS',Verdana,sans-serif;background:#fdf6ec;color:#33241a;line-height:1.65}
-.demo{background:#8c1d18;color:#fff;text-align:center;padding:.55rem 1rem;font-size:.8rem}
-header{background:linear-gradient(135deg,#8c1d18,#c0392b 55%,#e67e22);color:#fff;text-align:center;padding:3.2rem 1.2rem 2.6rem}
-h1{font-size:2.8rem;letter-spacing:.04em}.sub{opacity:.92;margin:.5rem 0 1rem}.stars{font-weight:bold}
-.btn{display:inline-block;background:#fff;color:#8c1d18;padding:.85rem 1.8rem;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:1.2rem}
-main{max-width:880px;margin:auto;padding:2rem 1.2rem 5rem}h2{color:#8c1d18;margin:2rem 0 .7rem}
-.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}.day{background:#fff;border-top:5px solid #e67e22;border-radius:10px;padding:1.1rem;box-shadow:0 2px 10px rgba(0,0,0,.08)}
-.day b{color:#8c1d18}.price{font-size:1.25rem;font-weight:bold;color:#c0392b}
-.ph{border:1px dashed #c0392b;border-radius:10px;padding:1rem;color:#8a6a55;font-style:italic;margin-top:.7rem;background:#fff}
-table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden}td{padding:.55rem .9rem;border-bottom:1px solid #f0e2d0}
-footer{text-align:center;padding:2rem 1rem 6rem;color:#8a6a55;font-size:.85rem}
-.callbar{position:fixed;bottom:0;left:0;right:0;background:#8c1d18;text-align:center;padding:.9rem}.callbar a{color:#fff;text-decoration:none;font-weight:bold}
+<title>La Sejoro — Spanische Küche · Frühstück · Cocktails in Iserlohn | Demo-Entwurf</title>
+<meta name="description" content="La Sejoro in Iserlohn: Spanische Küche · Frühstück · Cocktails. 4,8 Sterne bei über 265 Google-Bewertungen. Von-Scheibler-Straße 7, 58636 Iserlohn. Demo-Entwurf.">
+<style>:root{--ink:#6d1420;--bg:#fdf0e2;--acc:#e07b24;--card:#fffaf3;--font:'Palatino Linotype',Georgia,serif;--shape:18px 90px 18px 90px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:76px}
+h1,h2,h3{font-family:var(--font);line-height:1.12;margin:.2em 0}.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.demo{background:var(--ink);color:var(--bg);text-align:center;font-size:.82rem;padding:8px 14px}
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid #0002}
+nav .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px}
+.logo{font-family:var(--font);font-weight:800;font-size:1.05rem}.logo span{color:var(--acc)}
+.links{display:none;gap:18px}.links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.92rem}
+@media(min-width:820px){.links{display:flex}}
+.btn{display:inline-block;background:var(--acc);color:#fff;padding:14px 24px;border-radius:999px;text-decoration:none;font-weight:800;box-shadow:0 8px 22px #0003;transition:.25s}
+.btn:hover{transform:translateY(-3px)}.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink);box-shadow:none}
+.hero{padding:52px 0 30px}.hero-grid{display:grid;gap:30px}@media(min-width:860px){.hero-grid{grid-template-columns:1.15fr .85fr;align-items:center}}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.75rem;font-weight:800;color:var(--acc)}
+h1{font-size:clamp(2.2rem,6vw,4rem)}h1 em{color:var(--acc)}
+.lead{font-size:1.13rem;max-width:36em}.rating{display:inline-flex;gap:8px;align-items:center;background:var(--card);border:1px solid #0002;padding:9px 16px;border-radius:999px;font-weight:800;margin:14px 0}
+.stars{color:var(--acc);letter-spacing:2px}.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+.art{aspect-ratio:4/5;max-height:540px;width:100%;border-radius:var(--shape);background:radial-gradient(circle at 30% 25%,var(--acc),transparent 55%),linear-gradient(150deg,var(--ink),var(--acc));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:28px;position:relative;overflow:hidden}
+.art .motif{font-size:6rem;line-height:1;animation:float 4s ease-in-out infinite}.art p{font-family:var(--font);font-size:1.3rem}
+.badge{position:absolute;top:18px;right:18px;background:#fff;color:#111;border-radius:999px;padding:8px 14px;font-weight:800;transform:rotate(4deg)}
+@keyframes float{50%{transform:translateY(-12px) rotate(-3deg)}}
+.marquee{overflow:hidden;background:var(--ink);color:var(--bg);padding:12px 0;font-family:var(--font);white-space:nowrap}
+.marquee div{display:inline-block;animation:mq 26s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:56px 0}h2{font-size:clamp(1.8rem,4.5vw,2.7rem)}
+.grid{display:grid;gap:18px}@media(min-width:700px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid #0001;border-radius:20px;padding:24px;transition:.25s}.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px #0002}
+.num{font-family:var(--font);font-size:2rem;color:var(--acc);font-weight:800}
+.photo{height:150px;border-radius:14px;background:repeating-linear-gradient(45deg,#0001 0 12px,transparent 12px 24px),linear-gradient(140deg,var(--acc),var(--ink));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;text-align:center;padding:14px;margin-bottom:16px}
+.price{font-weight:900;color:var(--acc);font-size:1.15rem}.tag{display:inline-block;background:var(--acc);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.dark{background:var(--ink);color:var(--bg)}.dark .card{background:#ffffff14;color:var(--bg);border-color:#fff2}
+details{background:var(--card);border:1px solid #0001;border-radius:16px;padding:18px 22px;margin-bottom:12px}summary{font-weight:800;cursor:pointer;font-family:var(--font);font-size:1.05rem}
+form{display:grid;gap:14px}input,textarea,select{width:100%;padding:14px;border-radius:12px;border:1px solid #0003;font:inherit;background:var(--card);color:var(--ink)}
+table{width:100%;border-collapse:collapse}td{padding:10px 4px;border-bottom:1px solid #0002}td:last-child{text-align:right;font-weight:700}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:10px;padding:12px 16px;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-top:1px solid #0002}
+.sticky a{flex:1;text-align:center;padding:14px;border-radius:999px;font-weight:800;text-decoration:none}
+.sticky .call{background:var(--acc);color:#fff}.sticky .route{border:2px solid var(--ink);color:var(--ink)}
+footer{background:var(--ink);color:var(--bg);padding:44px 0 30px}footer a{color:var(--acc)}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* v4-plus: partner-level polish */
+#progress{position:fixed;top:0;left:0;height:4px;background:linear-gradient(90deg,var(--acc),var(--ink));width:0;z-index:99}
+.hero h1{background:linear-gradient(100deg,var(--ink) 55%,var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
+.art{transition:transform .5s cubic-bezier(.2,.8,.2,1)} .art:hover{transform:perspective(900px) rotateY(-4deg) rotateX(2deg) scale(1.015)}
+.art::after{content:"";position:absolute;inset:-40%;background:linear-gradient(115deg,transparent 42%,#ffffff38 50%,transparent 58%);animation:shine 5.5s ease-in-out infinite}
+@keyframes shine{0%,55%{transform:translateX(-70%)}85%,100%{transform:translateX(70%)}}
+.proof{display:grid;gap:14px;margin:-6px 0 8px}@media(min-width:700px){.proof{grid-template-columns:repeat(3,1fr)}}
+.proof div{background:var(--ink);color:var(--bg);border-radius:18px;padding:20px;text-align:center}
+.proof b{display:block;font-family:var(--font);font-size:2rem;color:var(--acc)}
+.journey{display:grid;gap:18px}@media(min-width:800px){.journey{grid-template-columns:repeat(3,1fr)}}
+.step{position:relative;padding-top:8px}.step::before{content:attr(data-n);position:absolute;top:-22px;left:18px;background:var(--acc);color:#fff;font-weight:900;border-radius:999px;padding:6px 14px}
+.card{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.btn{position:relative;overflow:hidden}.btn:active{transform:scale(.97)}
+.marquee:hover div{animation-play-state:paused}
+.reveal{transition-delay:calc(var(--i,0)*70ms)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 </style></head><body>
-<div class="demo">Entwurf / Demo — keine offizielle Website. Alle Angaben aus öffentlichen Einträgen; Platzhalter sind markiert.</div>
-<header>
-<svg width="76" height="52" viewBox="0 0 120 80" aria-hidden="true"><path d="M10 25 Q60 75 110 25 L102 18 Q60 58 18 18Z" fill="#fff"/><circle cx="38" cy="22" r="7" fill="#f7dc6f"/><circle cx="62" cy="30" r="7" fill="#f7dc6f"/><circle cx="84" cy="21" r="7" fill="#f7dc6f"/></svg>
-<h1>La Sejoro</h1>
-<p class="sub">Herzlich willkommen — ¡Bienvenidos! Spanische Küche, Frühstück &amp; Cocktails in Iserlohn</p>
-<p class="stars">★★★★★ 4,8 Sterne bei über 265 Google-Bewertungen</p>
-<a class="btn" href="tel:+4923717789200">☎ 02371 7789200 — Reservieren</a>
-</header>
-<main>
-<h2>Frühstück im La Sejoro</h2>
-<p>Dienstag bis Samstag, 9:00–12:00 Uhr: unser klassisches Frühstück für <b>14,20&nbsp;€</b> — oder stellen Sie sich Ihr eigenes Frühstück aus unseren Tapas zusammen. Bitte reservieren Sie unter <a href="tel:+4923717789200">02371 7789200</a>.</p>
-<h2>Unsere Wochentage</h2>
-<div class="days">
-<div class="day"><b>Dienstag — Ribs &amp; Wings Tag</b><p>All you can eat inkl. Pommes, Salat und hausgemachten Saucen.</p><p class="price">21,90&nbsp;€ p.&nbsp;P.</p></div>
-<div class="day"><b>Mittwoch — Fajita für Zwei</b><p>Alle Fajitas für 2 Personen mit Guacamole, Sauerrahm, Käse, Reis und warmen Weizentortillas.</p><p class="price">36,50&nbsp;€ · Veggie 33,50&nbsp;€</p></div>
-<div class="day"><b>Donnerstag — Cocktail-Day</b><p>Alle Cocktails 5,00&nbsp;€, alkoholfreie Cocktails 4,00&nbsp;€ — auch freitags &amp; samstags ab 21:00 Uhr in der „La Sejoro Special Hour“.</p><p class="price">ab 4,00&nbsp;€</p></div>
-</div>
-<div class="ph">Platzhalter: vollständige Speise- und Getränkekarte mit Preisen und Fotos folgen hier.</div>
-<h2>Öffnungszeiten</h2>
-<table>
-<tr><td>Montag &amp; Sonntag</td><td>Geschlossen</td></tr>
-<tr><td>Dienstag – Donnerstag</td><td>09:00 – 23:00 Uhr</td></tr>
-<tr><td>Freitag &amp; Samstag</td><td>09:00 – 00:00 Uhr</td></tr>
-</table>
-<h2>So finden Sie uns</h2>
-<p>La Sejoro<br>Von-Scheibler-Straße 7<br>58636 Iserlohn<br>
-Telefon: <a href="tel:+4923717789200">02371 7789200</a><br>
-E-Mail: <a href="mailto:la.sejoro@gmail.com">la.sejoro@gmail.com</a></p>
-<p style="margin-top:.6rem">Außenbereich · Parkplätze · Private Veranstaltungen &amp; Hochzeiten · Essen zum Mitnehmen · Kartenzahlung möglich</p>
-<div class="ph">Platzhalter: Anfahrt/Karte und Fotos vom Gastraum folgen hier.</div>
-</main>
-<footer>La Sejoro · Von-Scheibler-Straße 7 · 58636 Iserlohn — Demo-Entwurf, kein offizieller Auftritt. Impressum folgt als Platzhalter.</footer>
-<div class="callbar"><a href="tel:+4923717789200">☎ Jetzt anrufen: 02371 7789200</a></div>
-</body></html>
+<div class="demo">Demo-Entwurf — nicht die offizielle Website von La Sejoro. Platzhalter werden vor Veröffentlichung mit dem Inhaber gefüllt.</div>
+<nav><div class="wrap"><div class="logo">✺ La Sejoro <span>· Iserlohn</span></div>
+<div class="links"><a href="#angebot">Angebot</a><a href="#speisekarte">Speisekarte</a><a href="#bewertungen">Bewertungen</a><a href="#ihre-website">Ihre Website</a><a href="#kontakt">Kontakt</a></div>
+<a class="btn" href="tel:+4923717789200">Anrufen</a></div></nav>
+<header class="hero"><div class="wrap hero-grid"><div>
+<p class="eyebrow">Spanische Küche · Frühstück · Cocktails · Iserlohn</p><h1>¡Bienvenidos in Iserlohn!</h1><p class="lead">Spanische Küche, Frühstück und Cocktails: Ribs &amp; Wings am Dienstag, Fajita für Zwei am Mittwoch, Cocktail-Day am Donnerstag — und Special Hour am Wochenende.</p>
+<div class="rating"><span class="stars">★★★★★</span> 4,8 · über 265 Google-Bewertungen</div>
+<div class="ctas"><a class="btn" href="tel:+4923717789200">☎ +49 2371 7789200</a><a class="btn ghost" href="#speisekarte">Speisekarte ansehen</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=La%20Sejoro%20Von-Scheibler-Stra%C3%9Fe%207%2C%2058636%20Iserlohn" target="_blank" rel="noopener">Route</a></div>
+</div><div class="art reveal"><div class="badge">4,8 ★ bewertet</div><div class="motif">✺</div><p>La Sejoro<br><small>[Foto-Platzhalter — Ihr echtes Foto kommt hierhin]</small></p></div>
+</div></header>
+<section style="padding:26px 0 6px"><div class="wrap"><div class="proof reveal">
+<div><b>4,8 ★</b>Google-Bewertung — echt, nicht erfunden</div>
+<div><b>über</b>über 265 Google-Bewertungen als Vertrauensbeweis</div>
+<div><b>1 Tipp</b>Anrufen, Route oder Anfrage — immer griffbereit</div></div></div></section>
+<section style="padding-top:34px"><div class="wrap"><p class="eyebrow">So wird aus Suche ein Gast</p><h2>Der Weg Ihrer Gäste — ohne Portal-Umweg</h2>
+<div class="journey">
+<article class="card step reveal" data-n="Schritt 1"><h3>Finden</h3><p>Wer in der Nähe sucht, landet auf Ihrer eigenen Seite — mit Bewertung, Zeiten und Anfahrt sofort sichtbar, statt zwischen Verzeichnis-Einträgen zu wählen.</p></article>
+<article class="card step reveal" data-n="Schritt 2"><h3>Überzeugen</h3><p>Echte Bewertungen, ehrliche Speisekarte und Ihre Geschichte beantworten die Fragen, die Gäste sonst dem Portal stellen — in Ihrem Ton, mit Ihren Fotos.</p></article>
+<article class="card step reveal" data-n="Schritt 3"><h3>Anrufen & kommen</h3><p>Ein Fingertipp zum Anruf, zur Route oder zur Anfrage. Kein Konto, kein Umweg — der Gast ist bei Ihnen, nicht bei einer Plattform.</p></article>
+</div></div></section>
+<div class="marquee"><div>La Sejoro ✦ Spanische Küche · Frühstück · Cocktails ✦ Iserlohn ✦ 4,8 ★ ✦ La Sejoro ✦ Spanische Küche · Frühstück · Cocktails ✦ Iserlohn ✦ 4,8 ★ ✦ La Sejoro ✦ Spanische Küche · Frühstück · Cocktails ✦ Iserlohn ✦ 4,8 ★ ✦ La Sejoro ✦ Spanische Küche · Frühstück · Cocktails ✦ Iserlohn ✦ 4,8 ★ ✦ La Sejoro ✦ Spanische Küche · Frühstück · Cocktails ✦ Iserlohn ✦ 4,8 ★ ✦ La Sejoro ✦ Spanische Küche · Frühstück · Cocktails ✦ Iserlohn ✦ 4,8 ★ ✦ La Sejoro ✦ Spanische Küche · Frühstück · Cocktails ✦ Iserlohn ✦ 4,8 ★ ✦ La Sejoro ✦ Spanische Küche · Frühstück · Cocktails ✦ Iserlohn ✦ 4,8 ★ ✦ </div></div>
+<section id="angebot"><div class="wrap"><p class="eyebrow">Warum Gäste kommen</p><h2>Das macht La Sejoro aus</h2><div class="grid g2"><article class="card reveal"><div class="num">01</div><h3>Frühstück Di–Sa</h3><p>9:00–12:00 Uhr, klassisch für 14,20 € oder Tapas selbst zusammenstellen.</p></article><article class="card reveal"><div class="num">02</div><h3>Dienstag: Ribs &amp; Wings</h3><p>All you can eat inkl. Pommes, Salat, hausgemachte Saucen — 21,90 € p. P.</p></article><article class="card reveal"><div class="num">03</div><h3>Mittwoch: Fajita für Zwei</h3><p>Mit Guacamole, Sauerrahm, Käse, Reis, Tortillas — 36,50 €, veggie 33,50 €.</p></article><article class="card reveal"><div class="num">04</div><h3>Cocktail-Day Donnerstag</h3><p>Alle Cocktails 5,00 €, alkoholfrei 4,00 € — Fr/Sa ab 21:00 Special Hour.</p></article></div></div></section>
+<section><div class="wrap grid g2"><div class="reveal"><p class="eyebrow">Über uns</p><h2>Persönlich statt Portal</h2><p class="lead">Inhabergeführtes spanisches Restaurant und Bar in der Von-Scheibler-Straße: Außenbereich, Parkplätze, private Veranstaltungen und Hochzeiten, Essen zum Mitnehmen, Kartenzahlung möglich.</p><a class="btn" href="tel:+4923717789200">Jetzt anrufen</a></div>
+<div class="art reveal" style="aspect-ratio:auto;min-height:320px"><div class="motif">✺</div><p>[Foto-Platzhalter — Gastraum / Team / Lieblingsgericht]</p></div></div></section>
+<section id="speisekarte"><div class="wrap"><p class="eyebrow">Speisekarte</p><h2>Aus unserer Küche</h2>
+<p>Gerichte aus öffentlichen Einträgen — Preise und Fotos sind ehrlich als Platzhalter markiert und werden mit dem Inhaber gefüllt. Keine erfundenen Preise, keine fremden Fotos.</p>
+<div class="grid g3"><article class="card reveal"><div class="photo">[Foto-Platzhalter — echtes Foto folgt]</div><span class="tag">Spanische Küche </span><h3>Klassisches Frühstück</h3><p>Di–Sa 9:00–12:00 Uhr</p><p class="price">14,20 €</p></article><article class="card reveal"><div class="photo">[Foto-Platzhalter — echtes Foto folgt]</div><span class="tag">Spanische Küche </span><h3>Ribs &amp; Wings (Di)</h3><p>All you can eat</p><p class="price">21,90 €</p></article><article class="card reveal"><div class="photo">[Foto-Platzhalter — echtes Foto folgt]</div><span class="tag">Spanische Küche </span><h3>Fajita für Zwei (Mi)</h3><p>Veggie 33,50 €</p><p class="price">36,50 €</p></article><article class="card reveal"><div class="photo">[Foto-Platzhalter — echtes Foto folgt]</div><span class="tag">Spanische Küche </span><h3>Cocktails (Do)</h3><p>Alkoholfrei 4,00 €</p><p class="price">5,00 €</p></article><article class="card reveal"><div class="photo">[Foto-Platzhalter — echtes Foto folgt]</div><span class="tag">Spanische Küche </span><h3>Gesamte Karte</h3><p>[Speise- &amp; Getränkekarte: Platzhalter]</p><p class="price">[Preis]</p></article></div></div></section>
+<section id="bewertungen" class="dark"><div class="wrap"><p class="eyebrow">Bewertungen</p><h2>4,8 Sterne — von echten Gästen</h2>
+<div class="rating"><span class="stars">★★★★★</span> 4,8 · über 265 Google-Bewertungen</div>
+<p class="lead">Über 265 Google-Bewertungen mit 4,8 Sternen — Frühstück, Tapas-Abende und Cocktails kommen an.</p><p>Keine erfundenen Zitate: Auf der echten Website erscheinen hier ausgewählte, echte Google-Bewertungen mit Namen.</p>
+<a class="btn" href="tel:+4923717789200">Selbst überzeugen — anrufen</a></div></section>
+<section id="ihre-website"><div class="wrap"><p class="eyebrow">Für den Inhaber</p><h2>Was diese Website für La Sejoro leisten kann</h2>
+<p class="lead">Heute gehört Ihre Sichtbarkeit Portalen: Sie stehen neben Wettbewerbern, mit fremden Fotos und Zeiten, die Sie nicht kontrollieren. Eine eigene Website dreht das um — Ihre Bewertung, Ihre Karte, Ihre Geschichte, Ihr Anruf-Button. Sechs konkrete Hebel für dieses Haus:</p>
+<div class="grid g3"><article class="card reveal"><div class="num">01</div><p>Wochentage-Angebote als wiederkehrender Besuchsgrund</p></article><article class="card reveal"><div class="num">02</div><p>Frühstücks-Reservierungen direkt über die Seite</p></article><article class="card reveal"><div class="num">03</div><p>Cocktail-Day und Special Hour prominent bewerben</p></article><article class="card reveal"><div class="num">04</div><p>Hochzeiten &amp; Feiern mit Anfrageformular</p></article><article class="card reveal"><div class="num">05</div><p>„Spanisch Iserlohn“ bei Google selbst führen</p></article><article class="card reveal"><div class="num">06</div><p>265+ Bewertungen als Vertrauensbeweis nutzen</p></article></div></div></section>
+<section><div class="wrap"><p class="eyebrow">Fragen</p><h2>Häufige Fragen</h2><details class="reveal"><summary>Frühstück reservieren?</summary><p>Gern telefonisch unter +49 2371 7789200.</p></details><details class="reveal"><summary>Feiern &amp; Hochzeiten?</summary><p>Ja, private Veranstaltungen und Hochzeiten möglich.</p></details><details class="reveal"><summary>Parken?</summary><p>Parkplätze vorhanden, Außenbereich auch.</p></details><details class="reveal"><summary>Zahlung?</summary><p>Kartenzahlung möglich, Mitnehmen auch.</p></details></div></section>
+<section id="kontakt"><div class="wrap grid g2"><div class="reveal"><p class="eyebrow">Anfrage</p><h2>Tisch oder Feier anfragen</h2>
+<form action="mailto:la.sejoro@gmail.com" method="post" enctype="text/plain">
+<label>Ihr Name<input name="name" required placeholder="Name"></label>
+<label>Telefon oder E-Mail<input name="kontakt" required placeholder="Wie erreichen wir Sie?"></label>
+<label>Anliegen<select name="anliegen"><option>Tischreservierung</option><option>Feier / Veranstaltung</option><option>Bestellung / Abholung</option><option>Sonstiges</option></select></label>
+<label>Nachricht<textarea name="nachricht" rows="4" placeholder="Datum, Personen, Wünsche …"></textarea></label>
+<button class="btn" type="submit">Anfrage senden</button><small>Das Formular öffnet Ihr E-Mail-Programm (Demo — kein Server).</small></form></div>
+<div class="reveal"><p class="eyebrow">Besuch</p><h2>Zeiten & Anfahrt</h2><table><tr><td>Montag &amp; Sonntag</td><td>geschlossen</td></tr><tr><td>Dienstag–Donnerstag</td><td>09:00–23:00 Uhr</td></tr><tr><td>Freitag &amp; Samstag</td><td>09:00–00:00 Uhr</td></tr></table>
+<p><strong>La Sejoro</strong><br>Von-Scheibler-Straße 7, 58636 Iserlohn<br>Telefon: <a href="tel:+4923717789200">+49 2371 7789200</a></p><p>E-Mail: <a href="mailto:la.sejoro@gmail.com">la.sejoro@gmail.com</a></p>
+<p><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=La%20Sejoro%20Von-Scheibler-Stra%C3%9Fe%207%2C%2058636%20Iserlohn" target="_blank" rel="noopener">In Google Maps öffnen</a></p>
+<p>[Karte / Parken / Impressum / Datenschutz: Platzhalter]</p></div></div></section>
+<footer><div class="wrap"><p><strong>La Sejoro</strong> · Von-Scheibler-Straße 7, 58636 Iserlohn · <a href="tel:+4923717789200">+49 2371 7789200</a></p>
+<p>Demo-Entwurf — nicht die offizielle Website. Alle Angaben aus öffentlichen Einträgen; Platzhalter sind markiert.</p>
+<p>Entwurf erstellt von Iyanu David Digital Revenue System · <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/">https://iyanudavidstandardteckhome.github.io/Revenue-System/</a></p>
+<p>[Impressum] · [Datenschutz] — Platzhalter</p></div></footer>
+<div class="sticky"><a class="call" href="tel:+4923717789200">☎ Anrufen</a><a class="route" href="https://www.google.com/maps/search/?api=1&query=La%20Sejoro%20Von-Scheibler-Stra%C3%9Fe%207%2C%2058636%20Iserlohn" target="_blank" rel="noopener">Route</a><a class="route" href="#kontakt">Anfrage</a></div>
+<script>const o=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')));document.querySelectorAll('.reveal').forEach(el=>o.observe(el));
+const pr=document.createElement('div');pr.id='progress';document.body.appendChild(pr);
+addEventListener('scroll',()=>{const h=document.documentElement;pr.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+document.querySelectorAll('.grid').forEach(g=>[...g.children].forEach((c,i)=>c.style.setProperty('--i',i%6)));
+</script></body></html>

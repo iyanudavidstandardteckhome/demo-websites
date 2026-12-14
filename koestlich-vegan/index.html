@@ -1,276 +1,117 @@
 <!DOCTYPE html>
-<html lang="de">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Köstlich Vegan Tübingen — Komplett vegan, türkisch (Demo-Entwurf)</title>
-<meta name="description" content="Demo-Entwurf: Köstlich Vegan in Tübingen — komplett vegan, türkisch. 4,8 Sterne, 350+ Bewertungen. Lange Gasse 22, 72070 Tübingen.">
-<style>
-  :root{
-    --leaf:#1e7a4c; --leaf-dark:#145c38; --mint:#e3f5e9; --mint-2:#cdeed9;
-    --ink:#173527; --muted:#52705f; --coral:#ff6b57; --coral-dark:#e04e3a;
-    --card:#ffffff; --line:#cfe8d8; --sun:#ffc24d;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{font-family:ui-rounded,'SF Pro Rounded',-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
-    color:var(--ink);background:#fbfffc;line-height:1.6}
-  h1,h2,h3{line-height:1.15;font-weight:800;letter-spacing:-.01em}
-  a{color:var(--leaf-dark)}
-  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+<!-- outstanding-v4 -->
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Köstlich Vegan — Komplett vegan · Türkisch in Tübingen | Demo-Entwurf</title>
+<meta name="description" content="Köstlich Vegan in Tübingen: Komplett vegan · Türkisch. 4,8 Sterne bei 350+ Google-Bewertungen. Lange Gasse 22, 72070 Tübingen. Demo-Entwurf.">
+<style>:root{--ink:#14532d;--bg:#f0f9ec;--acc:#ff7a59;--card:#ffffff;--font:'Comic Sans MS','Trebuchet MS',sans-serif;--shape:36px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:76px}
+h1,h2,h3{font-family:var(--font);line-height:1.12;margin:.2em 0}.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.demo{background:var(--ink);color:var(--bg);text-align:center;font-size:.82rem;padding:8px 14px}
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid #0002}
+nav .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px}
+.logo{font-family:var(--font);font-weight:800;font-size:1.05rem}.logo span{color:var(--acc)}
+.links{display:none;gap:18px}.links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.92rem}
+@media(min-width:820px){.links{display:flex}}
+.btn{display:inline-block;background:var(--acc);color:#fff;padding:14px 24px;border-radius:999px;text-decoration:none;font-weight:800;box-shadow:0 8px 22px #0003;transition:.25s}
+.btn:hover{transform:translateY(-3px)}.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink);box-shadow:none}
+.hero{padding:52px 0 30px}.hero-grid{display:grid;gap:30px}@media(min-width:860px){.hero-grid{grid-template-columns:1.15fr .85fr;align-items:center}}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.75rem;font-weight:800;color:var(--acc)}
+h1{font-size:clamp(2.2rem,6vw,4rem)}h1 em{color:var(--acc)}
+.lead{font-size:1.13rem;max-width:36em}.rating{display:inline-flex;gap:8px;align-items:center;background:var(--card);border:1px solid #0002;padding:9px 16px;border-radius:999px;font-weight:800;margin:14px 0}
+.stars{color:var(--acc);letter-spacing:2px}.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+.art{aspect-ratio:4/5;max-height:540px;width:100%;border-radius:var(--shape);background:radial-gradient(circle at 30% 25%,var(--acc),transparent 55%),linear-gradient(150deg,var(--ink),var(--acc));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:28px;position:relative;overflow:hidden}
+.art .motif{font-size:6rem;line-height:1;animation:float 4s ease-in-out infinite}.art p{font-family:var(--font);font-size:1.3rem}
+.badge{position:absolute;top:18px;right:18px;background:#fff;color:#111;border-radius:999px;padding:8px 14px;font-weight:800;transform:rotate(4deg)}
+@keyframes float{50%{transform:translateY(-12px) rotate(-3deg)}}
+.marquee{overflow:hidden;background:var(--ink);color:var(--bg);padding:12px 0;font-family:var(--font);white-space:nowrap}
+.marquee div{display:inline-block;animation:mq 26s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:56px 0}h2{font-size:clamp(1.8rem,4.5vw,2.7rem)}
+.grid{display:grid;gap:18px}@media(min-width:700px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid #0001;border-radius:20px;padding:24px;transition:.25s}.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px #0002}
+.num{font-family:var(--font);font-size:2rem;color:var(--acc);font-weight:800}
+.photo{height:150px;border-radius:14px;background:repeating-linear-gradient(45deg,#0001 0 12px,transparent 12px 24px),linear-gradient(140deg,var(--acc),var(--ink));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;text-align:center;padding:14px;margin-bottom:16px}
+.price{font-weight:900;color:var(--acc);font-size:1.15rem}.tag{display:inline-block;background:var(--acc);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.dark{background:var(--ink);color:var(--bg)}.dark .card{background:#ffffff14;color:var(--bg);border-color:#fff2}
+details{background:var(--card);border:1px solid #0001;border-radius:16px;padding:18px 22px;margin-bottom:12px}summary{font-weight:800;cursor:pointer;font-family:var(--font);font-size:1.05rem}
+form{display:grid;gap:14px}input,textarea,select{width:100%;padding:14px;border-radius:12px;border:1px solid #0003;font:inherit;background:var(--card);color:var(--ink)}
+table{width:100%;border-collapse:collapse}td{padding:10px 4px;border-bottom:1px solid #0002}td:last-child{text-align:right;font-weight:700}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:10px;padding:12px 16px;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-top:1px solid #0002}
+.sticky a{flex:1;text-align:center;padding:14px;border-radius:999px;font-weight:800;text-decoration:none}
+.sticky .call{background:var(--acc);color:#fff}.sticky .route{border:2px solid var(--ink);color:var(--ink)}
+footer{background:var(--ink);color:var(--bg);padding:44px 0 30px}footer a{color:var(--acc)}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 
-  /* Demo notice */
-  .demo-bar{background:var(--ink);color:#d9f2e2;text-align:center;
-    font-size:.82rem;letter-spacing:.04em;padding:9px 16px}
-  .demo-bar strong{color:var(--sun)}
-
-  /* Hero */
-  .hero{position:relative;overflow:hidden;text-align:center;color:var(--ink);
-    padding:68px 20px 88px;border-radius:0 0 44px 44px;
-    background:
-      radial-gradient(circle 220px at 8% -40px, rgba(255,107,87,.28), transparent 70%),
-      radial-gradient(circle 280px at 96% 12%, rgba(255,194,77,.35), transparent 70%),
-      radial-gradient(circle 340px at 50% 118%, rgba(30,122,76,.22), transparent 70%),
-      linear-gradient(165deg,#eafaf0 0%, var(--mint) 55%, var(--mint-2) 100%)}
-  .hero .leafmark{width:82px;height:82px;margin:0 auto 16px;display:block}
-  .hero .kicker{text-transform:uppercase;letter-spacing:.3em;font-size:.76rem;
-    font-weight:800;color:var(--leaf);margin-bottom:14px}
-  .hero h1{font-size:clamp(2.6rem,9vw,4.6rem);color:var(--leaf-dark)}
-  .hero h1 .accent{color:var(--coral-dark)}
-  .hero .sub{font-size:clamp(1.05rem,3.4vw,1.35rem);color:var(--muted);
-    margin:14px auto 8px;max-width:580px}
-  .badge{display:inline-block;background:#fff;border:2px solid var(--line);
-    color:var(--leaf-dark);font-weight:800;font-size:.88rem;
-    border-radius:999px;padding:7px 16px;margin-top:16px}
-  .rating{display:flex;width:fit-content;align-items:center;gap:10px;margin:18px auto 30px;
-    background:#fff;border:2px solid var(--line);border-radius:999px;padding:9px 20px;
-    font-size:.98rem;box-shadow:0 6px 18px rgba(20,92,56,.10)}
-  .rating .stars{color:var(--sun);letter-spacing:.14em;font-size:1.05rem}
-  .btn{display:inline-block;background:var(--coral);color:#fff;text-decoration:none;
-    font-weight:800;font-size:1.05rem;padding:16px 34px;border-radius:999px;
-    box-shadow:0 10px 26px rgba(224,78,58,.35);transition:transform .15s ease, box-shadow .15s ease}
-  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(224,78,58,.42)}
-  .btn-ghost{background:#fff;color:var(--leaf-dark);border:2px solid var(--leaf);
-    box-shadow:none;margin-left:10px}
-  .hero .addr{margin-top:26px;color:var(--muted);font-size:.95rem;font-weight:600}
-  @media(max-width:560px){.btn{display:block;margin:0 auto 12px;max-width:340px}.btn-ghost{margin-left:auto}}
-
-  /* Sections */
-  section{padding:64px 0}
-  section.alt{background:var(--mint);border-radius:44px;margin:0 12px}
-  .eyebrow{text-transform:uppercase;letter-spacing:.28em;font-size:.74rem;
-    color:var(--coral-dark);font-weight:800;margin-bottom:12px}
-  h2{font-size:clamp(1.7rem,5vw,2.4rem);margin-bottom:18px;color:var(--leaf-dark)}
-  .lead{font-size:1.12rem;color:var(--muted);max-width:680px}
-  .lead + .lead{margin-top:14px}
-  .since{display:inline-block;margin-top:26px;background:var(--card);
-    border:2px solid var(--line);border-radius:24px;padding:16px 26px}
-  .since b{font-size:1.5rem;color:var(--leaf);display:block;line-height:1.1}
-  .since span{font-size:.85rem;color:var(--muted)}
-
-  .grid{display:grid;gap:18px;margin-top:34px}
-  @media(min-width:720px){.grid{grid-template-columns:repeat(3,1fr)}.grid.two{grid-template-columns:repeat(2,1fr)}}
-  .card{background:var(--card);border:2px solid var(--line);border-radius:28px;
-    padding:26px 24px;box-shadow:0 4px 18px rgba(20,92,56,.06)}
-  .card .ico{width:48px;height:48px;margin-bottom:14px}
-  .card h3{font-size:1.18rem;margin-bottom:8px;color:var(--leaf-dark)}
-  .card p{color:var(--muted);font-size:.99rem}
-  blockquote{background:var(--card);border:2px solid var(--line);
-    border-left:6px solid var(--coral);border-radius:24px;
-    padding:24px 26px;font-size:1.06rem}
-  blockquote footer{margin-top:12px;font-size:.85rem;color:var(--muted);font-weight:700}
-  blockquote .stars{color:var(--sun);letter-spacing:.14em}
-
-  .steps{counter-reset:step;margin-top:34px;display:grid;gap:18px}
-  @media(min-width:720px){.steps{grid-template-columns:repeat(3,1fr)}}
-  .step{background:var(--card);border:2px solid var(--line);border-radius:28px;
-    padding:28px 24px 24px;position:relative}
-  .step::before{counter-increment:step;content:counter(step);position:absolute;
-    top:-16px;left:22px;width:36px;height:36px;border-radius:50% 50% 50% 6px;
-    background:var(--leaf);color:#fff;display:flex;align-items:center;
-    justify-content:center;font-weight:800}
-  .step h3{margin:8px 0 8px;font-size:1.12rem;color:var(--leaf-dark)}
-  .step p{color:var(--muted);font-size:.98rem}
-
-  .placeholder{display:inline-block;background:#fff6e0;border:1.5px dashed var(--sun);
-    color:#7a5410;border-radius:999px;padding:2px 12px;font-size:.92rem;font-weight:700}
-  .note{font-size:.88rem;color:var(--muted);margin-top:14px}
-
-  .contact-card{background:linear-gradient(160deg,var(--leaf),var(--leaf-dark));
-    color:#fff;border-radius:36px;padding:44px 30px;text-align:center;
-    position:relative;overflow:hidden}
-  .contact-card h2{color:#fff}
-  .contact-card p{color:#d9f2e2;max-width:540px;margin:0 auto 8px}
-  .contact-card .big-phone{font-size:clamp(1.5rem,6vw,2.2rem);font-weight:800;margin:18px 0 26px}
-  .contact-card .big-phone a{color:#fff;text-decoration:none}
-  .contact-meta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;
-    margin-top:28px;font-size:.95rem}
-  .contact-meta div{background:rgba(255,255,255,.12);
-    border:1.5px solid rgba(255,255,255,.35);border-radius:20px;padding:12px 18px}
-
-  footer.site{background:var(--ink);color:#a9cbb6;padding:38px 20px;
-    text-align:center;font-size:.88rem;border-radius:44px 44px 0 0;margin-top:12px}
-  footer.site .name{color:#fff;font-size:1.25rem;font-weight:800;margin-bottom:8px}
-  footer.site a{color:#d9f2e2}
-</style>
-</head>
-<body>
-
-<div class="demo-bar"><strong>Demo-Entwurf</strong> — nicht die offizielle Website von Köstlich Vegan</div>
-
-<header class="hero">
-  <!-- Leaf mark (inline SVG, no external images) -->
-  <svg class="leafmark" viewBox="0 0 100 100" aria-hidden="true">
-    <circle cx="50" cy="50" r="46" fill="#ffffff"/>
-    <path d="M50 84 C26 68 22 38 34 18 C56 14 76 26 78 46 C76 68 64 80 50 84Z" fill="#1e7a4c"/>
-    <path d="M36 78 C46 58 58 42 72 30" fill="none" stroke="#e3f5e9" stroke-width="4" stroke-linecap="round"/>
-    <circle cx="76" cy="76" r="10" fill="#ff6b57"/>
-    <circle cx="76" cy="76" r="4" fill="#ffc24d"/>
-  </svg>
-  <p class="kicker">Komplett vegan · Türkisch · Tübingen</p>
-  <h1>Köstlich <span class="accent">Vegan</span></h1>
-  <p class="sub">Türkische Küche, komplett vegan — frisch, lecker und
-     mitten in Tübingen. Alles auf der Karte ist vegan, ohne Ausnahme.</p>
-  <p><span class="badge">Das einzige komplett vegane Lokal in Tübingen</span></p>
-  <div class="rating">
-    <span class="stars">★★★★★</span>
-    <span><strong>4,8</strong> · 350+ Bewertungen auf Google</span>
-  </div>
-  <div>
-    <a class="btn" href="tel:+4970718560608">Anrufen: 07071 8560608</a>
-    <a class="btn btn-ghost" href="#besuch">So finden Sie uns</a>
-  </div>
-  <p class="addr">Lange Gasse 22 · 72070 Tübingen</p>
-</header>
-
-<section>
-  <div class="wrap">
-    <p class="eyebrow">Unsere Geschichte</p>
-    <h2>Seit 2022 komplett vegan in Tübingen</h2>
-    <p class="lead">Seit April 2022 gibt es uns in der Lange Gasse — und
-      wir sind das einzige komplett vegane Lokal in Tübingen. Türkische
-      Klassiker, komplett pflanzlich: kein „auch vegan möglich“, sondern
-      alles vegan, von Anfang an.</p>
-    <p class="lead">Ob veganes Lahmacun, ein Çiğköfte-Wrap auf die Hand
-      oder ein Tellergericht zum Sattwerden — bei uns müssen Sie nicht
-      lange fragen, was vegan ist. Es ist alles.</p>
-    <div class="since"><b>April 2022</b><span>eröffnet · Lange Gasse, Tübingen</span></div>
-  </div>
-</section>
-
-<section class="alt">
-  <div class="wrap">
-    <p class="eyebrow">Das sagen unsere Gäste</p>
-    <h2>Warum Tübingen uns liebt</h2>
-    <div class="grid">
-      <div class="card">
-        <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#e3f5e9"/><path d="M24 38 C13 30 12 16 20 10 C31 9 39 16 38 26 C37 34 31 38 24 38Z" fill="#1e7a4c"/><path d="M17 34 C21 26 27 19 34 14" fill="none" stroke="#e3f5e9" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <h3>Alles vegan</h3>
-        <p>Keine halben Sachen: Die ganze Karte ist vegan — einfach
-           aussuchen und genießen.</p>
-      </div>
-      <div class="card">
-        <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#ffe9e5"/><ellipse cx="24" cy="26" rx="14" ry="8" fill="#ffc24d"/><path d="M12 24 Q24 14 36 24 Q24 20 12 24Z" fill="#ff6b57"/><circle cx="20" cy="22" r="2.6" fill="#1e7a4c"/><circle cx="28" cy="21" r="2.6" fill="#1e7a4c"/></svg>
-        <h3>Sehr lecker, fairer Preis</h3>
-        <p>Gäste loben immer wieder Geschmack und
-           Preis-Leistungs-Verhältnis — satt und zufrieden, ohne
-           großes Geld.</p>
-      </div>
-      <div class="card">
-        <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#fff3d6"/><path d="M24 10 L28 19 L38 20 L30.5 27 L33 37 L24 31.5 L15 37 L17.5 27 L10 20 L20 19 Z" fill="#ffc24d"/></svg>
-        <h3>4,8 Sterne</h3>
-        <p>350+ Google-Bewertungen mit 4,8 Sternen — unsere Gäste
-           kommen wieder und bringen Freunde mit.</p>
-      </div>
-    </div>
-    <div class="grid two">
-      <blockquote>
-        „Veganes und gutes Lahmacun findet man selten, aber hier. Und
-        auch die Tellergerichte sind toll!“
-        <footer><span class="stars">★★★★★</span> · HappyCow-Bewertung</footer>
-      </blockquote>
-      <blockquote>
-        „The cigköfte wrap is my personal favourite.“
-        <footer><span class="stars">★★★★★</span> · HappyCow-Bewertung</footer>
-      </blockquote>
-    </div>
-    <div class="grid">
-      <blockquote style="grid-column:1/-1">
-        „Pros: Alles vegan, gutes Preis-Leistungsverhältnis, sehr lecker“
-        <footer><span class="stars">★★★★★</span> · HappyCow-Bewertung</footer>
-      </blockquote>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <p class="eyebrow">Bei uns gibt es</p>
-    <h2>Lahmacun, Wraps &amp; Tellergerichte</h2>
-    <p class="lead">Türkische Klassiker, komplett vegan zubereitet.
-      Drei Dinge, für die unsere Gäste uns besonders lieben:</p>
-    <div class="steps">
-      <div class="step">
-        <h3>Veganes Lahmacun</h3>
-        <p>Gutes veganes Lahmacun findet man selten — bei uns ist es
-           der Star, den Gäste immer wieder loben.</p>
-      </div>
-      <div class="step">
-        <h3>Çiğköfte-Wrap</h3>
-        <p>Der persönliche Favorit mancher Stammgäste — perfekt auf
-           die Hand, für unterwegs oder zwischendurch.</p>
-      </div>
-      <div class="step">
-        <h3>Tellergerichte</h3>
-        <p>Herzhafte Teller zum Sattwerden, komplett vegan und mit
-           gutem Preis-Leistungs-Verhältnis.</p>
-      </div>
-    </div>
-    <p class="note">Aktuelle Karte und Preise:
-      <span class="placeholder">[Speisekarte / Preise]</span></p>
-  </div>
-</section>
-
-<section class="alt">
-  <div class="wrap">
-    <p class="eyebrow">Gut zu wissen</p>
-    <h2>Klein &amp; fein — zum Mitnehmen gemacht</h2>
-    <p class="lead">Wir sind ein kleines Lokal: Bei uns gibt es
-      Stehtische, aber keine Sitzplätze wie in einem Restaurant.
-      Die meisten Gäste nehmen ihr Essen mit oder genießen es kurz
-      am Stehtisch — dafür geht es schnell und unkompliziert.</p>
-    <p class="lead">Einfach anrufen, bestellen und abholen — oder
-      spontan in der Lange Gasse vorbeikommen.</p>
-    <p style="margin-top:26px"><a class="btn" href="tel:+4970718560608">Anrufen: 07071 8560608</a></p>
-  </div>
-</section>
-
-<section id="besuch">
-  <div class="wrap">
-    <div class="contact-card">
-      <p class="eyebrow" style="color:#ffc24d">Besuch &amp; Kontakt</p>
-      <h2>Mitten in Tübingen</h2>
-      <p>Lange Gasse 22, 72070 Tübingen — das einzige komplett vegane
-         Lokal der Stadt. Folgen Sie uns auch auf Instagram und
-         Facebook: @kostlichvegan</p>
-      <p class="big-phone"><a href="tel:+4970718560608">07071 8560608</a></p>
-      <a class="btn" href="tel:+4970718560608">Jetzt anrufen</a>
-      <div class="contact-meta">
-        <div>Öffnungszeiten<br><span class="placeholder">[Öffnungszeiten]</span></div>
-        <div>E-Mail<br><span class="placeholder">[E-Mail-Adresse]</span></div>
-        <div>Fotos<br><span class="placeholder">[Fotos vom Lokal]</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer class="site">
-  <p class="name">Köstlich Vegan</p>
-  <p>Lange Gasse 22 · 72070 Tübingen · <a href="tel:+4970718560608">07071 8560608</a></p>
-  <p style="margin-top:14px"><span class="placeholder">[Impressum]</span>
-     &nbsp;<span class="placeholder">[Datenschutz]</span></p>
-  <p style="margin-top:14px">Demo-Entwurf — nicht die offizielle Website von Köstlich Vegan.</p>
-</footer>
-
-</body>
-</html>
+/* v4-plus: partner-level polish */
+#progress{position:fixed;top:0;left:0;height:4px;background:linear-gradient(90deg,var(--acc),var(--ink));width:0;z-index:99}
+.hero h1{background:linear-gradient(100deg,var(--ink) 55%,var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
+.art{transition:transform .5s cubic-bezier(.2,.8,.2,1)} .art:hover{transform:perspective(900px) rotateY(-4deg) rotateX(2deg) scale(1.015)}
+.art::after{content:"";position:absolute;inset:-40%;background:linear-gradient(115deg,transparent 42%,#ffffff38 50%,transparent 58%);animation:shine 5.5s ease-in-out infinite}
+@keyframes shine{0%,55%{transform:translateX(-70%)}85%,100%{transform:translateX(70%)}}
+.proof{display:grid;gap:14px;margin:-6px 0 8px}@media(min-width:700px){.proof{grid-template-columns:repeat(3,1fr)}}
+.proof div{background:var(--ink);color:var(--bg);border-radius:18px;padding:20px;text-align:center}
+.proof b{display:block;font-family:var(--font);font-size:2rem;color:var(--acc)}
+.journey{display:grid;gap:18px}@media(min-width:800px){.journey{grid-template-columns:repeat(3,1fr)}}
+.step{position:relative;padding-top:8px}.step::before{content:attr(data-n);position:absolute;top:-22px;left:18px;background:var(--acc);color:#fff;font-weight:900;border-radius:999px;padding:6px 14px}
+.card{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.btn{position:relative;overflow:hidden}.btn:active{transform:scale(.97)}
+.marquee:hover div{animation-play-state:paused}
+.reveal{transition-delay:calc(var(--i,0)*70ms)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+</style></head><body>
+<div class="demo">Demo-Entwurf — nicht die offizielle Website von Köstlich Vegan. Platzhalter werden vor Veröffentlichung mit dem Inhaber gefüllt.</div>
+<nav><div class="wrap"><div class="logo">❀ Köstlich Vegan <span>· Tübingen</span></div>
+<div class="links"><a href="#angebot">Angebot</a><a href="#speisekarte">Speisekarte</a><a href="#bewertungen">Bewertungen</a><a href="#ihre-website">Ihre Website</a><a href="#kontakt">Kontakt</a></div>
+<a class="btn" href="tel:+4970718560608">Anrufen</a></div></nav>
+<header class="hero"><div class="wrap hero-grid"><div>
+<p class="eyebrow">Komplett vegan · Türkisch · Tübingen</p><h1>Alles vegan. Ohne Ausnahme.</h1><p class="lead">Türkische Küche, komplett vegan — das einzige komplett vegane Lokal in Tübingen, seit April 2022 in der Lange Gasse. Kein „auch vegan möglich“: Es ist alles vegan.</p>
+<div class="rating"><span class="stars">★★★★★</span> 4,8 · 350+ Google-Bewertungen</div>
+<div class="ctas"><a class="btn" href="tel:+4970718560608">☎ +49 7071 8560608</a><a class="btn ghost" href="#speisekarte">Speisekarte ansehen</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=K%C3%B6stlich%20Vegan%20Lange%20Gasse%2022%2C%2072070%20T%C3%BCbingen" target="_blank" rel="noopener">Route</a></div>
+</div><div class="art reveal"><div class="badge">4,8 ★ bewertet</div><div class="motif">❀</div><p>Köstlich Vegan<br><small>[Foto-Platzhalter — Ihr echtes Foto kommt hierhin]</small></p></div>
+</div></header>
+<section style="padding:26px 0 6px"><div class="wrap"><div class="proof reveal">
+<div><b>4,8 ★</b>Google-Bewertung — echt, nicht erfunden</div>
+<div><b>350+</b>350+ Google-Bewertungen als Vertrauensbeweis</div>
+<div><b>1 Tipp</b>Anrufen, Route oder Anfrage — immer griffbereit</div></div></div></section>
+<section style="padding-top:34px"><div class="wrap"><p class="eyebrow">So wird aus Suche ein Gast</p><h2>Der Weg Ihrer Gäste — ohne Portal-Umweg</h2>
+<div class="journey">
+<article class="card step reveal" data-n="Schritt 1"><h3>Finden</h3><p>Wer in der Nähe sucht, landet auf Ihrer eigenen Seite — mit Bewertung, Zeiten und Anfahrt sofort sichtbar, statt zwischen Verzeichnis-Einträgen zu wählen.</p></article>
+<article class="card step reveal" data-n="Schritt 2"><h3>Überzeugen</h3><p>Echte Bewertungen, ehrliche Speisekarte und Ihre Geschichte beantworten die Fragen, die Gäste sonst dem Portal stellen — in Ihrem Ton, mit Ihren Fotos.</p></article>
+<article class="card step reveal" data-n="Schritt 3"><h3>Anrufen & kommen</h3><p>Ein Fingertipp zum Anruf, zur Route oder zur Anfrage. Kein Konto, kein Umweg — der Gast ist bei Ihnen, nicht bei einer Plattform.</p></article>
+</div></div></section>
+<div class="marquee"><div>Köstlich Vegan ✦ Komplett vegan · Türkisch ✦ Tübingen ✦ 4,8 ★ ✦ Köstlich Vegan ✦ Komplett vegan · Türkisch ✦ Tübingen ✦ 4,8 ★ ✦ Köstlich Vegan ✦ Komplett vegan · Türkisch ✦ Tübingen ✦ 4,8 ★ ✦ Köstlich Vegan ✦ Komplett vegan · Türkisch ✦ Tübingen ✦ 4,8 ★ ✦ Köstlich Vegan ✦ Komplett vegan · Türkisch ✦ Tübingen ✦ 4,8 ★ ✦ Köstlich Vegan ✦ Komplett vegan · Türkisch ✦ Tübingen ✦ 4,8 ★ ✦ Köstlich Vegan ✦ Komplett vegan · Türkisch ✦ Tübingen ✦ 4,8 ★ ✦ Köstlich Vegan ✦ Komplett vegan · Türkisch ✦ Tübingen ✦ 4,8 ★ ✦ </div></div>
+<section id="angebot"><div class="wrap"><p class="eyebrow">Warum Gäste kommen</p><h2>Das macht Köstlich Vegan aus</h2><div class="grid g2"><article class="card reveal"><div class="num">01</div><h3>Veganes Lahmacun</h3><p>Gutes veganes Lahmacun findet man selten — hier schon.</p></article><article class="card reveal"><div class="num">02</div><h3>Çiğköfte-Wrap</h3><p>Ein Favorit der Gäste, auf die Hand.</p></article><article class="card reveal"><div class="num">03</div><h3>Tellergerichte</h3><p>Satt und zufrieden, fairer Preis.</p></article><article class="card reveal"><div class="num">04</div><h3>Klein &amp; ehrlich</h3><p>Kleines Lokal, Stehtische / zum Mitnehmen — so ist es gedacht.</p></article></div></div></section>
+<section><div class="wrap grid g2"><div class="reveal"><p class="eyebrow">Über uns</p><h2>Persönlich statt Portal</h2><p class="lead">Seit April 2022 in der Lange Gasse: türkische Klassiker, komplett pflanzlich. Ob Lahmacun, Çiğköfte-Wrap oder Tellergericht — Sie müssen nicht fragen, was vegan ist. Es ist alles. Instagram: @kostlichvegan.</p><a class="btn" href="tel:+4970718560608">Jetzt anrufen</a></div>
+<div class="art reveal" style="aspect-ratio:auto;min-height:320px"><div class="motif">❀</div><p>[Foto-Platzhalter — Gastraum / Team / Lieblingsgericht]</p></div></div></section>
+<section id="speisekarte"><div class="wrap"><p class="eyebrow">Speisekarte</p><h2>Aus unserer Küche</h2>
+<p>Gerichte aus öffentlichen Einträgen — Preise und Fotos sind ehrlich als Platzhalter markiert und werden mit dem Inhaber gefüllt. Keine erfundenen Preise, keine fremden Fotos.</p>
+<div class="grid g3"><article class="card reveal"><div class="photo">[Foto-Platzhalter — echtes Foto folgt]</div><span class="tag">Komplett vegan </span><h3>Veganes Lahmacun</h3><p>Selten zu finden, hier geliebt</p><p class="price">[Preis]</p></article><article class="card reveal"><div class="photo">[Foto-Platzhalter — echtes Foto folgt]</div><span class="tag">Komplett vegan </span><h3>Çiğköfte-Wrap</h3><p>Gäste-Favorit</p><p class="price">[Preis]</p></article><article class="card reveal"><div class="photo">[Foto-Platzhalter — echtes Foto folgt]</div><span class="tag">Komplett vegan </span><h3>Tellergerichte</h3><p>Zum Sattwerden</p><p class="price">[Preis]</p></article><article class="card reveal"><div class="photo">[Foto-Platzhalter — echtes Foto folgt]</div><span class="tag">Komplett vegan </span><h3>Gesamte Karte</h3><p>[Speisekarte / Preise: Platzhalter]</p><p class="price">[Preis]</p></article></div></div></section>
+<section id="bewertungen" class="dark"><div class="wrap"><p class="eyebrow">Bewertungen</p><h2>4,8 Sterne — von echten Gästen</h2>
+<div class="rating"><span class="stars">★★★★★</span> 4,8 · 350+ Google-Bewertungen</div>
+<p class="lead">„Veganes und gutes Lahmacun findet man selten, aber hier. Und auch die Tellergerichte sind toll!“ — HappyCow-Bewertung. Dazu 4,8 Sterne bei 350+ Google-Bewertungen.</p><p>Keine erfundenen Zitate: Auf der echten Website erscheinen hier ausgewählte, echte Google-Bewertungen mit Namen.</p>
+<a class="btn" href="tel:+4970718560608">Selbst überzeugen — anrufen</a></div></section>
+<section id="ihre-website"><div class="wrap"><p class="eyebrow">Für den Inhaber</p><h2>Was diese Website für Köstlich Vegan leisten kann</h2>
+<p class="lead">Heute gehört Ihre Sichtbarkeit Portalen: Sie stehen neben Wettbewerbern, mit fremden Fotos und Zeiten, die Sie nicht kontrollieren. Eine eigene Website dreht das um — Ihre Bewertung, Ihre Karte, Ihre Geschichte, Ihr Anruf-Button. Sechs konkrete Hebel für dieses Haus:</p>
+<div class="grid g3"><article class="card reveal"><div class="num">01</div><p>„Vegan Tübingen“ bei Google als Nr. 1 besetzen</p></article><article class="card reveal"><div class="num">02</div><p>Einziges komplett veganes Lokal als Botschaft führen</p></article><article class="card reveal"><div class="num">03</div><p>Speisekarte statt nur Lieferplattformen zeigen</p></article><article class="card reveal"><div class="num">04</div><p>350+ Bewertungen neben jedem Anruf-Button</p></article><article class="card reveal"><div class="num">05</div><p>Erwartungen ehrlich steuern: klein, Stehtische, lecker</p></article><article class="card reveal"><div class="num">06</div><p>Eigene Seite statt nur Social Media und Portale</p></article></div></div></section>
+<section><div class="wrap"><p class="eyebrow">Fragen</p><h2>Häufige Fragen</h2><details class="reveal"><summary>Wirklich alles vegan?</summary><p>Ja — die ganze Karte ist vegan, ohne Ausnahme.</p></details><details class="reveal"><summary>Sitzplätze?</summary><p>Kleines Lokal mit Stehtischen, vieles zum Mitnehmen.</p></details><details class="reveal"><summary>Öffnungszeiten?</summary><p>[Öffnungszeiten: Platzhalter] — rufen Sie gern an.</p></details><details class="reveal"><summary>Seit wann gibt es euch?</summary><p>Seit April 2022 in der Lange Gasse.</p></details></div></section>
+<section id="kontakt"><div class="wrap grid g2"><div class="reveal"><p class="eyebrow">Anfrage</p><h2>Tisch oder Feier anfragen</h2>
+<form action="tel:+4970718560608" method="post" enctype="text/plain">
+<label>Ihr Name<input name="name" required placeholder="Name"></label>
+<label>Telefon oder E-Mail<input name="kontakt" required placeholder="Wie erreichen wir Sie?"></label>
+<label>Anliegen<select name="anliegen"><option>Tischreservierung</option><option>Feier / Veranstaltung</option><option>Bestellung / Abholung</option><option>Sonstiges</option></select></label>
+<label>Nachricht<textarea name="nachricht" rows="4" placeholder="Datum, Personen, Wünsche …"></textarea></label>
+<button class="btn" type="submit">Anfrage senden</button><small>Keine E-Mail öffentlich gefunden — bitte anrufen. [E-Mail: Platzhalter]</small></form></div>
+<div class="reveal"><p class="eyebrow">Besuch</p><h2>Zeiten & Anfahrt</h2><table><tr><td>Öffnungszeiten</td><td>[Öffnungszeiten: Platzhalter — wird bestätigt]</td></tr></table>
+<p><strong>Köstlich Vegan</strong><br>Lange Gasse 22, 72070 Tübingen<br>Telefon: <a href="tel:+4970718560608">+49 7071 8560608</a></p><p>E-Mail: [E-Mail-Adresse: Platzhalter]</p>
+<p><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=K%C3%B6stlich%20Vegan%20Lange%20Gasse%2022%2C%2072070%20T%C3%BCbingen" target="_blank" rel="noopener">In Google Maps öffnen</a></p>
+<p>[Karte / Parken / Impressum / Datenschutz: Platzhalter]</p></div></div></section>
+<footer><div class="wrap"><p><strong>Köstlich Vegan</strong> · Lange Gasse 22, 72070 Tübingen · <a href="tel:+4970718560608">+49 7071 8560608</a></p>
+<p>Demo-Entwurf — nicht die offizielle Website. Alle Angaben aus öffentlichen Einträgen; Platzhalter sind markiert.</p>
+<p>Entwurf erstellt von Iyanu David Digital Revenue System · <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/">https://iyanudavidstandardteckhome.github.io/Revenue-System/</a></p>
+<p>[Impressum] · [Datenschutz] — Platzhalter</p></div></footer>
+<div class="sticky"><a class="call" href="tel:+4970718560608">☎ Anrufen</a><a class="route" href="https://www.google.com/maps/search/?api=1&query=K%C3%B6stlich%20Vegan%20Lange%20Gasse%2022%2C%2072070%20T%C3%BCbingen" target="_blank" rel="noopener">Route</a><a class="route" href="#kontakt">Anfrage</a></div>
+<script>const o=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')));document.querySelectorAll('.reveal').forEach(el=>o.observe(el));
+const pr=document.createElement('div');pr.id='progress';document.body.appendChild(pr);
+addEventListener('scroll',()=>{const h=document.documentElement;pr.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+document.querySelectorAll('.grid').forEach(g=>[...g.children].forEach((c,i)=>c.style.setProperty('--i',i%6)));
+</script></body></html>

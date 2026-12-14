@@ -1,153 +1,245 @@
 <!DOCTYPE html>
-<html lang="de">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Peets Coffee &amp; Bar Schlitz — Kaffee, Flammkuchen, Wein &amp; Cocktails</title>
-<meta name="description" content="Peets Coffee & Bar in Schlitz: Kaffee, Belgische Waffeln, Flammkuchen, Wein und Cocktails an der Ringmauer 18. Eventlocation im Schlitzerland.">
-<style>
-  :root{
-    --cream:#faf3e7; --paper:#fffaf0; --espresso:#3b2416; --cocoa:#5a3a22;
-    --burgundy:#7a2233; --gold:#c9973f; --sage:#7d8c6f; --ink:#2c1c10;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--ink);line-height:1.6}
-  .demo-banner{background:var(--burgundy);color:#fff;text-align:center;padding:.6rem 1rem;font-family:Verdana,Geneva,sans-serif;font-size:.85rem;letter-spacing:.02em}
-  header{background:linear-gradient(160deg,var(--espresso) 0%,var(--cocoa) 70%,var(--burgundy) 130%);color:var(--cream);text-align:center;padding:3.2rem 1.2rem 2.6rem}
-  header .kicker{font-family:Verdana,Geneva,sans-serif;text-transform:uppercase;letter-spacing:.35em;font-size:.72rem;color:var(--gold)}
-  header h1{font-size:clamp(2.2rem,6vw,3.6rem);font-weight:normal;margin:.5rem 0 .3rem}
-  header h1 em{color:var(--gold)}
-  header p.sub{font-style:italic;font-size:1.08rem;opacity:.92}
-  .cup{margin:1.2rem auto .2rem;display:block}
-  .call-btn{display:inline-block;margin-top:1.4rem;background:var(--gold);color:var(--espresso);font-family:Verdana,Geneva,sans-serif;font-weight:bold;text-decoration:none;padding:.85rem 1.9rem;border-radius:999px;font-size:1rem}
-  .call-btn:hover{background:#dcb15e}
-  nav{background:var(--espresso);text-align:center;padding:.7rem 1rem}
-  nav a{color:var(--cream);text-decoration:none;font-family:Verdana,Geneva,sans-serif;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;margin:0 .9rem}
-  nav a:hover{color:var(--gold)}
-  main{max-width:920px;margin:0 auto;padding:2.4rem 1.2rem 3rem}
-  section{margin-bottom:2.8rem}
-  h2{font-size:1.7rem;font-weight:normal;color:var(--burgundy);border-bottom:2px solid var(--gold);padding-bottom:.35rem;margin-bottom:1.1rem}
-  .lead{font-size:1.08rem}
-  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
-  .card{background:var(--paper);border:1px solid #e8dcc4;border-top:4px solid var(--gold);border-radius:10px;padding:1.2rem 1.3rem;box-shadow:0 2px 8px rgba(59,36,22,.07)}
-  .card h3{color:var(--espresso);font-size:1.15rem;margin-bottom:.45rem}
-  .card p{font-size:.97rem}
-  .board{background:#2e2a26;color:#f3ead8;border:10px solid var(--cocoa);border-radius:8px;padding:1.6rem 1.8rem;box-shadow:inset 0 0 40px rgba(0,0,0,.45)}
-  .board h3{text-align:center;font-weight:normal;letter-spacing:.2em;text-transform:uppercase;font-size:1rem;color:var(--gold);margin-bottom:1rem}
-  .board ul{list-style:none}
-  .board li{display:flex;justify-content:space-between;gap:1rem;padding:.42rem 0;border-bottom:1px dashed rgba(243,234,216,.35);font-size:1.02rem}
-  .board li span:last-child{color:var(--gold);font-family:Verdana,Geneva,sans-serif;font-size:.85rem;white-space:nowrap}
-  .board .note{text-align:center;font-style:italic;margin-top:1rem;font-size:.92rem;opacity:.85}
-  .hours{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid #e8dcc4;border-radius:10px;overflow:hidden}
-  .hours td{padding:.7rem 1.1rem;border-bottom:1px solid #efe3cb}
-  .hours tr:last-child td{border-bottom:none}
-  .hours td:first-child{font-weight:bold;color:var(--espresso);width:45%}
-  .contact{background:var(--paper);border:1px solid #e8dcc4;border-radius:10px;padding:1.5rem 1.7rem;text-align:center}
-  .contact a{color:var(--burgundy)}
-  .placeholder{color:#9a7b4f;font-style:italic}
-  footer{background:var(--espresso);color:#d9c9ae;text-align:center;padding:1.6rem 1.2rem;font-size:.88rem}
-  footer .demo-note{color:var(--gold);font-family:Verdana,Geneva,sans-serif;font-size:.8rem;margin-top:.5rem}
-  @media(max-width:560px){nav a{margin:0 .45rem;font-size:.75rem}}
-</style>
-</head>
-<body>
+<!-- outstanding-v4 -->
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Peets Coffee & Bar — Café & Bar · Eventlocation im Schlitzerland in Schlitz</title>
+<meta name="description" content="Peets Coffee & Bar in Schlitz: Café & Bar · Eventlocation im Schlitzerland. 4,8 Sterne bei 49 Google-Bewertungen. Ringmauer 18, 36110 Schlitz · 0176 32146108">
+<style>:root{--bg:#f7efe3;--ink:#2e1d16;--primary:#5a2d2d;--accent:#c08a3e;--soft:#e8d7bd;--dark:#38231b;--serif:Georgia,'Times New Roman',serif;--sans:'Segoe UI',system-ui,sans-serif;--radius:18px}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden}
+::selection{background:var(--accent);color:#fff}
+#progress{position:fixed;top:0;left:0;height:4px;background:linear-gradient(90deg,var(--primary),var(--accent));width:0;z-index:99}
+.demo{background:var(--dark);color:#f5e9d5;text-align:center;padding:.5rem 1rem;font-size:.82rem;letter-spacing:.02em}
+.demo b{color:var(--accent)}
+nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:1rem;padding:.8rem clamp(1rem,4vw,3rem);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid color-mix(in srgb,var(--ink) 12%,transparent);transition:.3s}
+nav.shrunk{padding:.45rem clamp(1rem,4vw,3rem);box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.logo{font-family:var(--serif);font-weight:700;font-size:1.25rem;color:var(--ink);text-decoration:none;display:flex;gap:.6rem;align-items:center}
+.logo i{font-style:normal;background:var(--primary);color:#fff;border-radius:50%;width:2.4rem;height:2.4rem;display:grid;place-items:center;font-size:.85rem;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+nav .links{margin-left:auto;display:flex;gap:1.3rem}nav .links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem;position:relative}
+nav .links a:after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--accent);transition:.3s}nav .links a:hover:after{width:100%}
+@media(max-width:820px){nav .links{display:none}}
+.btn{display:inline-block;background:var(--primary);color:#fff!important;padding:.85rem 1.6rem;border-radius:999px;text-decoration:none;font-weight:700;box-shadow:0 10px 24px rgba(0,0,0,.22);transition:.25s;border:2px solid var(--primary)}
+.btn:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 16px 32px rgba(0,0,0,.28)}
+.btn.ghost{background:transparent;color:var(--primary)!important}
+.btn.small{padding:.55rem 1.1rem;margin-left:auto}
+.wrap{max-width:1180px;margin:auto;padding:0 clamp(1rem,4vw,2rem)}
+.hero{padding:clamp(2.5rem,7vw,5.5rem) 0 3rem;position:relative}
+.hero.split .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.hero.center{text-align:center}.hero.center .sub{margin-inline:auto}.hero.center .cta-row{justify-content:center}.hero.center .art{max-width:760px;margin:2.5rem auto 0}
+@media(max-width:860px){.hero.split .wrap{grid-template-columns:1fr}}
+.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.78rem;font-weight:800;color:var(--primary)}
+h1{font-family:var(--serif);font-size:clamp(2.4rem,6vw,4.3rem);line-height:1.08;margin:.6rem 0 1rem}
+h1 em,h2 em{color:var(--primary);font-style:italic}
+h2{font-family:var(--serif);font-size:clamp(1.9rem,4.5vw,3rem);line-height:1.15;margin:.5rem 0 1rem}
+.sub{font-size:1.13rem;max-width:34em;opacity:.92}
+.rating{display:inline-flex;gap:.5rem;align-items:center;background:var(--soft);border:1px solid color-mix(in srgb,var(--accent) 45%,transparent);padding:.45rem 1rem;border-radius:999px;font-weight:700;margin:1.2rem 0 .4rem}
+.stars{color:var(--accent);letter-spacing:.12em}
+.openbadge{display:inline-flex;gap:.45rem;align-items:center;font-weight:700;font-size:.92rem;margin-left:.6rem}
+.dot{width:.65rem;height:.65rem;border-radius:50%;background:#2e9e4f;box-shadow:0 0 0 0 rgba(46,158,79,.5);animation:pulse 1.8s infinite}
+.dot.closed{background:#c0392b;animation:none}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(46,158,79,0)}100%{box-shadow:0 0 0 0 rgba(46,158,79,0)}}
+.cta-row{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.4rem}
+.art{position:relative;border-radius:var(--radius);min-height:380px;background:linear-gradient(145deg,var(--primary),var(--dark) 70%);overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.28);display:grid;place-items:center;color:#fff;text-align:center;padding:2rem}
+.art:before{content:"";position:absolute;inset:0;opacity:.35}
+.pattern-dots .art:before{background-image:radial-gradient(rgba(255,255,255,.5) 2px,transparent 2.5px);background-size:26px 26px}
+.pattern-stripes .art:before{background:repeating-linear-gradient(45deg,rgba(255,255,255,.16) 0 14px,transparent 14px 28px)}
+.pattern-checker .art:before{background:repeating-conic-gradient(rgba(255,255,255,.14) 0 25%,transparent 0 50%);background-size:44px 44px}
+.pattern-arch .art:before{background:radial-gradient(circle at 50% 120%,transparent 58%,rgba(255,255,255,.28) 59%,transparent 62%),radial-gradient(circle at 50% 120%,transparent 40%,rgba(255,255,255,.22) 41%,transparent 44%)}
+.pattern-paisley .art:before{background:radial-gradient(ellipse 60px 90px at 20% 30%,rgba(255,255,255,.25),transparent 70%),radial-gradient(ellipse 60px 90px at 80% 70%,rgba(255,255,255,.25),transparent 70%)}
+.pattern-swirl .art:before{background:repeating-radial-gradient(circle at 80% 15%,rgba(255,255,255,.2) 0 3px,transparent 3px 26px)}
+.pattern-chalk .art:before{background-image:radial-gradient(rgba(255,255,255,.35) 1.5px,transparent 2px);background-size:18px 18px}
+.art .mono{font-family:var(--serif);font-size:clamp(4rem,10vw,7rem);line-height:1;position:relative;text-shadow:0 12px 30px rgba(0,0,0,.4)}
+.art p{position:relative;max-width:26em}
+.art .ph{position:absolute;bottom:1rem;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.45);padding:.3rem .9rem;border-radius:999px;font-size:.8rem;white-space:nowrap}
+.badge{position:absolute;top:1.1rem;right:1.1rem;background:var(--accent);color:#fff;font-weight:800;border-radius:50%;width:6.2rem;height:6.2rem;display:grid;place-items:center;text-align:center;font-size:.8rem;line-height:1.25;padding:.6rem;transform:rotate(8deg);animation:float 4s ease-in-out infinite;box-shadow:0 14px 28px rgba(0,0,0,.3);z-index:2}
+@keyframes float{50%{transform:rotate(3deg) translateY(-9px)}}
+.marquee{background:var(--dark);color:#f5e9d5;overflow:hidden;padding:.75rem 0;transform:rotate(-.6deg) scale(1.02)}
+.marquee div{display:flex;gap:2.5rem;white-space:nowrap;width:max-content;animation:scroll 26s linear infinite;font-family:var(--serif);font-size:1.05rem}
+.marquee span:after{content:"✦";margin-left:2.5rem;color:var(--accent)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:clamp(3rem,7vw,5rem) 0}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+.feat{border-top:3px solid var(--accent);padding-top:1rem}
+.feat b.num{font-family:var(--serif);font-size:2rem;color:var(--primary);opacity:.55}
+.feat h3,.card h3{font-family:var(--serif);margin:.3rem 0 .4rem;font-size:1.25rem}
+.paths{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.path{border-radius:var(--radius);padding:2.2rem;background:var(--soft);transition:.3s}
+.path:nth-child(2){background:var(--dark);color:#f7ead9}
+.path:hover{transform:translateY(-6px)}
+.dark{background:var(--dark);color:#f7ead9}.dark h2 em{color:var(--accent)}
+.dark .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+@media(max-width:860px){.dark .wrap{grid-template-columns:1fr}}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:1.4rem;text-align:center}
+.stat b{font-family:var(--serif);font-size:2.3rem;color:var(--accent);display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.4rem}
+.card{background:color-mix(in srgb,var(--bg) 55%,#fff);border:1px solid color-mix(in srgb,var(--ink) 10%,transparent);border-radius:var(--radius);overflow:hidden;transition:.3s;display:flex;flex-direction:column}
+body.darkbg .card{background:#241a12;color:#f7ead9}
+.card:hover{transform:translateY(-7px) rotate(-.4deg);box-shadow:0 24px 44px rgba(0,0,0,.18)}
+.card .img{height:150px;background:linear-gradient(135deg,var(--accent),var(--primary));display:grid;place-items:center;color:#fff;font-family:var(--serif);font-size:2.6rem;position:relative}
+.card .img small{position:absolute;bottom:.55rem;right:.7rem;font-family:var(--sans);font-size:.72rem;background:rgba(0,0,0,.45);padding:.18rem .6rem;border-radius:999px}
+.card .body{padding:1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{align-self:flex-start;background:var(--soft);color:var(--primary);font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:.25rem .7rem;border-radius:999px}
+.price{margin-top:auto;font-weight:800;color:var(--primary)}
+.banner{border-radius:var(--radius);background:linear-gradient(120deg,var(--primary),var(--dark));color:#fff;padding:clamp(2.2rem,6vw,4rem);text-align:center;position:relative;overflow:hidden}
+.banner h2{color:#fff}.banner h2 em{color:var(--accent)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem}
+.step{background:var(--soft);border-radius:var(--radius);padding:2rem;position:relative}
+.step b{font-family:var(--serif);font-size:3rem;color:var(--primary);opacity:.35;position:absolute;top:.6rem;right:1.2rem}
+.reviews{background:var(--soft)}
+.rev{background:color-mix(in srgb,var(--bg) 60%,#fff);border-radius:var(--radius);padding:1.8rem}
+body.darkbg .rev{background:#241a12}
+.rev .stars{font-size:1.2rem}
+.value-sec{background:linear-gradient(160deg,var(--dark),var(--primary) 160%);color:#f7ead9}
+.value-sec h2{color:#fff}.value-sec h2 em{color:var(--accent)}
+.vcard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:1.7rem;transition:.3s}
+.vcard:hover{background:rgba(255,255,255,.13);transform:translateY(-6px)}
+.vcard .ic{font-size:1.7rem;color:var(--accent)}
+details{background:color-mix(in srgb,var(--bg) 55%,#fff);border:1px solid color-mix(in srgb,var(--ink) 12%,transparent);border-radius:16px;padding:1.1rem 1.4rem;margin-bottom:.8rem}
+body.darkbg details{background:#241a12}
+summary{font-weight:700;cursor:pointer;font-family:var(--serif);font-size:1.08rem}
+details p{margin-top:.6rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}@media(max-width:860px){.two{grid-template-columns:1fr}}
+form{display:grid;gap:.9rem}
+label{font-weight:700;font-size:.92rem;display:grid;gap:.35rem}
+input,textarea,select{padding:.85rem 1rem;border-radius:14px;border:1.5px solid color-mix(in srgb,var(--ink) 25%,transparent);font:inherit;background:#fff;color:#222;width:100%}
+input:focus,textarea:focus{outline:3px solid color-mix(in srgb,var(--accent) 55%,transparent);border-color:var(--primary)}
+table{width:100%;border-collapse:collapse}td{padding:.55rem 0;border-bottom:1px dashed color-mix(in srgb,var(--ink) 22%,transparent)}td:last-child{text-align:right;font-weight:700}
+footer{background:var(--dark);color:#e9dcc6;padding:3rem 0 7rem}
+footer a{color:var(--accent)}
+.sticky{position:fixed;bottom:0;left:0;right:0;z-index:60;display:flex;gap:.6rem;padding:.65rem;background:color-mix(in srgb,var(--dark) 94%,transparent);backdrop-filter:blur(10px)}
+.sticky a{flex:1;text-align:center;padding:.9rem;border-radius:999px;font-weight:800;text-decoration:none}
+.sticky .call{background:var(--accent);color:#fff}.sticky .route{background:#fff;color:#222}
+@media(min-width:861px){.sticky{left:auto;right:1.2rem;bottom:1.2rem;border-radius:999px;box-shadow:0 18px 40px rgba(0,0,0,.3)}.sticky a{padding:.85rem 1.6rem}}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head>
+<body class="pattern-chalk">
+<div id="progress"></div>
+<div class="demo">Demo-Entwurf — nicht die offizielle Website von Peets Coffee & Bar. <b>So könnte Ihre eigene Website aussehen.</b></div>
+<nav><a class="logo" href="#top"><i>P&J</i>Peets Coffee & Bar</a>
+<div class="links"><a href="#angebot">Angebot</a><a href="#ueber-uns">Über uns</a><a href="#speisekarte">Speisekarte</a><a href="#bewertungen">Bewertungen</a><a href="#kontakt">Kontakt</a><a href="#ihre-website">Ihre Website</a></div>
+<a class="btn small" href="tel:+4917632146108">✆ 0176 32146108</a></nav>
 
-<div class="demo-banner">Website-Entwurf (Demo) — noch nicht veröffentlicht. Inhalte mit [Platzhalter] werden vor dem Livegang gemeinsam gefüllt.</div>
+<header class="hero center" id="top"><div class="wrap">
+<div>
+<p class="eyebrow">Café & Bar · Eventlocation im Schlitzerland · Schlitz</p>
+<h1>Kaffee & Waffeln am Tag — <em>Flammkuchen & Cocktails am Abend.</em></h1>
+<p class="sub">Pete & Janett führen ihre Coffee & Bar an der Ringmauer in Schlitz: Wein, Flammkuchen, Kaffee, Belgische Waffeln und Cocktails — und Raum für Ihre Feier.</p>
+<div><span class="rating"><span class="stars">★★★★★</span> 4,8 · 49 Google-Bewertungen</span><span class="openbadge" id="openBadge"></span></div>
+<div class="cta-row"><a class="btn" href="tel:+4917632146108">✆ Jetzt anrufen: 0176 32146108</a><a class="btn ghost" href="#speisekarte">Speisekarte entdecken</a></div>
+<p style="margin-top:1rem;opacity:.85">📍 Ringmauer 18, 36110 Schlitz</p>
+</div>
+<div class="art reveal"><div class="badge">4,8 ★<br>49 Bewertungen</div><div><div class="mono">P&J</div><p>Peets Coffee & Bar · Schlitz</p></div><span class="ph">[Foto-Platzhalter: Ihr schönstes Foto kommt hierher]</span></div>
+</div></header>
 
-<header>
-  <div class="kicker">Schlitz · Ringmauer 18</div>
-  <h1>Peets <em>Coffee &amp; Bar</em></h1>
-  <p class="sub">Kaffee &amp; Belgische Waffeln am Tag — Flammkuchen, Wein &amp; Cocktails am Abend.</p>
-  <svg class="cup" width="120" height="86" viewBox="0 0 120 86" role="img" aria-label="Kaffeetasse">
-    <path d="M38 18 q4 -8 0 -14 M58 18 q4 -8 0 -14 M78 18 q4 -8 0 -14" stroke="#c9973f" stroke-width="3" fill="none" stroke-linecap="round"/>
-    <path d="M22 30 h66 v16 a24 24 0 0 1 -24 24 h-18 a24 24 0 0 1 -24 -24 z" fill="#faf3e7"/>
-    <path d="M88 36 h6 a12 12 0 0 1 0 24 h-8" fill="none" stroke="#faf3e7" stroke-width="5"/>
-    <ellipse cx="55" cy="80" rx="42" ry="4" fill="#c9973f"/>
-    <path d="M40 46 q15 -8 30 0" stroke="#7a2233" stroke-width="3" fill="none" stroke-linecap="round"/>
-  </svg>
-  <a class="call-btn" href="tel:+4917632146108">Anrufen: 0176 32146108</a>
-</header>
+<div class="marquee" aria-hidden="true"><div><span>Kaffee</span><span>Belgische Waffeln</span><span>Flammkuchen</span><span>Wein</span><span>Cocktails</span><span>Chai Latte</span><span>Events</span><span>Kaffee</span><span>Belgische Waffeln</span><span>Flammkuchen</span><span>Wein</span><span>Cocktails</span><span>Chai Latte</span><span>Events</span></div></div>
 
-<nav>
-  <a href="#willkommen">Willkommen</a>
-  <a href="#angebot">Angebot</a>
-  <a href="#karte">Von der Tafel</a>
-  <a href="#zeiten">Öffnungszeiten</a>
-  <a href="#kontakt">Kontakt</a>
-</nav>
+<section id="angebot"><div class="wrap">
+<p class="eyebrow">Warum Gäste kommen</p><h2>Das macht Peets Coffee & Bar <em>besonders</em></h2>
+<div class="feats"><div class="feat reveal"><b class="num">01</b><h3>Von Pete & Janett</h3><p>Persönlich geführt — Gastgeber mit Herz, keine Kette.</p></div><div class="feat reveal"><b class="num">02</b><h3>Süße Auszeit</h3><p>Belgische Waffeln, Pancakes, Blaubeer-Cheesecake, Bellini-Torte.</p></div><div class="feat reveal"><b class="num">03</b><h3>Abends Bar</h3><p>Flammkuchen, Wein und Cocktails am Freitag- und Samstagabend.</p></div><div class="feat reveal"><b class="num">04</b><h3>Eventlocation</h3><p>Ihre Feier im Schlitzerland — Reservierungen gern entgegen.</p></div></div>
+<div class="paths" style="margin-top:2.5rem"><div class="path reveal"><h3 style="font-family:var(--serif);font-size:1.6rem">Café & Kuchen</h3><p style="margin:.6rem 0 1.2rem">Sonntags ab 11 Uhr: Kaffee, Waffeln und Torte.</p><a class="btn" href="#kontakt">Zeiten ansehen</a></div><div class="path reveal"><h3 style="font-family:var(--serif);font-size:1.6rem">Abends & Events</h3><p style="margin:.6rem 0 1.2rem">Flammkuchen, Cocktails — oder Ihre eigene Feier.</p><a class="btn" href="#anfrage">Event anfragen</a></div></div>
+</div></section>
 
-<main>
+<section class="dark" id="ueber-uns"><div class="wrap">
+<div class="reveal"><p class="eyebrow" style="color:var(--accent)">Über uns</p><h2>Willkommen bei Pete & Janett</h2><p style="font-size:1.08rem">Mitten in Schlitz, an der Ringmauer 18, führen Pete & Janett ihre Coffee & Bar: ein Ort für guten Kaffee und hausgemachte Kuchen — und am Wochenende für Flammkuchen, Wein und Cocktails. Als Eventlocation im Schlitzerland ist das Peets auch der Rahmen für Ihre Feier. [Platzhalter: ein bis zwei Sätze zur Geschichte des Hauses und ein Foto vom Gastraum.]</p>
+<div class="cta-row"><a class="btn" href="#anfrage">Anfrage senden</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Peets+Coffee+&amp;+Bar+Ringmauer+18,+36110+Schlitz" target="_blank" rel="noopener" style="color:#fff!important;border-color:#fff">Route planen</a></div></div>
+<div class="stats reveal">
+<div class="stat"><b>4,8 ★</b>Google-Bewertung</div>
+<div class="stat"><b><span data-count="49">0</span>+</b>Google-Bewertungen</div>
+<div class="stat"><b>Schlitz</b>Ringmauer 18</div>
+<div class="stat"><b>1 Tipp</b>bis zum Anruf</div>
+</div></div></section>
 
-  <section id="willkommen">
-    <h2>Willkommen bei Pete &amp; Janett</h2>
-    <p class="lead">Mitten in Schlitz, an der Ringmauer 18, führen Pete &amp; Janett ihre Coffee &amp; Bar: ein Ort für guten Kaffee und hausgemachte Kuchen — und am Wochenende für Flammkuchen, Wein und Cocktails. Als Eventlocation im Schlitzerland ist das Peets auch der Rahmen für Ihre Feier. <span class="placeholder">[Platzhalter: ein bis zwei Sätze zur Geschichte des Hauses und ein Foto vom Gastraum.]</span></p>
-  </section>
+<section id="speisekarte"><div class="wrap">
+<p class="eyebrow">Speisekarte</p><h2>Was Gäste bei uns <em>lieben</em></h2>
+<p style="max-width:44em;margin-bottom:2rem">Eine Auswahl aus unserer Küche. <b>[Platzhalter:</b> vollständige Speisekarte mit Preisen und Ihren eigenen Fotos ergänzen wir gemeinsam vor dem Livegang.<b>]</b></p>
+<div class="grid"><article class="card reveal"><div class="img">P&J<small>[Foto-Platzhalter]</small></div><div class="body"><span class="tag">Kaffee</span><h3>Kaffee & Spezialitäten</h3><p>Von der Tasse Kaffee bis zum Chai Latte.</p><p class="price">[Preis]</p></div></article><article class="card reveal"><div class="img">P&J<small>[Foto-Platzhalter]</small></div><div class="body"><span class="tag">Süßes</span><h3>Belgische Waffeln</h3><p>Der süße Klassiker des Hauses.</p><p class="price">[Preis]</p></div></article><article class="card reveal"><div class="img">P&J<small>[Foto-Platzhalter]</small></div><div class="body"><span class="tag">Süßes</span><h3>Pancakes</h3><p>Fluffig und frisch gemacht.</p><p class="price">[Preis]</p></div></article><article class="card reveal"><div class="img">P&J<small>[Foto-Platzhalter]</small></div><div class="body"><span class="tag">Kuchen</span><h3>Blaubeer-Cheesecake</h3><p>Hausgemacht — wie unsere Kuchen.</p><p class="price">[Preis]</p></div></article><article class="card reveal"><div class="img">P&J<small>[Foto-Platzhalter]</small></div><div class="body"><span class="tag">Kuchen</span><h3>Bellini-Torte</h3><p>Für den besonderen Moment.</p><p class="price">[Preis]</p></div></article><article class="card reveal"><div class="img">P&J<small>[Foto-Platzhalter]</small></div><div class="body"><span class="tag">Abends</span><h3>Flammkuchen, Wein & Cocktails</h3><p>Freitag- und Samstagabend an der Bar. [Varianten-Platzhalter]</p><p class="price">[Preis]</p></div></article></div>
+</div></section>
 
-  <section id="angebot">
-    <h2>Unser Angebot</h2>
-    <div class="cards">
-      <div class="card">
-        <h3>Kaffee &amp; Süßes</h3>
-        <p>Von der Tasse Kaffee über Chai Latte bis zu Belgischen Waffeln, Pancakes, Blaubeer-Cheesecake und Bellini-Torte — süße Auszeit inklusive.</p>
-      </div>
-      <div class="card">
-        <h3>Flammkuchen &amp; Wein</h3>
-        <p>Am Freitag- und Samstagabend gibt es Flammkuchen und Wein in gemütlicher Bar-Atmosphäre. <span class="placeholder">[Platzhalter: Flammkuchen-Varianten und Weinauswahl.]</span></p>
-      </div>
-      <div class="card">
-        <h3>Cocktails &amp; Events</h3>
-        <p>Cocktails an der Bar — und Platz für Ihre Veranstaltung: Das Peets ist Eventlocation im Schlitzerland. Reservierungen nehmen wir gern entgegen.</p>
-      </div>
-    </div>
-  </section>
+<section style="padding-top:0"><div class="wrap"><div class="banner reveal">
+<p class="eyebrow" style="color:var(--accent)">Peets Coffee & Bar · Schlitz</p>
+<h2>4,8 Sterne sprechen für sich — <em>überzeugen Sie sich selbst.</em></h2>
+<p style="margin-bottom:1.6rem">Ringmauer 18, 36110 Schlitz · 0176 32146108</p>
+<a class="btn" href="tel:+4917632146108" style="background:var(--accent);border-color:var(--accent)">✆ 0176 32146108 anrufen</a>
+</div></div></section>
 
-  <section id="karte">
-    <h2>Von der Tafel</h2>
-    <div class="board">
-      <h3>Peets Coffee &amp; Bar</h3>
-      <ul>
-        <li><span>Kaffee &amp; Kaffeespezialitäten</span><span>[Preis]</span></li>
-        <li><span>Chai Latte</span><span>[Preis]</span></li>
-        <li><span>Belgische Waffeln</span><span>[Preis]</span></li>
-        <li><span>Pancakes</span><span>[Preis]</span></li>
-        <li><span>Blaubeer-Cheesecake</span><span>[Preis]</span></li>
-        <li><span>Bellini-Torte</span><span>[Preis]</span></li>
-        <li><span>Flammkuchen</span><span>[Preis]</span></li>
-        <li><span>Wein &amp; Cocktails</span><span>[Preis]</span></li>
-      </ul>
-      <p class="note">[Platzhalter: vollständige Karte mit Preisen wird hier eingesetzt.]</p>
-    </div>
-  </section>
+<section style="padding-top:0"><div class="wrap">
+<p class="eyebrow">So einfach geht's</p><h2>In drei Schritten <em>bei uns</em></h2>
+<div class="steps"><div class="step reveal"><b>1</b><h3 style="font-family:var(--serif)">Anfragen</h3><p>Reservierung oder Event — kurz anrufen genügt.</p></div><div class="step reveal"><b>2</b><h3 style="font-family:var(--serif)">Ankommen</h3><p>Ringmauer 18, mitten in Schlitz.</p></div><div class="step reveal"><b>3</b><h3 style="font-family:var(--serif)">Genießen</h3><p>Waffeln, Flammkuchen oder Cocktails — Pete & Janett freuen sich.</p></div></div>
+</div></section>
 
-  <section id="zeiten">
-    <h2>Öffnungszeiten</h2>
-    <table class="hours">
-      <tr><td>Freitag</td><td>18:00 – 23:00 Uhr</td></tr>
-      <tr><td>Samstag</td><td>18:00 – 23:00 Uhr</td></tr>
-      <tr><td>Sonntag</td><td>11:00 – 22:00 Uhr</td></tr>
-      <tr><td>Montag – Donnerstag</td><td><span class="placeholder">[Platzhalter: Öffnungszeiten / Ruhetage eintragen]</span></td></tr>
-    </table>
-    <p style="margin-top:.8rem">Für Veranstaltungen und Reservierungen sprechen Sie uns einfach an — auch außerhalb der Öffnungszeiten nach Absprache. <span class="placeholder">[Platzhalter: falls zutreffend bestätigen.]</span></p>
-  </section>
+<section class="reviews" id="bewertungen"><div class="wrap">
+<p class="eyebrow">Bewertungen</p><h2>Das sagen <em>unsere Gäste</em></h2>
+<p style="margin-bottom:2rem"><span class="stars" style="font-size:1.3rem">★★★★★</span> <b>4,8 von 5 Sternen bei 49 Google-Bewertungen.</b></p>
+<div class="grid"><div class="rev reveal"><div class="stars">★★★★★</div><h3 style="font-family:var(--serif);margin:.4rem 0">4,8 Sterne</h3><p>bei 49 Google-Bewertungen — Schlitz liebt sein Peets.</p></div><div class="rev reveal"><div class="stars">★★★★★</div><h3 style="font-family:var(--serif);margin:.4rem 0">Persönlich geführt</h3><p>Pete & Janett stehen selbst hinter der Theke — das schmeckt man.</p></div><div class="rev reveal"><div class="stars">★★★★★</div><h3 style="font-family:var(--serif);margin:.4rem 0">Café, Bar & Eventlocation</h3><p>Drei gute Gründe für einen Besuch an der Ringmauer.</p></div></div>
+</div></section>
 
-  <section id="kontakt">
-    <h2>Kontakt &amp; Anfahrt</h2>
-    <div class="contact">
-      <p><strong>Peets Coffee &amp; Bar</strong><br>
-      Ringmauer 18 · 36110 Schlitz</p>
-      <p style="margin-top:.8rem">Telefon: <a href="tel:+4917632146108">0176 32146108</a><br>
-      E-Mail: <a href="mailto:peetscoffeebar@gmail.com">peetscoffeebar@gmail.com</a></p>
-      <p style="margin-top:.8rem"><span class="placeholder">[Platzhalter: Karte / Anfahrt und Parkhinweise.]</span></p>
-      <a class="call-btn" href="tel:+4917632146108">Jetzt anrufen &amp; reservieren</a>
-    </div>
-  </section>
+<section class="value-sec" id="ihre-website"><div class="wrap">
+<p class="eyebrow" style="color:var(--accent)">Für den Inhaber</p>
+<h2>Eine Website, die für Peets Coffee & Bar <em>arbeitet</em> — nicht nur existiert.</h2>
+<p style="max-width:46em;margin-bottom:2.2rem">Dieser Entwurf zeigt, was eine eigene Website für Sie leistet: Sie werden gefunden, Ihre 4,8 Sterne verkaufen mit, und aus jedem Besuch wird ein Anruf, eine Reservierung oder eine Feier-Anfrage. Schnell, mobil-first, ohne Portal-Abhängigkeit.</p>
+<div class="grid"><div class="vcard reveal"><div class="ic">◎</div><h3 style="font-family:var(--serif);margin:.4rem 0">Gefunden werden, wenn es zählt</h3><p>Wer „Café & Bar Schlitz“ googelt, findet Sie — mit eigener Seite statt nur Portal-Einträgen.</p></div><div class="vcard reveal"><div class="ic">☰</div><h3 style="font-family:var(--serif);margin:.4rem 0">Speisekarte, die Appetit macht</h3><p>Ihre Gerichte mit Fotos und Preisen — jederzeit aktuell, ohne PDF-Chaos. [Preise pflegen wir gemeinsam ein.]</p></div><div class="vcard reveal"><div class="ic">✆</div><h3 style="font-family:var(--serif);margin:.4rem 0">Anruf & Anfrage mit einem Tipp</h3><p>Telefon 0176 32146108 und Anfrageformular auf jedem Bildschirm — aus Besuchern werden Gäste.</p></div><div class="vcard reveal"><div class="ic">◷</div><h3 style="font-family:var(--serif);margin:.4rem 0">Öffnungszeiten, die stimmen</h3><p>Live-Status „Jetzt geöffnet“ direkt auf der Seite — wie oben in diesem Entwurf, aus Ihren echten Zeiten.</p></div><div class="vcard reveal"><div class="ic">★</div><h3 style="font-family:var(--serif);margin:.4rem 0">Vertrauen, das man sieht</h3><p>Ihre 4,8 Sterne bei 49 Google-Bewertungen stehen prominent bei jedem Button — Ihr stärkstes Argument.</p></div><div class="vcard reveal"><div class="ic">✦</div><h3 style="font-family:var(--serif);margin:.4rem 0">Events, die sich selbst verkaufen</h3><p>Ihre Eventlocation bekommt eine eigene Anfrage-Strecke — Feiern werden planbar statt Zufall.</p></div></div>
+<p style="margin-top:2rem">Entwurf erstellt von Iyanu David Digital Revenue System · Portfolio: <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/" target="_blank" rel="noopener" style="color:var(--accent)">https://iyanudavidstandardteckhome.github.io/Revenue-System/</a></p>
+</div></section>
 
-</main>
+<section id="faq"><div class="wrap">
+<p class="eyebrow">Häufige Fragen</p><h2>Gut zu <em>wissen</em></h2>
+<div style="max-width:820px"><details class='reveal'><summary>Kann ich reservieren?</summary><p>Ja, Reservierungen nehmen wir gern entgegen — anrufen oder Formular nutzen.</p></details><details class='reveal'><summary>Kann ich bei Ihnen feiern?</summary><p>Ja, das Peets ist Eventlocation im Schlitzerland — sprechen Sie uns einfach an.</p></details><details class='reveal'><summary>Wann haben Sie geöffnet?</summary><p>Freitag und Samstag 18:00–23:00, Sonntag 11:00–22:00 Uhr. [Weitere Zeiten werden ergänzt.]</p></details><details class='reveal'><summary>Was gibt es Süßes?</summary><p>Belgische Waffeln, Pancakes, Blaubeer-Cheesecake und Bellini-Torte.</p></details><details class='reveal'><summary>Wo finde ich Sie?</summary><p>Ringmauer 18, 36110 Schlitz.</p></details></div>
+</div></section>
 
-<footer>
-  Peets Coffee &amp; Bar · Ringmauer 18 · 36110 Schlitz · <span class="placeholder">[Platzhalter: Impressum &amp; Datenschutz]</span>
-  <div class="demo-note">Dies ist ein unverbindlicher Website-Entwurf (Demo), keine offizielle Website des Betriebs.</div>
-</footer>
+<section id="anfrage" style="padding-top:0"><div class="wrap"><div class="two">
+<div class="reveal"><p class="eyebrow">Anfrage</p><h2>Tisch, Feier oder Frage? <em>Schreiben Sie uns.</em></h2>
+<p>Formular ausfüllen — Ihr E-Mail-Programm öffnet sich mit der fertigen Nachricht an peetscoffeebar@gmail.com. Oder einfach anrufen: <a href="tel:+4917632146108"><b>0176 32146108</b></a>.</p></div>
+<form id="enquiry" class="reveal">
+<label>Ihr Name<input name="name" required autocomplete="name"></label>
+<label>Telefon<input name="phone" type="tel" autocomplete="tel"></label>
+<label>Wunschtermin<input name="date" type="date"></label>
+<label>Personen<input name="guests" type="number" min="1" max="200"></label>
+<label>Nachricht<textarea name="msg" rows="4" placeholder="Worum geht es?"></textarea></label>
+<button class="btn" type="submit" style="cursor:pointer;font:inherit">Anfrage per E-Mail senden</button>
+</form>
+</div></div></section>
 
-</body>
-</html>
+<section id="kontakt" style="padding-top:0"><div class="wrap"><div class="two">
+<div class="reveal"><p class="eyebrow">Öffnungszeiten</p><h2>Wann wir <em>da sind</em></h2><table><tr><td>Freitag & Samstag</td><td>18:00–23:00</td></tr><tr><td>Sonntag</td><td>11:00–22:00</td></tr><tr><td>Montag–Donnerstag</td><td>[Öffnungszeiten / Ruhetage eintragen]</td></tr></table>
+<p style="margin-top:.8rem"><span class="openbadge" id="openBadge2"></span></p></div>
+<div class="reveal"><p class="eyebrow">Standort</p><h2>So finden Sie <em>uns</em></h2>
+<p style="font-size:1.1rem"><b>Peets Coffee & Bar</b><br>Ringmauer 18, 36110 Schlitz<br>✆ <a href="tel:+4917632146108">0176 32146108</a><br>✉ <a href="mailto:peetscoffeebar@gmail.com">peetscoffeebar@gmail.com</a></p>
+<div class="cta-row"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Peets+Coffee+&amp;+Bar+Ringmauer+18,+36110+Schlitz" target="_blank" rel="noopener">Route planen</a><a class="btn ghost" href="tel:+4917632146108">Anrufen</a></div>
+<p style="margin-top:1rem;opacity:.8">[Platzhalter: Karte, Parkhinweise und Fotos werden hier ergänzt.]</p></div>
+</div></div></section>
+
+<footer><div class="wrap">
+<p style="font-family:var(--serif);font-size:1.5rem;color:#fff">Peets Coffee & Bar</p>
+<p>Café & Bar · Eventlocation im Schlitzerland · Ringmauer 18, 36110 Schlitz · 0176 32146108</p>
+<p style="margin-top:1.2rem">Demo-Entwurf — nicht die offizielle Website. Alle Angaben ohne Gewähr; Platzhalter werden vor einem Livegang mit dem Inhaber gefüllt. [Impressum] · [Datenschutz]</p>
+<p style="margin-top:.8rem">Entwurf erstellt von Iyanu David Digital Revenue System — <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/" target="_blank" rel="noopener">Portfolio ansehen</a></p>
+</div></footer>
+
+<div class="sticky"><a class="call" href="tel:+4917632146108">✆ Anrufen</a><a class="route" href="https://www.google.com/maps/search/?api=1&query=Peets+Coffee+&amp;+Bar+Ringmauer+18,+36110+Schlitz" target="_blank" rel="noopener">Route</a><a class="route" href="#anfrage">Anfrage</a></div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';document.querySelector('nav').classList.toggle('shrunk',h.scrollTop>60)},{passive:true});
+// animated counters
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const end=+e.target.dataset.count,t0=performance.now();const tick=t=>{const p=Math.min((t-t0)/1400,1);e.target.textContent=Math.round(end*(1-Math.pow(1-p,3))).toLocaleString('de-DE');if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+// open-now badge from real hours (Mon=0)
+(function(){const H=[null, null, null, null, [[18, 23]], [[18, 23]], [[11, 22]]],el=document.getElementById('openBadge');if(!el)return;const n=new Date(),d=(n.getDay()+6)%7,now=n.getHours()+n.getMinutes()/60,today=H[d];
+const fmt=v=>String(Math.floor(v)).padStart(2,'0')+':'+String(Math.round((v%1)*60)).padStart(2,'0');
+if(today===null){el.innerHTML='Öffnungszeiten siehe unten';return}
+const cur=today.find(([a,b])=>now>=a&&now<b);
+if(cur){el.innerHTML='<span class="dot"></span> Jetzt geöffnet · bis '+fmt(cur[1])+' Uhr';return}
+let msg='Aktuell geschlossen';
+const later=today.find(([a])=>now<a);
+if(later)msg+=' · öffnet heute um '+fmt(later[0])+' Uhr';
+else{for(let i=1;i<8;i++){const nd=H[(d+i)%7];if(nd&&nd.length){msg+=' · öffnet '+(i===1?'morgen':['Mo','Di','Mi','Do','Fr','Sa','So'][(d+i)%7])+' um '+fmt(nd[0][0])+' Uhr';break}}}
+el.innerHTML='<span class="dot closed"></span> '+msg;})();
+// enquiry form -> mailto (demo, no fake backend)
+document.getElementById('enquiry').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);
+const body=['Name: '+f.get('name'),'Telefon: '+f.get('phone'),'Wunschtermin: '+(f.get('date')||'-'),'Personen: '+(f.get('guests')||'-'),'','Nachricht:',f.get('msg')||''].join('\n');
+location.href='mailto:peetscoffeebar@gmail.com?subject='+encodeURIComponent('Anfrage über die Website')+'&body='+encodeURIComponent(body);});
+
+document.getElementById('openBadge2').innerHTML=document.getElementById('openBadge').innerHTML;
+</script>
+</body></html>

@@ -1,155 +1,149 @@
 <!DOCTYPE html>
-<html lang="de">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Eiscafé Venezia Illingen — Eis, Kuchen &amp; Frühstück</title>
-<meta name="description" content="Eiscafé Venezia in Illingen (Saar): italienisches Eis, Kuchen, Frühstück und Café an der Hauptstraße 44. Täglich 9–22 Uhr.">
-<style>
-  :root{
-    --ink:#2b2118; --cream:#fff8ee; --paper:#fdf3e3;
-    --rose:#c94f6d; --rose-d:#a63a55; --pistachio:#7a9b57;
-    --gold:#d9a441; --teal:#2e6f6a; --line:#e8d5b5;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--cream);line-height:1.6}
-  .demo-bar{background:var(--ink);color:#ffe9c4;text-align:center;padding:.55rem 1rem;font-family:Verdana,sans-serif;font-size:.8rem;letter-spacing:.02em}
-  .demo-bar strong{color:#fff}
-  header{background:linear-gradient(160deg,#fdf3e3 0%,#fbe3cf 55%,#f6cfae 100%);border-bottom:3px double var(--gold);padding:2.6rem 1.2rem 2rem;text-align:center;position:relative;overflow:hidden}
-  .arches{display:flex;justify-content:center;gap:.7rem;margin-bottom:1.1rem}
-  .arches span{display:block;width:34px;height:52px;border:2px solid var(--rose);border-bottom:none;border-radius:17px 17px 0 0;opacity:.55}
-  .arches span:nth-child(2){border-color:var(--gold);height:64px}
-  .arches span:nth-child(3){border-color:var(--teal)}
-  .kicker{font-family:Verdana,sans-serif;font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:var(--rose-d)}
-  h1{font-size:clamp(2.2rem,7vw,3.6rem);font-weight:normal;line-height:1.12;margin:.4rem 0 .3rem}
-  h1 em{color:var(--rose);font-style:italic}
-  .tagline{font-style:italic;color:#6b5540;max-width:34rem;margin:0 auto}
-  .hero-cta{margin-top:1.5rem;display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
-  .btn{display:inline-block;padding:.8rem 1.6rem;border-radius:999px;text-decoration:none;font-family:Verdana,sans-serif;font-size:.9rem;font-weight:bold}
-  .btn-call{background:var(--rose);color:#fff;box-shadow:0 4px 14px rgba(201,79,109,.35)}
-  .btn-call:hover{background:var(--rose-d)}
-  .btn-ghost{border:2px solid var(--teal);color:var(--teal)}
-  main{max-width:62rem;margin:0 auto;padding:0 1.2rem}
-  section{padding:2.4rem 0;border-bottom:1px solid var(--line)}
-  h2{font-size:1.7rem;font-weight:normal;text-align:center;margin-bottom:.4rem}
-  h2::after{content:"";display:block;width:64px;height:3px;background:var(--gold);margin:.55rem auto 0;border-radius:2px}
-  .lead{text-align:center;color:#6b5540;max-width:38rem;margin:.6rem auto 1.6rem}
-  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem}
-  .card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--rose);border-radius:14px;padding:1.4rem 1.2rem;text-align:center}
-  .card:nth-child(2){border-top-color:var(--pistachio)}
-  .card:nth-child(3){border-top-color:var(--gold)}
-  .card:nth-child(4){border-top-color:var(--teal)}
-  .card svg{width:54px;height:54px;margin-bottom:.6rem}
-  .card h3{font-size:1.15rem;margin-bottom:.35rem}
-  .card p{font-size:.95rem;color:#5c4a38}
-  .placeholder{font-family:Verdana,sans-serif;font-size:.78rem;color:#9a7b55;border:1px dashed var(--gold);border-radius:8px;padding:.45rem .6rem;margin-top:.8rem;background:var(--paper)}
-  .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
-  .fact{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:1.3rem}
-  .fact h3{font-family:Verdana,sans-serif;font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--rose-d);margin-bottom:.6rem}
-  .fact ul{list-style:none}
-  .fact li{display:flex;justify-content:space-between;gap:1rem;padding:.18rem 0;border-bottom:1px dotted var(--line)}
-  .fact li:last-child{border-bottom:none}
-  .fact a{color:var(--teal);font-weight:bold;text-decoration:none}
-  .strip{background:var(--teal);color:#eaf6f3;border-radius:16px;padding:1.8rem;text-align:center}
-  .strip h2{color:#fff}
-  .strip p{max-width:36rem;margin:.6rem auto 1.2rem}
-  .strip .btn-call{background:#fff;color:var(--teal);box-shadow:none}
-  footer{text-align:center;padding:2rem 1.2rem 2.6rem;color:#8a7156;font-size:.9rem}
-  footer .name{font-size:1.15rem;color:var(--ink)}
-</style>
-</head>
-<body>
+<!-- outstanding-v4 -->
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eiscafé Venezia in Illingen (Saar) — Italienisches Eis, Kuchen, Frühstück &amp; Café</title>
+<meta name="description" content="Eiscafé Venezia, Hauptstraße 44, 66557 Illingen: Italienisches Eis, Kuchen, Frühstück &amp; Café. 4,8 Sterne aus 45 Bewertungen (Verzeichnisse). Öffnungszeiten, Highlights und Kontakt.">
+<style>:root{--bg:#f2f7f5;--ink:#1e2b2e;--pri:#17616b;--acc:#d98e4a;--soft:#dcebe8;--dark:#1e2b2e;--disp:'Palatino Linotype',Palatino,Georgia,serif}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Verdana,Geneva,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;padding-bottom:74px;overflow-x:hidden}
+a{color:inherit}.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.demo{background:var(--dark);color:#fff;text-align:center;font-size:.78rem;padding:.5rem 1rem;letter-spacing:.03em}
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid #0002}
+nav .wrap{display:flex;align-items:center;gap:1rem;padding-top:.7rem;padding-bottom:.7rem}
+.logo{font-family:var(--disp);font-weight:700;font-size:1.15rem;color:var(--pri);text-decoration:none;display:flex;gap:.55rem;align-items:center}
+.logo i{font-style:normal;background:var(--pri);color:#fff;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-size:1rem;flex:none}
+nav .links{margin-left:auto;display:flex;gap:1.1rem;font-size:.85rem}nav .links a{text-decoration:none;font-weight:600}nav .links a:hover{color:var(--pri)}
+@media(max-width:760px){nav .links a:not(:last-child){display:none}}
+.btn{display:inline-block;background:var(--pri);color:#fff!important;text-decoration:none;padding:.85rem 1.5rem;border-radius:999px;font-weight:700;transition:.25s;box-shadow:0 8px 20px #0003}
+.btn:hover{transform:translateY(-3px);background:var(--acc);color:var(--dark)!important}
+.btn.ghost{background:transparent;color:var(--pri)!important;border:2px solid var(--pri);box-shadow:none}.btn.ghost:hover{background:var(--pri);color:#fff!important}
+.hero{position:relative;padding:4.2rem 0 3.4rem;background:radial-gradient(700px 380px at 85% 10%,var(--soft),transparent),radial-gradient(500px 300px at 5% 90%,var(--soft),transparent)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.72rem;font-weight:700;color:var(--pri)}
+h1{font-family:var(--disp);font-size:clamp(2.4rem,6vw,4rem);line-height:1.05;margin:.6rem 0}h1 em{color:var(--pri)}
+h2{font-family:var(--disp);font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:.5rem 0 1rem}h2 em{color:var(--pri)}
+.lead{font-size:1.08rem;max-width:36em}
+.rating{display:flex;align-items:center;gap:.7rem;margin:1.3rem 0;flex-wrap:wrap}
+.stars{color:var(--acc);font-size:1.25rem;letter-spacing:.1em;text-shadow:0 1px 0 #0002}
+.rating b{font-size:1.5rem;color:var(--pri)}.rating span{font-size:.88rem;opacity:.85}
+.openbadge{display:inline-flex;gap:.45rem;align-items:center;background:#e7f4e4;color:#1d5c1d;border:1px solid #9ccc9c;padding:.32rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700}
+.openbadge.closed{background:#f7e3e3;color:#7c2222;border-color:#dfa3a3}.dot{width:9px;height:9px;border-radius:50%;background:currentColor;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.ctas{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+.art{position:relative;border-radius:28px;min-height:340px;background:linear-gradient(150deg,var(--pri),var(--dark));color:#fff;display:grid;place-items:center;text-align:center;padding:2.4rem;overflow:hidden;box-shadow:0 24px 50px #0004}
+.art:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 20%,#fff3,transparent 42%),repeating-linear-gradient(45deg,transparent 0 26px,#ffffff10 26px 27px)}
+.art .motif{font-family:var(--disp);font-size:6.5rem;line-height:1;position:relative;animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px) rotate(-2deg)}}
+.art p{position:relative;font-size:.85rem;opacity:.92;max-width:26em}
+.badge{position:absolute;top:18px;right:18px;width:104px;height:104px;z-index:2}
+.badge svg{width:100%;height:100%;animation:spin 16s linear infinite}.badge text{font-size:10.5px;letter-spacing:2.5px;fill:#fff;font-weight:700}
+.badge .core{position:absolute;inset:30px;background:var(--acc);color:var(--dark);border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:.95rem}
+@keyframes spin{to{transform:rotate(360deg)}}
+.marquee{background:var(--pri);color:#fff;overflow:hidden;padding:.7rem 0;transform:rotate(-.6deg) scale(1.02)}
+.marquee div{display:flex;gap:2.6rem;white-space:nowrap;width:max-content;animation:mq 26s linear infinite;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.85rem}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:3.8rem 0}.alt{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;margin-top:1.6rem}
+.card{background:#fff;border-radius:20px;padding:1.5rem;box-shadow:0 6px 22px #0001;transition:.3s;border-top:5px solid var(--acc)}
+.card:hover{transform:translateY(-7px);box-shadow:0 18px 36px #0002}
+.card .num{font-family:var(--disp);color:var(--acc);font-size:1.6rem;font-weight:700}
+.card h3{margin:.35rem 0 .45rem;color:var(--pri);font-family:var(--disp);font-size:1.22rem}
+.tag{display:inline-block;background:var(--soft);color:var(--pri);font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:.25rem .65rem;border-radius:999px}
+.ph{margin-top:.9rem;border:2px dashed #0003;border-radius:12px;padding:.55rem .8rem;font-size:.78rem;opacity:.75;text-align:center;background:#00000006}
+.dark{background:var(--dark);color:#fff}.dark h2 em{color:var(--acc)}.dark .card{background:#ffffff12;color:#fff;border-top-color:var(--acc)}.dark .card h3{color:var(--acc)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:start}@media(max-width:820px){.split{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 6px 22px #0001}
+td{padding:.75rem 1.1rem;border-bottom:1px solid #0001}td:last-child{text-align:right;font-weight:700;color:var(--pri)}
+details{background:#fff;border-radius:14px;padding:1rem 1.2rem;margin-bottom:.7rem;box-shadow:0 4px 14px #0001}
+summary{cursor:pointer;font-weight:700;color:var(--pri)}details p{margin-top:.5rem}
+form{background:#fff;border-radius:20px;padding:1.6rem;box-shadow:0 10px 30px #0002;display:grid;gap:.85rem}
+label{font-size:.85rem;font-weight:700}input,textarea,select{width:100%;padding:.8rem;border:1.5px solid #0003;border-radius:12px;font:inherit;background:var(--bg)}
+input:focus,textarea:focus,select:focus{outline:3px solid var(--acc);border-color:transparent}
+.bigscore{font-family:var(--disp);font-size:5rem;color:var(--pri);line-height:1}
+footer{background:var(--dark);color:#fff;padding:2.6rem 0 2rem;font-size:.9rem}footer a{color:var(--acc)}
+.stickycta{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:.6rem;padding:.65rem .8rem;background:color-mix(in srgb,var(--dark) 94%,transparent);backdrop-filter:blur(8px)}
+.stickycta a{flex:1;text-align:center;text-decoration:none;font-weight:800;padding:.85rem .4rem;border-radius:14px;background:var(--acc);color:var(--dark)}
+.stickycta a.alt2{background:#fff;color:var(--dark)}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s cubic-bezier(.2,.7,.3,1)}.reveal.in{opacity:1;transform:none}
 
-<div class="demo-bar"><strong>Demo-Entwurf:</strong> Diese Seite ist ein unverbindlicher Website-Entwurf und nicht die offizielle Website des Eiscafés Venezia.</div>
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;margin-top:1.6rem;text-align:center}
+.stat{background:#fff;border-radius:18px;padding:1.3rem;box-shadow:0 6px 20px #0001}.stat b{font-family:var(--disp);font-size:2rem;color:var(--pri);display:block}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem;margin-top:1.6rem}
+.step{position:relative;background:linear-gradient(160deg,#fff,var(--soft));border-radius:22px;padding:1.8rem 1.5rem;overflow:hidden}
+.step i{font-style:normal;font-family:var(--disp);font-size:4.2rem;color:var(--acc);opacity:.45;position:absolute;right:.6rem;top:-.4rem}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-top:1.6rem}
+.gal{min-height:190px;border-radius:20px;display:grid;place-items:center;text-align:center;padding:1.2rem;color:#fff;background:linear-gradient(150deg,var(--pri),var(--dark));position:relative;overflow:hidden;transition:.3s}
+.gal:hover{transform:scale(1.03) rotate(-.5deg)}.gal:nth-child(2n){background:linear-gradient(150deg,var(--acc),var(--pri));color:var(--dark)}
+.gal span{font-size:.82rem;background:#0006;color:#fff;padding:.4rem .8rem;border-radius:999px}
+.banner{border-radius:28px;padding:2.6rem;background:linear-gradient(120deg,var(--pri),var(--dark));color:#fff;text-align:center;box-shadow:0 22px 44px #0003}
+.banner h2{color:#fff}.banner h2 em{color:var(--acc)}
+body.v1 .hero .wrap{direction:rtl}body.v1 .hero .wrap>*{direction:ltr}body.v1 .art{border-radius:50% 50% 28px 28px/38% 38% 28px 28px}body.v1 .card{border-radius:6px 26px 6px 26px}
+body.v2 h1{text-transform:uppercase;letter-spacing:-.01em}body.v2 .art{border-radius:12px;transform:rotate(1.2deg)}body.v2 .card{border-top:0;border-left:6px solid var(--acc);border-radius:14px}body.v2 .btn{border-radius:14px}
+body.v0 .art{border-radius:28px 90px 28px 90px}body.v0 .card:nth-child(2n){transform:translateY(10px)}body.v0 .card:nth-child(2n):hover{transform:translateY(2px)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body class="v1">
+<div class="demo">Demo-Entwurf — nicht die offizielle Website von Venezia. Platzhalter werden mit dem Inhaber durch echte Inhalte ersetzt.</div>
+<nav><div class="wrap"><a class="logo" href="#start"><i>V</i>Venezia</a>
+<div class="links"><a href="#highlights">Highlights</a><a href="#ueber-uns">Über uns</a><a href="#karte">Karte</a><a href="#bewertungen">Bewertungen</a><a href="#ihre-website">Ihre Website</a><a href="#kontakt">Kontakt</a></div></div></nav>
+<header class="hero" id="start"><div class="wrap"><div class="reveal in">
+<p class="eyebrow">Illingen (Saar) · Italienisches Eis, Kuchen, Frühstück &amp; Café</p><h1>Ein kleines Stück <em>Venedig</em> in Illingen.</h1><p class="lead">Italienisches Eis, liebevoll zubereitete Kuchen und ein Frühstückstisch mitten in Illingen — der Treffpunkt für Freunde, Familie und die kleine Pause zwischendurch. Täglich 9 bis 22 Uhr.</p>
+<div class="rating"><span class="stars">★★★★★</span><b>4,8</b><span>aus 45 Bewertungen (Verzeichnisse)</span><span class="openbadge" id="openbadge"><span class="dot"></span>Öffnungszeiten prüfen …</span></div>
+<div class="ctas"><a class="btn" href="tel:+4968253114">☎ 06825 3114 anrufen</a><a class="btn ghost" href="#karte">Highlights ansehen</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Eiscafé+Venezia+Hauptstraße+44,+66557+Illingen" target="_blank" rel="noopener">Route planen</a></div>
+<p style="margin-top:1rem;font-size:.9rem">📍 Hauptstraße 44, 66557 Illingen</p></div>
+<div class="art reveal in"><div class="badge"><svg viewBox="0 0 100 100"><defs><path id="circ" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><text><textPath href="#circ">VENEZIA · ILLINGEN (SAAR) · </textPath></text></svg><div class="core">4,8 ★</div></div>
+<div><div class="motif">V</div><p>[Foto-Platzhalter: Hier gehört Ihr echtes Foto hin — Ihr Lokal, Ihre Spezialität, Ihr Team. Keine Stockfotos, keine fremden Bilder.]</p></div></div>
+</div></header>
+<div class="marquee" aria-hidden="true"><div><span>✦ Täglich 9–22 Uhr</span><span>✦ Spaghettieis</span><span>✦ Frühstück &amp; Kuchen</span><span>✦ Außenbereich</span><span>✦ Mitten in Illingen</span><span>✦ Zum Mitnehmen</span><span>✦ Täglich 9–22 Uhr</span><span>✦ Spaghettieis</span><span>✦ Frühstück &amp; Kuchen</span><span>✦ Außenbereich</span><span>✦ Mitten in Illingen</span><span>✦ Zum Mitnehmen</span></div></div>
+<section id="highlights"><div class="wrap"><p class="eyebrow">Warum Gäste kommen</p><h2>Vier Gründe, <em>heute</em> vorbeizukommen</h2><div class="grid"><article class="card reveal"><div class="num">01</div><h3>Täglich 9–22 Uhr</h3><p>Jeden Tag lange geöffnet — vom Frühstück bis zum Abend-Eis.</p></article><article class="card reveal"><div class="num">02</div><h3>Frühstück &amp; Kuchen</h3><p>Frühstückstisch und liebevoll zubereitete Kuchen und Torten.</p></article><article class="card reveal"><div class="num">03</div><h3>Eis &amp; Spaghettieis</h3><p>Von der Kugel bis zum Spaghettieis — auch zum Mitnehmen.</p></article><article class="card reveal"><div class="num">04</div><h3>Außenbereich</h3><p>Draußen sitzen wie im kleinen Urlaub.</p></article></div></div></section>
+<section class="alt" id="ueber-uns"><div class="wrap split"><div class="reveal"><p class="eyebrow">Über uns</p><h2>Vom Frühstückskaffee bis zum Eis am Abend</h2><p class="lead">Bei uns sitzen Sie drinnen gemütlich oder draußen in unserem ansprechenden Außenbereich: Frühstück, Snacks und Kaffee für die Mittagspause — und erfrischendes Eis bis in den Abend. Auch zum Mitnehmen.</p>
+<div class="ctas"><a class="btn" href="tel:+4968253114">Tisch &amp; Fragen: 06825 3114</a></div></div>
+<div class="art reveal" style="min-height:300px"><div><div class="motif" style="font-size:4.5rem">V</div><p>[Foto-Platzhalter: Gastraum / Außenansicht — echtes Foto des Inhabers]</p></div></div></div></section>
+<section id="karte"><div class="wrap"><p class="eyebrow">Aus unserer Küche</p><h2>Highlights, die <em>Hunger machen</em></h2>
+<p class="lead">Eine Auswahl unserer Spezialitäten. Die vollständige Karte mit Preisen ergänzen wir gemeinsam — hier wird nichts erfunden.</p><div class="grid"><article class="card reveal"><span class="tag">Eis</span><h3>Eis &amp; Eisbecher</h3><p>Erfrischendes Eis in vielen Sorten. [Sorten &amp; Preise als Platzhalter]</p><div class="ph">[Foto-Platzhalter: echtes Foto &amp; Preis ergänzen]</div></article><article class="card reveal"><span class="tag">Klassiker</span><h3>Spaghettieis</h3><p>Der italienische Klassiker, der Kinder und Erwachsene glücklich macht.</p><div class="ph">[Foto-Platzhalter: echtes Foto &amp; Preis ergänzen]</div></article><article class="card reveal"><span class="tag">Kuchen</span><h3>Kuchen &amp; Torten</h3><p>Liebevoll zubereitet — perfekt zum Nachmittagskaffee.</p><div class="ph">[Foto-Platzhalter: echtes Foto &amp; Preis ergänzen]</div></article><article class="card reveal"><span class="tag">Frühstück</span><h3>Frühstückstisch</h3><p>Langsam in den Tag starten. [Zeiten als Platzhalter]</p><div class="ph">[Foto-Platzhalter: echtes Foto &amp; Preis ergänzen]</div></article><article class="card reveal"><span class="tag">Café</span><h3>Kaffee &amp; Snacks</h3><p>Für die Mittagspause und zwischendurch — auch Pasta und Toast.</p><div class="ph">[Foto-Platzhalter: echtes Foto &amp; Preis ergänzen]</div></article><article class="card reveal"><span class="tag">Draußen</span><h3>Außenbereich</h3><p>Ein Platz an der Sonne an der Hauptstraße.</p><div class="ph">[Foto-Platzhalter: echtes Foto &amp; Preis ergänzen]</div></article></div></div></section>
+<section class="dark" id="bewertungen"><div class="wrap split"><div class="reveal"><p class="eyebrow" style="color:var(--acc)">Gäste-Stimmen</p><h2>Was Ihre Gäste <em>schon wissen</em></h2>
+<p>Diese Bewertung ist echt und öffentlich nachprüfbar — keine erfundenen Zitate, keine gekauften Sterne. Echte Gästestimmen ergänzen wir mit Erlaubnis der Verfasser.</p>
+<div class="ph" style="border-color:#fff5">[Platzhalter: 2–3 echte Bewertungs-Zitate mit Erlaubnis einfügen]</div></div>
+<div class="reveal" style="text-align:center"><div class="bigscore" id="score" data-v="4.8">0,0</div><div class="stars" style="font-size:1.8rem">★★★★★</div>
+<p><strong>4,8 von 5</strong> aus 45 Bewertungen (Verzeichnisse)</p><div class="ctas" style="justify-content:center"><a class="btn" href="tel:+4968253114">Selbst erleben: anrufen</a></div></div></div></section>
 
-<header>
-  <div class="arches" aria-hidden="true"><span></span><span></span><span></span></div>
-  <p class="kicker">Illingen · Saarland</p>
-  <h1>Eiscafé <em>Venezia</em></h1>
-  <p class="tagline">Italienisches Eis, liebevoll gebackene Kuchen und ein Frühstückstisch mitten in Illingen — der Treffpunkt für Freunde, Familie und die kleine Pause zwischendurch.</p>
-  <div class="hero-cta">
-    <a class="btn btn-call" href="tel:+4968253114">☎ 06825 / 3114 anrufen</a>
-    <a class="btn btn-ghost" href="#besuch">Öffnungszeiten &amp; Anfahrt</a>
-  </div>
-</header>
-
-<main>
-  <section>
-    <h2>Was Sie bei uns erwartet</h2>
-    <p class="lead">Vom ersten Frühstückskaffee bis zum Eis am Abend: Bei uns sitzen Sie drinnen gemütlich oder draußen in unserem ansprechenden Außenbereich.</p>
-    <div class="cards">
-      <div class="card">
-        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 30 L32 58 L44 30 Z" fill="#d9a441"/><circle cx="32" cy="24" r="13" fill="#c94f6d"/><circle cx="24" cy="30" r="8" fill="#f6cfae"/><circle cx="40" cy="30" r="8" fill="#7a9b57"/></svg>
-        <h3>Eis &amp; Eisbecher</h3>
-        <p>Erfrischendes Eis — von der Kugel bis zum Spaghettieis. Auch zum Mitnehmen.</p>
-        <p class="placeholder">Platzhalter: Sorten &amp; Preise folgen</p>
-      </div>
-      <div class="card">
-        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="36" width="40" height="16" rx="3" fill="#f6cfae"/><rect x="16" y="24" width="32" height="12" rx="3" fill="#fff8ee" stroke="#d9a441"/><circle cx="32" cy="18" r="5" fill="#c94f6d"/></svg>
-        <h3>Kuchen &amp; Torten</h3>
-        <p>Liebevoll zubereitete Kuchen und Torten — perfekt zum Kaffee am Nachmittag.</p>
-        <p class="placeholder">Platzhalter: Tagesangebot folgt</p>
-      </div>
-      <div class="card">
-        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 26 h32 v14 a10 10 0 0 1 -10 10 h-12 a10 10 0 0 1 -10 -10 Z" fill="#2e6f6a"/><path d="M46 29 h4 a7 7 0 0 1 0 14 h-4" fill="none" stroke="#2e6f6a" stroke-width="3"/><path d="M24 18 q3 -5 0 -9 M34 18 q3 -5 0 -9" stroke="#d9a441" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
-        <h3>Café &amp; Frühstück</h3>
-        <p>Frühstückstisch, Snacks und Kaffee — für die Mittagspause oder den langsamen Morgen.</p>
-        <p class="placeholder">Platzhalter: Frühstückszeiten folgen</p>
-      </div>
-      <div class="card">
-        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="20" r="9" fill="#d9a441"/><path d="M10 52 q11 -8 22 0 t22 0" stroke="#2e6f6a" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M10 44 q11 -8 22 0 t22 0" stroke="#7a9b57" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/></svg>
-        <h3>Draußen sitzen</h3>
-        <p>Unser Außenbereich lädt an warmen Tagen zum Verweilen ein — wie ein kleiner Urlaub in Venedig.</p>
-        <p class="placeholder">Platzhalter: Foto des Außenbereichs folgt</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="besuch">
-    <h2>Ihr Besuch bei uns</h2>
-    <p class="lead">Mitten in Illingen an der Hauptstraße — kommen Sie einfach vorbei oder rufen Sie kurz an.</p>
-    <div class="facts">
-      <div class="fact">
-        <h3>Öffnungszeiten</h3>
-        <ul>
-          <li><span>Montag – Freitag</span><span>9:00 – 22:00 Uhr</span></li>
-          <li><span>Samstag</span><span>9:00 – 22:00 Uhr</span></li>
-          <li><span>Sonntag</span><span>9:00 – 22:00 Uhr</span></li>
-        </ul>
-      </div>
-      <div class="fact">
-        <h3>Adresse &amp; Kontakt</h3>
-        <ul>
-          <li><span>Adresse</span><span>Hauptstraße 44<br>66557 Illingen</span></li>
-          <li><span>Telefon</span><a href="tel:+4968253114">06825 / 3114</a></li>
-          <li><span>E-Mail</span><a href="mailto:danilo-eiscafe@freenet.de">danilo-eiscafe@freenet.de</a></li>
-        </ul>
-      </div>
-      <div class="fact">
-        <h3>Gut zu wissen</h3>
-        <ul>
-          <li><span>Außenbereich</span><span>Ja</span></li>
-          <li><span>Zum Mitnehmen</span><span>Ja</span></li>
-          <li><span>Zahlung</span><span>bitte vor Ort erfragen</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section style="border-bottom:none">
-    <div class="strip">
-      <h2>Lust auf ein Eis?</h2>
-      <p>Rufen Sie uns an oder schauen Sie einfach vorbei — wir freuen uns auf Sie, Ihre Familie und Ihre Freunde.</p>
-      <a class="btn btn-call" href="tel:+4968253114">☎ Jetzt anrufen: 06825 / 3114</a>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <p class="name">Eiscafé Venezia</p>
-  <p>Hauptstraße 44 · 66557 Illingen · <a href="tel:+4968253114" style="color:inherit">06825 / 3114</a></p>
-  <p style="margin-top:.6rem;font-size:.8rem">Demo-Entwurf — Angaben ohne Gewähr. Platzhalter werden vor einer Veröffentlichung durch echte Inhalte ersetzt.</p>
-</footer>
-
-</body>
-</html>
+<section><div class="wrap"><p class="eyebrow">Ihr Besuch</p><h2>In drei Schritten <em>bei uns</em></h2><div class="steps">
+<article class="step reveal"><i>1</i><h3>Entdecken</h3><p>Highlights, Öffnungszeiten und Bewertungen auf einen Blick — Sie wissen sofort, ob wir zu Ihrem Moment passen.</p></article>
+<article class="step reveal"><i>2</i><h3>Anrufen oder anfragen</h3><p>Ein Tipp auf den Anruf-Button oder das kurze Formular — Reservierung, Feier oder Frage, ohne Warteschleife im Portal.</p></article>
+<article class="step reveal"><i>3</i><h3>Genießen &amp; wiederkommen</h3><p>Route öffnen, ankommen, genießen. Und wenn es Ihnen gefallen hat: Eine Bewertung hilft dem nächsten Gast.</p></article></div>
+<div class="stats reveal"><div class="stat"><b>4,8 ★</b>Bewertungen (Verzeichnisse)</div><div class="stat"><b>45</b>Bewertungen gesamt</div><div class="stat"><b>Illingen (Saar)</b>Unser Zuhause</div><div class="stat"><b>1 Tipp</b>Anruf &amp; Route</div></div></div></section>
+<section class="alt"><div class="wrap"><p class="eyebrow">Ein Blick hinein</p><h2>Echte Fotos schlagen <em>jede Beschreibung</em></h2>
+<p class="lead">Diese Flächen warten auf Ihre echten Bilder — Ihr Lokal, Ihre Spezialitäten, Ihr Team. Ehrlich fotografiert wirkt stärker als jedes Stockfoto.</p>
+<div class="gallery"><div class="gal reveal"><span>[Foto-Platzhalter: Außenansicht]</span></div><div class="gal reveal"><span>[Foto-Platzhalter: Spezialität des Hauses]</span></div><div class="gal reveal"><span>[Foto-Platzhalter: Gastraum / Atmosphäre]</span></div><div class="gal reveal"><span>[Foto-Platzhalter: Team / Inhaber]</span></div></div>
+<div class="banner reveal" style="margin-top:2rem"><p class="eyebrow" style="color:var(--acc)">Illingen (Saar)</p><h2>Ein kleines Stück <em>Venedig</em> in Illingen.</h2><p style="max-width:38em;margin:auto">Italienisches Eis, Kuchen, Frühstück &amp; Café — 4,8 Sterne aus 45 Bewertungen (Verzeichnisse). Rufen Sie an oder kommen Sie einfach vorbei.</p>
+<div class="ctas" style="justify-content:center"><a class="btn" href="tel:+4968253114">☎ 06825 3114</a><a class="btn ghost" style="color:#fff!important;border-color:#fff" href="#kontakt">Anfrage senden</a></div></div></div></section>
+<section id="ihre-website"><div class="wrap"><p class="eyebrow">Für den Inhaber</p><h2>Eine Website, die für <em>Venezia</em> arbeitet</h2>
+<p class="lead">Sie haben die Bewertungen, die Spezialitäten und die Stammgäste. Was fehlt, ist der Ort, an dem neue Gäste Sie finden, Ihnen vertrauen und anrufen — ohne Portal dazwischen. Genau dafür ist dieser Entwurf gebaut:</p>
+<div class="grid"><article class="card reveal"><div class="num">01</div><h3>Täglich 13 Stunden für Gäste da</h3><p>9 bis 22 Uhr, jeden Tag: Das ist ein Verkaufsargument, das heute in Verzeichnissen untergeht. Hier steht es groß.</p></article><article class="card reveal"><div class="num">02</div><h3>Frühstück bis Abend-Eis</h3><p>Drei Tageszeiten, drei Kundengruppen — die Website erzählt alle drei Geschichten statt einer Kategorie.</p></article><article class="card reveal"><div class="num">03</div><h3>Illingens Treffpunkt werden</h3><p>Freunde, Familie, Mittagspause: Wer den Treffpunkt sucht, soll Venezia finden — nicht ein Portal.</p></article><article class="card reveal"><div class="num">04</div><h3>4,8 Sterne als Einladung</h3><p>45 Bewertungen prominent am Anruf-Button machen aus Vorbeigehen Reinkommen.</p></article><article class="card reveal"><div class="num">05</div><h3>Kuchen, die man sieht</h3><p>Liebevoll zubereitete Torten verdienen echte Fotos — Appetit entsteht vor dem Besuch.</p></article><article class="card reveal"><div class="num">06</div><h3>Hauptstraße 44, unverwechselbar</h3><p>Ein Auftritt mit Venedig-Flair, schnell auf dem Handy und jederzeit von Ihnen pflegbar.</p></article></div>
+<p class="reveal" style="margin-top:1.6rem"><strong>So geht es weiter:</strong> 1) Wir ersetzen Platzhalter durch Ihre echten Fotos, Karte und Preise. 2) Die Seite geht unter Ihrer eigenen Adresse online — schnell, mobil, mit lokaler Google-Sichtbarkeit. 3) Sie pflegen Zeiten und Angebote jederzeit selbst. Unverbindlich ansehen, in Ruhe entscheiden.</p></div></section>
+<section class="alt" id="faq"><div class="wrap"><p class="eyebrow">Gut zu wissen</p><h2>Häufige <em>Fragen</em></h2><details class="reveal"><summary>Wann haben Sie geöffnet?</summary><p>Täglich von 9 bis 22 Uhr — auch sonntags.</p></details><details class="reveal"><summary>Gibt es Frühstück?</summary><p>Ja, unser Frühstückstisch wartet — Zeiten erfragen Sie gern telefonisch.</p></details><details class="reveal"><summary>Kann man draußen sitzen?</summary><p>Ja, unser Außenbereich lädt zum Verweilen ein.</p></details><details class="reveal"><summary>Gibt es Eis zum Mitnehmen?</summary><p>Selbstverständlich — auch zum Mitnehmen.</p></details><details class="reveal"><summary>Wie kann ich zahlen?</summary><p>Bitte vor Ort erfragen — wir sagen Ihnen gern Bescheid.</p></details></div></section>
+<section id="kontakt"><div class="wrap split"><div class="reveal"><p class="eyebrow">Besuch &amp; Kontakt</p><h2>Kommen Sie <em>vorbei</em></h2>
+<p class="lead"><strong>Eiscafé Venezia</strong><br>Hauptstraße 44, 66557 Illingen<br>☎ <a href="tel:+4968253114">06825 3114</a><br>✉ <a href="mailto:danilo-eiscafe@freenet.de">danilo-eiscafe@freenet.de</a></p>
+<table style="margin-top:1.2rem"><tr><td>Montag – Sonntag</td><td>9:00–22:00 Uhr</td></tr></table><p style="margin-top:.8rem;font-size:.9rem">Außenbereich und zum Mitnehmen. Zahlungsarten bitte vor Ort erfragen.</p>
+<div class="ctas"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Eiscafé+Venezia+Hauptstraße+44,+66557+Illingen" target="_blank" rel="noopener">Route in Google Maps</a><a class="btn ghost" href="tel:+4968253114">Jetzt anrufen</a></div></div>
+<form class="reveal" action="mailto:danilo-eiscafe@freenet.de" method="post" enctype="text/plain"><h3 style="font-family:var(--disp);color:var(--pri);font-size:1.4rem">Anfrage senden</h3>
+<label>Ihr Name<input name="Name" required placeholder="Max Mustermann"></label>
+<label>Telefon oder E-Mail<input name="Kontakt" required placeholder="Wie erreichen wir Sie?"></label>
+<label>Anliegen<select name="Anliegen"><option>Reservierung</option><option>Feier / Gruppe</option><option>Catering / Bestellung</option><option>Sonstige Frage</option></select></label>
+<label>Ihre Nachricht<textarea name="Nachricht" rows="4" placeholder="Datum, Personen, Wünsche …"></textarea></label>
+<button class="btn" type="submit" style="border:0;cursor:pointer;font:inherit">Anfrage per E-Mail senden</button>
+<p style="font-size:.8rem;opacity:.75">Demo-Formular: Öffnet Ihr E-Mail-Programm — es werden keine Daten gespeichert.</p></form></div></section>
+<footer><div class="wrap"><p><strong>Eiscafé Venezia</strong> · Hauptstraße 44, 66557 Illingen · <a href="tel:+4968253114">06825 3114</a></p>
+<p style="margin-top:.7rem">Demo-Entwurf — nicht die offizielle Website. Alle Angaben ohne Gewähr; Platzhalter werden vor Veröffentlichung mit dem Inhaber geprüft. [Impressum &amp; Datenschutz als Platzhalter]</p>
+<p style="margin-top:.7rem">Entwurf erstellt von Iyanu David Digital Revenue System · <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/" target="_blank" rel="noopener">Portfolio ansehen</a></p></div></footer>
+<div class="stickycta"><a href="tel:+4968253114">☎ Anrufen</a><a class="alt2" href="https://www.google.com/maps/search/?api=1&query=Eiscafé+Venezia+Hauptstraße+44,+66557+Illingen" target="_blank" rel="noopener">Route</a><a class="alt2" href="#kontakt">Anfrage</a></div>
+<script>const HOURS=[[[9, 22]], [[9, 22]], [[9, 22]], [[9, 22]], [[9, 22]], [[9, 22]], [[9, 22]]];
+const H=HOURS;const now=new Date();let day=(now.getDay()+6)%7;const t=now.getHours()+now.getMinutes()/60;
+let open=false;for(const[a,b]of H[day])if(t>=a&&t<b)open=true;
+const el=document.getElementById('openbadge');
+if(el){el.classList.toggle('closed',!open);el.innerHTML='<span class="dot"></span>'+(open?'Jetzt geöffnet':'Gerade geschlossen — siehe Öffnungszeiten');}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(x=>io.observe(x));
+const score=document.getElementById('score');if(score){const target=parseFloat(score.dataset.v);let s=null;
+const step=ts=>{if(!s)s=ts;const p=Math.min((ts-s)/1400,1);score.textContent=(target*p).toFixed(1).replace('.',',');if(p<1)requestAnimationFrame(step)};
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){requestAnimationFrame(step);o.disconnect()}}).observe(score);}
+</script></body></html>

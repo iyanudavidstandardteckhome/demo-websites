@@ -1,57 +1,77 @@
 <!DOCTYPE html>
+<!-- outstanding-v4 -->
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Waffelino Rüsselsheim — Café, Frühstück &amp; Waffeln</title>
+<title>Waffelino — Café · Frühstück · Waffeln · Rüsselsheim | Demo-Entwurf</title>
+<meta name="description" content="Waffelino in Rüsselsheim am Main: Café in Rüsselsheim seit 2017: marokkanisches und türkisches Frühstück, Barista-Kaffee, Nana-Tee und Çay — und natürlich Waffeln, Crêpes und Churros.">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',Arial,sans-serif;background:#fff8f0;color:#43302a}
-.demo{background:#2e6f5e;color:#fff;text-align:center;padding:10px 16px;font-size:14px}
-header{background:linear-gradient(150deg,#f3d9b8,#f7e8d2 60%,#dcefe4);padding:52px 20px 44px;text-align:center;border-bottom:6px solid #2e6f5e}
-h1{font-size:clamp(38px,7vw,62px);margin:8px 0 4px;color:#7a4a21}
-.sub{font-size:clamp(17px,3vw,22px);color:#2e6f5e;font-weight:600}
-.btn{display:inline-block;margin-top:24px;background:#2e6f5e;color:#fff;padding:14px 30px;border-radius:999px;text-decoration:none;font-weight:bold;font-size:17px}
-main{max-width:960px;margin:0 auto;padding:34px 20px 10px}
-h2{color:#7a4a21;font-size:29px;margin:34px 0 12px}
-p,li{font-size:17px;line-height:1.65}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:18px}
-.card{background:#fff;border:1px solid #f0dfc8;border-radius:16px;padding:20px;box-shadow:0 3px 10px rgba(122,74,33,.07)}
-.card h3{margin:0 0 8px;color:#2e6f5e;font-size:21px}
-.ph{color:#a07c5a;font-style:italic}
-table{border-collapse:collapse;width:100%;background:#fff;border:1px solid #f0dfc8;border-radius:14px;overflow:hidden}
-td{padding:11px 16px;border-bottom:1px solid #f7ecd9;font-size:16px}
-td:last-child{text-align:right;font-weight:bold}
-.contact{background:#43302a;color:#fff8f0;border-radius:16px;padding:26px;margin:36px 0}
-.contact a{color:#f3c98b}
-footer{text-align:center;padding:26px 16px 40px;font-size:13px;color:#a07c5a}
-.waffle{display:block;margin:0 auto}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:#fdf4e7;color:#33200f;line-height:1.65;padding-bottom:76px}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.08}h1{font-size:clamp(2.6rem,9vw,5.2rem);letter-spacing:-.02em}h2{font-size:clamp(2rem,6vw,3.4rem);margin:.4rem 0 1rem}h3{font-size:1.25rem;margin:.5rem 0}em{color:#b45309;font-style:italic}
+.demo{background:#33200f;color:#fdf4e7;text-align:center;padding:.55rem 1rem;font-size:.85rem;font-weight:700}
+nav{position:sticky;top:0;z-index:50;display:flex;gap:1rem;align-items:center;justify-content:space-between;padding:.8rem 5vw;background:#fdf4e7f2;backdrop-filter:blur(10px);border-bottom:2px solid #33200f}
+.logo{font-family:Georgia,serif;font-weight:900;font-size:1.15rem;color:#33200f;text-decoration:none}.links{display:none;gap:1.1rem}.links a{color:#33200f;font-weight:700;text-decoration:none}.links a:hover{color:#b45309}
+.btn{display:inline-block;background:#b45309;color:#fff;padding:.9rem 1.4rem;border-radius:999px;font-weight:800;text-decoration:none;box-shadow:0 8px 20px #0003;transition:.25s}.btn:hover{transform:translateY(-3px)}.btn.alt{background:transparent;color:#33200f;border:2px solid #33200f;box-shadow:none}nav .btn{padding:.55rem 1rem}
+.hero{padding:3.2rem 5vw 2.5rem;display:grid;gap:2rem;align-items:center}.eye{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:900;color:#b45309}
+.lead{font-size:1.15rem;max-width:38em;margin:1rem 0}.rating{background:#fff8;border:1.5px solid #0f766e;border-radius:14px;padding:.8rem 1rem;display:inline-block;margin:.6rem 0 1.2rem}.rating span{font-size:.85rem}
+.ctas{display:flex;flex-wrap:wrap;gap:.8rem}.panel{background:linear-gradient(150deg,#b45309,#0f766e);border-radius:28px 120px 28px 28px;min-height:340px;display:grid;place-items:center;color:#fff;text-align:center;padding:2rem;position:relative;overflow:hidden;animation:float 6s ease-in-out infinite}
+.panel .motif{font-size:6rem;line-height:1}.panel small{background:#0006;padding:.4rem .8rem;border-radius:999px}.badge{position:absolute;top:18px;right:18px;background:#fdf4e7;color:#33200f;font-weight:900;padding:.6rem .9rem;border-radius:50%;transform:rotate(8deg);box-shadow:0 8px 18px #0004}
+@keyframes float{50%{transform:translateY(-8px)}}@keyframes mar{to{transform:translateX(-50%)}}
+.marquee{background:#33200f;color:#fdf4e7;overflow:hidden;white-space:nowrap;padding:.7rem 0;font-weight:900;letter-spacing:.12em}.marquee div{display:inline-block;animation:mar 22s linear infinite}
+section{padding:3.4rem 5vw}.grid{display:grid;gap:1rem}.card,.dish{background:#fff9;border:1.5px solid #33200f22;border-radius:20px;padding:1.4rem;transition:.25s}.card:hover,.dish:hover{transform:translateY(-6px);box-shadow:0 16px 32px #0002}
+.num{font-family:Georgia,serif;font-size:2rem;color:#b45309;font-weight:900}.dark{background:#33200f;color:#fdf4e7;border-radius:32px;margin:0 3vw}.dark em{color:#0f766e}.dark p{max-width:46em;font-size:1.1rem}
+.ph{background:linear-gradient(140deg,#f7e3c3,#0f766e66);border-radius:14px;min-height:130px;display:grid;place-items:center;text-align:center;padding:1rem;margin-bottom:1rem}.ph span{font-size:3rem}.ph small{font-size:.75rem}
+.tag{text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;font-weight:900;color:#b45309}.price{font-weight:900;color:#b45309;margin:.6rem 0}.mini{font-weight:800;color:#33200f}
+.reviews{background:#f7e3c3;border-radius:32px;margin:0 3vw;text-align:center}.big{font-family:Georgia,serif;font-size:clamp(2.4rem,8vw,4.5rem);color:#b45309;font-weight:900}
+details{background:#fff9;border:1.5px solid #33200f22;border-radius:14px;padding:1rem 1.2rem;margin:.6rem 0}summary{font-weight:800;cursor:pointer}
+form{display:grid;gap:.8rem;background:#fff9;padding:1.4rem;border-radius:20px;border:1.5px solid #33200f22}input,textarea,select{width:100%;padding:.85rem;border:1.5px solid #33200f44;border-radius:12px;font:inherit;background:#fff}button{border:0;cursor:pointer;font:inherit}
+table{width:100%;border-collapse:collapse}td{padding:.65rem .4rem;border-bottom:1px solid #33200f22}td:last-child{text-align:right;font-weight:700}
+.value{background:#b45309;color:#fff;border-radius:32px;margin:0 3vw}.value em{color:#fdf4e7}.value .card{background:#ffffff18;color:#fff;border-color:#ffffff44}.value .num{color:#fdf4e7}
+footer{background:#33200f;color:#fdf4e7;padding:2.6rem 5vw;margin-top:3rem}footer a{color:#0f766e;font-weight:800}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1.4fr 1fr 1fr;background:#33200f;padding:.55rem;gap:.55rem}.sticky a{text-align:center;color:#fff;text-decoration:none;font-weight:900;padding:.8rem .3rem;border-radius:12px;background:#ffffff22}.sticky a:first-child{background:#b45309}
+.reveal{opacity:0;transform:translateY(22px);transition:.7s}.reveal.on{opacity:1;transform:none}
+@media(min-width:760px){.links{display:flex}.hero{grid-template-columns:1.15fr .85fr}.grid{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}}
 </style></head><body>
-<div class="demo">Demo-Entwurf — unverbindliche Vorschau, noch keine offizielle Website.</div>
-<header>
-<svg class="waffle" width="84" height="84" viewBox="0 0 84 84" aria-hidden="true"><rect x="10" y="10" width="64" height="64" rx="14" fill="#e0a458"/><g fill="#c9853e"><rect x="18" y="18" width="13" height="13" rx="3"/><rect x="36" y="18" width="13" height="13" rx="3"/><rect x="54" y="18" width="13" height="13" rx="3"/><rect x="18" y="36" width="13" height="13" rx="3"/><rect x="36" y="36" width="13" height="13" rx="3"/><rect x="54" y="36" width="13" height="13" rx="3"/><rect x="18" y="54" width="13" height="13" rx="3"/><rect x="36" y="54" width="13" height="13" rx="3"/><rect x="54" y="54" width="13" height="13" rx="3"/></g></svg>
-<h1>Waffelino</h1>
-<div class="sub">Mehr als nur Waffel — Café in Rüsselsheim, seit 2017</div>
-<a class="btn" href="tel:+4916099104510">☎ 0160 99104510 anrufen</a>
-</header>
-<main>
-<h2>Gemütlich, mit Liebe zum Detail</h2>
-<p>Seit 2017 öffnet unser Café seine Türen für Gäste: ein gemütlicher, einladender Ort, an dem Sie sich wie zu Hause fühlen sollen — mit viel Leidenschaft für Kaffee und Gastfreundschaft.</p>
-<div class="grid">
-<div class="card"><h3>Frühstück</h3><p>Marokkanisches oder türkisches Frühstück — tauchen Sie ein in die reiche kulinarische Kultur dieser Länder.</p><p class="ph">[Platzhalter: Frühstückskarte mit Preisen]</p></div>
-<div class="card"><h3>Kaffee &amp; Tee</h3><p>Cappuccino, Latte Macchiato, Espresso und mehr vom Barista — dazu marokkanischer Nana-Tee, türkischer Çay und frische Tee-Sorten.</p></div>
-<div class="card"><h3>Süßes</h3><p>Frisch gebackene Churros mit warmer Schokoladensoße, fluffige Waffeln mit Toppings, zarte Crêpes und hausgemachte Kuchen.</p><p class="ph">[Platzhalter: Fotos]</p></div>
-<div class="card"><h3>Herzhaftes</h3><p>Saftige Burger mit verschiedenen Belägen und Soßen, dazu hausgemachte Kartoffeln — außerdem Panini, Shakes und Smoothies.</p></div>
-</div>
-<h2>Öffnungszeiten</h2>
-<table>
-<tr><td>Montag bis Freitag</td><td>07:30 – 17:00 Uhr</td></tr>
-<tr><td>Samstag</td><td>Geschlossen</td></tr>
-<tr><td>Sonntag</td><td>11:00 – 16:00 Uhr</td></tr>
-</table>
-<p class="ph">[Platzhalter: Zeiten vor Veröffentlichung gemeinsam prüfen]</p>
-<div class="contact">
-<h2 style="color:#f3c98b;margin-top:0">Kontakt</h2>
-<p>Waffelino<br>Haßlocher Straße 91<br>65428 Rüsselsheim</p>
-<p>Telefon: <a href="tel:+4916099104510">0160 99104510</a></p>
-<p>Essen zum Mitnehmen, Catering und private Veranstaltungen möglich; barrierefrei, kostenloses WLAN.</p>
-</div>
-</main>
-<footer>Demo-Entwurf von Iyanu David · [Platzhalter: Impressum / Datenschutz] · Inhalte aus öffentlichen Angaben, vor Veröffentlichung zu prüfen.</footer>
-</body></html>
+<!-- outstanding-v4-plus -->
+<style>
+#progress{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,#b45309,#f59e0b);z-index:99}
+.panel{will-change:transform;transition:transform .35s ease}.badge{animation:sway 5s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(-4deg) translateY(4px)}}
+.marquee:hover div{animation-play-state:paused}
+.journey{margin:0 3vw;border-radius:32px;background:#fff8;border:2px dashed #0003}
+.step{position:relative;overflow:hidden}.step:before{content:attr(data-n);position:absolute;right:.4rem;top:-.6rem;font-size:5rem;font-weight:900;opacity:.10;font-family:Georgia,serif}
+.proof{display:grid;gap:1rem;margin:1.4rem 0}.proof div{background:#ffffff20;border:1px solid #ffffff55;border-radius:16px;padding:1rem}
+:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
+@media(min-width:760px){.proof{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+<div id="progress" aria-hidden="true"></div>
+
+<div class="demo">Demo-Entwurf — nicht die offizielle Website · Platzhalter werden vor Veröffentlichung gemeinsam gefüllt</div>
+<nav><a class="logo" href="#top">Waffelino</a><div class="links"><a href="#ueber-uns">Über uns</a><a href="#speisekarte">Speisekarte</a><a href="#bewertungen">Bewertungen</a><a href="#faq">FAQ</a><a href="#kontakt">Kontakt</a></div><a class="btn" href="tel:+4916099104510">Anrufen</a></nav>
+<header class="hero" id="top"><div><p class="eye">Haßlocher Straße 91 · Seit 2017</p><h1>Mehr als nur<br><em>Waffel</em>.</h1><p class="lead">Café in Rüsselsheim seit 2017: marokkanisches und türkisches Frühstück, Barista-Kaffee, Nana-Tee und Çay — und natürlich Waffeln, Crêpes und Churros.</p><p class="rating">★★★★★ <b>4,8 Sterne</b> bei über 440 Google-Bewertungen</p><div class="ctas"><a class="btn" href="tel:+4916099104510">📞 0160 99104510</a><a class="btn alt" href="#speisekarte">Speisekarte ansehen</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=Waffelino+Haßlocher+Straße+91+65428+Rüsselsheim+am+Main" target="_blank" rel="noopener">Route</a></div></div>
+<div class="panel"><span class="badge">★<br>Top<br>bewertet</span><div><div class="motif" aria-hidden="true">🧇</div><p><b>Waffelino</b><br>Café · Frühstück · Waffeln · Rüsselsheim</p><small>[Foto-Platzhalter: Ihr echtes Foto kommt hierher]</small></div></div></header>
+<div class="marquee" aria-hidden="true"><div>FRÜHSTÜCK ✦ WAFFELN ✦ CRÊPES ✦ CHURROS ✦ KAFFEE ✦ NANA-TEE ✦ FRÜHSTÜCK ✦ WAFFELN ✦ CRÊPES ✦ CHURROS ✦ KAFFEE ✦ NANA-TEE ✦ FRÜHSTÜCK ✦ WAFFELN ✦ CRÊPES ✦ CHURROS ✦ KAFFEE ✦ NANA-TEE ✦ FRÜHSTÜCK ✦ WAFFELN ✦ CRÊPES ✦ CHURROS ✦ KAFFEE ✦ NANA-TEE ✦ </div></div>
+<section><p class="eye">Warum Gäste kommen</p><h2>Vier Gründe für <em>Waffelino</em></h2><div class="grid"><article class="card reveal"><span class="num">01</span><h3>Frühstück wie im Urlaub</h3><p>Marokkanisches oder türkisches Frühstück.</p></article><article class="card reveal"><span class="num">02</span><h3>Barista & Tee</h3><p>Cappuccino, Latte, Espresso — Nana-Tee und türkischer Çay.</p></article><article class="card reveal"><span class="num">03</span><h3>Süßes aus der Küche</h3><p>Waffeln, Crêpes, Churros und hausgemachte Kuchen.</p></article><article class="card reveal"><span class="num">04</span><h3>Seit 2017 in Rüsselsheim</h3><p>Gemütlich, barrierefrei, kostenloses WLAN.</p></article></div></section>
+<section class="dark" id="ueber-uns"><p class="eye">Über uns</p><h2>Ein Café zum <em>Zuhausefühlen</em></h2><p>Seit 2017 öffnet Waffelino seine Türen für Gäste: ein gemütlicher, einladender Ort mit viel Leidenschaft für Kaffee und Gastfreundschaft — von herzhaften Burgern mit hausgemachten Kartoffeln bis zu Shakes und Smoothies.</p><p style="margin-top:1rem">[Foto-Platzhalter: Gastraum / Team / Küche — echte Fotos des Hauses]</p></section>
+<section class="journey"><p class="eye">Ihr Erlebnis</p><h2>Frühstück, das sich wie Urlaub anfühlt</h2><div class="grid grid3">
+<article class="card step reveal" data-n="1"><span class="num">01</span><h3>Tisch voller Frühstück</h3><p>Marokkanisch oder türkisch — reich gedeckt, zum Teilen.</p></article>
+<article class="card step reveal" data-n="2"><span class="num">02</span><h3>Nana-Tee & Çay dazu</h3><p>Barista-Kaffee für die einen, Tee für die anderen, Zeit für alle.</p></article>
+<article class="card step reveal" data-n="3"><span class="num">03</span><h3>Süßer Abschluss</h3><p>Waffel, Crêpe oder Churros mit warmer Schokoladensoße.</p></article></div></section>
+<section id="speisekarte"><p class="eye">Speisekarte</p><h2>Aus unserer <em>Küche</em></h2><p>[Platzhalter: vollständige Speisekarte mit Preisen und Allergenen wird gemeinsam ergänzt.]</p><div class="grid grid3" style="margin-top:1.2rem"><article class="dish reveal"><div class="ph" aria-hidden="true"><span>🧇</span><small>[Foto: Marokkanisch & türkisch — Platzhalter]</small></div><span class="tag">Frühstück</span><h3>Marokkanisch & türkisch</h3><p>Frühstückskultur aus zwei Ländern</p><p class="price">[Preis]</p><a class="mini" href="tel:+4916099104510">Bestellen / reservieren</a></article><article class="dish reveal"><div class="ph" aria-hidden="true"><span>🧇</span><small>[Foto: Barista, Nana-Tee, Çay — Platzhalter]</small></div><span class="tag">Kaffee & Tee</span><h3>Barista, Nana-Tee, Çay</h3><p>Cappuccino, Latte Macchiato, Espresso und mehr</p><p class="price">[Preis]</p><a class="mini" href="tel:+4916099104510">Bestellen / reservieren</a></article><article class="dish reveal"><div class="ph" aria-hidden="true"><span>🧇</span><small>[Foto: Waffeln & Crêpes — Platzhalter]</small></div><span class="tag">Süß</span><h3>Waffeln & Crêpes</h3><p>Fluffig, mit Toppings, zart gebacken</p><p class="price">[Preis]</p><a class="mini" href="tel:+4916099104510">Bestellen / reservieren</a></article><article class="dish reveal"><div class="ph" aria-hidden="true"><span>🧇</span><small>[Foto: Churros & Kuchen — Platzhalter]</small></div><span class="tag">Süß</span><h3>Churros & Kuchen</h3><p>Mit warmer Schokoladensoße, hausgemachte Kuchen</p><p class="price">[Preis]</p><a class="mini" href="tel:+4916099104510">Bestellen / reservieren</a></article><article class="dish reveal"><div class="ph" aria-hidden="true"><span>🧇</span><small>[Foto: Burger & Panini — Platzhalter]</small></div><span class="tag">Herzhaft</span><h3>Burger & Panini</h3><p>Mit hausgemachten Kartoffeln</p><p class="price">[Preis]</p><a class="mini" href="tel:+4916099104510">Bestellen / reservieren</a></article><article class="dish reveal"><div class="ph" aria-hidden="true"><span>🧇</span><small>[Foto: Shakes & Smoothies — Platzhalter]</small></div><span class="tag">Frisch</span><h3>Shakes & Smoothies</h3><p>[Auswahl bestätigen]</p><p class="price">[Preis]</p><a class="mini" href="tel:+4916099104510">Bestellen / reservieren</a></article></div></section>
+<section class="reviews" id="bewertungen"><p class="eye">Bewertungen</p><div class="big"><b>4,8 Sterne</b> bei über 440 Google-Bewertungen</div><p>★★★★★ <b>4,8 Sterne</b> bei über 440 Google-Bewertungen</p><p style="margin-top:.8rem">Echte Gästestimmen erscheinen hier nur mit Einverständnis — [Platzhalter für ausgewählte Google-Bewertungen, keine erfundenen Zitate].</p><a class="btn" href="tel:+4916099104510" style="margin-top:1rem">Selbst erleben — Tisch sichern</a></section>
+<section id="faq"><p class="eye">Häufige Fragen</p><h2>Gut zu <em>wissen</em></h2><details><summary>Gibt es Catering und Feiern?</summary><p>Essen zum Mitnehmen, Catering und private Veranstaltungen sind möglich.</p></details><details><summary>Ist das Café barrierefrei?</summary><p>Ja, barrierefrei und mit kostenlosem WLAN.</p></details><details><summary>Was gibt es zum Frühstück?</summary><p>Marokkanisches und türkisches Frühstück. [Karte eintragen.]</p></details><details><summary>Wo finde ich Waffelino?</summary><p>Haßlocher Straße 91, 65428 Rüsselsheim am Main — Route über den Button unten. [Parkhinweise ergänzen.]</p></details><details><summary>Wie reserviere ich einen Tisch?</summary><p>Am schnellsten telefonisch unter 0160 99104510 oder über das Anfrageformular auf dieser Seite.</p></details></section>
+<section id="kontakt"><p class="eye">Anfrage & Besuch</p><h2>Reservieren oder <em>vorbeikommen</em></h2><div class="grid two">
+<form action="mailto:waffelino@yahoo.com" method="post" enctype="text/plain"><h3>Anfrage senden</h3><label>Name<input name="Name" required placeholder="Ihr Name"></label><label>Telefon oder E-Mail<input name="Kontakt" required placeholder="Wie erreichen wir Sie?"></label><label>Anliegen<select name="Anliegen"><option>Tischreservierung</option><option>Feier / Gruppe</option><option>Catering / Sonstiges</option></select></label><label>Nachricht<textarea name="Nachricht" rows="4" placeholder="Datum, Uhrzeit, Personenzahl …"></textarea></label><button class="btn" type="submit">Anfrage per E-Mail senden</button><small>Demo-Formular: öffnet Ihr E-Mail-Programm. [Vor Veröffentlichung mit echtem Versand verbinden.]</small></form>
+<div class="card"><h3>Öffnungszeiten</h3><table><tr><td>Montag–Freitag</td><td>07:30–17:00 Uhr</td></tr><tr><td>Samstag</td><td>Geschlossen</td></tr><tr><td>Sonntag</td><td>11:00–16:00 Uhr</td></tr></table><p style="margin:.8rem 0">[Zeiten, Telefon und E-Mail vor Veröffentlichung gemeinsam prüfen.]</p><h3>Adresse & Kontakt</h3><p><b>Waffelino</b><br>Haßlocher Straße 91<br>65428 Rüsselsheim am Main<br>Telefon: <a href="tel:+4916099104510">0160 99104510</a><br>E-Mail: <a href="mailto:waffelino@yahoo.com">waffelino@yahoo.com</a></p><p style="margin-top:1rem"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Waffelino+Haßlocher+Straße+91+65428+Rüsselsheim+am+Main" target="_blank" rel="noopener">Route planen</a></p><p style="margin-top:.8rem">[Karten- und Park-Platzhalter]</p></div></div></section>
+<section class="value" id="ihre-website"><p class="eye" style="color:inherit">Für den Inhaber</p><h2>Eine Website, die für <em>Waffelino</em> arbeitet</h2><p style="max-width:44em;margin-bottom:1.4rem">Dieser Entwurf zeigt, wie Ihre eigene Website aussehen kann — statt nur auf Plattformen gefunden zu werden.</p><div class="grid grid3"><article class="card reveal"><span class="num">01</span><h3>Gefunden werden</h3><p>Eigene Website statt nur Plattform-Eintrag — mit Name, Ort und Küche, damit Gäste Sie bei Google finden.</p></article><article class="card reveal"><span class="num">02</span><h3>Vertrauen aufbauen</h3><p>Ihre echte Google-Bewertung prominent auf der Seite — der stärkste Beweis für neue Gäste.</p></article><article class="card reveal"><span class="num">03</span><h3>Speisekarte, die verkauft</h3><p>Gerichte mit Fotos und Preisen, die Appetit machen — jederzeit selbst aktualisierbar.</p></article><article class="card reveal"><span class="num">04</span><h3>Reservieren leicht gemacht</h3><p>Anrufen, Route und Anfrage mit einem Fingertipp — besonders auf dem Handy.</p></article><article class="card reveal"><span class="num">05</span><h3>Feiern & Catering anfragen</h3><p>Ein Formular für Gruppen, Feiern und Catering statt verpasster Anrufe.</p></article><article class="card reveal"><span class="num">06</span><h3>Alles an einem Ort</h3><p>Öffnungszeiten, Adresse, Anfahrt und Antworten auf die häufigsten Fragen — immer aktuell.</p></article></div><div class="proof"><div><b>Bereits bewiesen</b><p>Ihre verifizierte Google-Bewertung steht oben auf dieser Seite — kein erfundenes Lob, sondern Ihr echter Ruf als Verkaufsargument.</p></div>
+<div><b>Bereit in drei Schritten</b><p>1. Echte Fotos &amp; Preise einsetzen. 2. Zeiten und Karte bestätigen. 3. Eigene Domain, Impressum und Google-Profil verknüpfen.</p></div>
+<div><b>Danach gehört sie Ihnen</b><p>Keine Plattform-Abhängigkeit: Gäste finden, reservieren und fragen direkt bei Ihnen an — auf dem Handy in Sekunden.</p></div></div></section>
+<footer><h2 style="font-size:1.8rem">Waffelino</h2><p>Haßlocher Straße 91 · 65428 Rüsselsheim am Main · <a href="tel:+4916099104510">0160 99104510</a></p>
+<p style="margin-top:1rem"><b>Demo-Entwurf — nicht die offizielle Website.</b> Alle Angaben aus öffentlichen Einträgen, Platzhalter sind markiert. [Impressum-Platzhalter] · [Datenschutz-Platzhalter]</p>
+<p style="margin-top:1rem">Entwurf erstellt von Iyanu David Digital Revenue System · <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/" target="_blank" rel="noopener">Portfolio ansehen</a></p></footer>
+<div class="sticky"><a href="tel:+4916099104510">📞 Anrufen</a><a href="https://www.google.com/maps/search/?api=1&query=Waffelino+Haßlocher+Straße+91+65428+Rüsselsheim+am+Main" target="_blank" rel="noopener">Route</a><a href="#kontakt">Anfrage</a></div>
+<script>const o=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('on')),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>o.observe(el));</script>
+<script>
+const bar=document.getElementById('progress');addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+document.querySelectorAll('.reveal').forEach((el,i)=>el.style.transitionDelay=(i%3*90)+'ms');
+const panel=document.querySelector('.panel');if(panel&&matchMedia('(hover:hover)').matches){panel.addEventListener('pointermove',e=>{const r=panel.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;panel.style.transform=`perspective(900px) rotateY(${x*7}deg) rotateX(${-y*7}deg) translateY(-4px)`});panel.addEventListener('pointerleave',()=>panel.style.transform='');}
+</script></body></html>

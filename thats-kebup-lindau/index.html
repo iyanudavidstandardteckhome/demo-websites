@@ -1,74 +1,77 @@
 <!DOCTYPE html>
-<html lang="de">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>THAT'S KEB'UP — Lindau (Bodensee) | Demo-Entwurf</title>
+<!-- outstanding-v4 -->
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>THAT'S KEB'UP — Döner · Lahmacun · Steinofenpizza · Lindau | Demo-Entwurf</title>
+<meta name="description" content="THAT'S KEB'UP in Lindau (Bodensee): Döner-Kreationen aus Rind und Hähnchen, hausgemachte Lahmacun und Steinofenpizza — frisch zubereitet in Lindau am Bodensee.">
 <style>
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:#16130f;color:#f5efe4;line-height:1.6}
-  .demo-bar{background:#ffb020;color:#16130f;text-align:center;font-weight:700;padding:.6rem 1rem;font-size:.95rem;letter-spacing:.02em}
-  header{padding:3.5rem 1.25rem 2.5rem;text-align:center;background:radial-gradient(ellipse at 50% -20%,#5a2c0c 0%,#16130f 65%)}
-  .flame{width:64px;height:64px;margin:0 auto 1rem}
-  h1{font-size:clamp(2.2rem,7vw,3.6rem);letter-spacing:.04em;line-height:1.1}
-  h1 .accent{color:#ff7a1a}
-  .slogan{font-size:1.15rem;color:#e8d9bd;margin-top:.6rem;font-style:italic}
-  .rating{display:inline-block;margin-top:1.2rem;background:#241c12;border:1px solid #ff7a1a55;border-radius:999px;padding:.4rem 1.1rem;font-weight:600}
-  .rating .stars{color:#ffb020;letter-spacing:.15em}
-  main{max-width:880px;margin:0 auto;padding:1rem 1.25rem 3rem}
-  section{margin-top:2.5rem}
-  h2{font-size:1.5rem;color:#ff7a1a;text-transform:uppercase;letter-spacing:.08em;margin-bottom:1rem;border-bottom:2px solid #ff7a1a33;padding-bottom:.4rem}
-  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
-  .card{background:#221a10;border:1px solid #3a2c18;border-radius:14px;padding:1.3rem}
-  .card h3{font-size:1.1rem;margin-bottom:.4rem}
-  .card p{color:#d8c9a8;font-size:.97rem}
-  .placeholder{border:2px dashed #ffb02088;border-radius:14px;padding:1.3rem;background:#221a1066;color:#e8d9bd}
-  .placeholder strong{color:#ffb020}
-  .info{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
-  .info .card p{color:#f5efe4}
-  .call{display:block;text-align:center;background:#ff7a1a;color:#16130f;font-weight:800;font-size:1.2rem;text-decoration:none;border-radius:999px;padding:1rem 1.5rem;margin:2.5rem auto 0;max-width:480px}
-  .call:hover{background:#ffb020}
-  footer{text-align:center;color:#9c8a68;font-size:.88rem;padding:2rem 1.25rem 3rem;border-top:1px solid #3a2c18}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:#fff7e8;color:#2b1408;line-height:1.65;padding-bottom:76px}
+h1,h2,h3{font-family:'Arial Black',Arial,sans-serif;line-height:1.08}h1{font-size:clamp(2.6rem,9vw,5.2rem);letter-spacing:-.02em}h2{font-size:clamp(2rem,6vw,3.4rem);margin:.4rem 0 1rem}h3{font-size:1.25rem;margin:.5rem 0}em{color:#c2410c;font-style:italic}
+.demo{background:#2b1408;color:#fff7e8;text-align:center;padding:.55rem 1rem;font-size:.85rem;font-weight:700}
+nav{position:sticky;top:0;z-index:50;display:flex;gap:1rem;align-items:center;justify-content:space-between;padding:.8rem 5vw;background:#fff7e8f2;backdrop-filter:blur(10px);border-bottom:2px solid #2b1408}
+.logo{font-family:'Arial Black',Arial,sans-serif;font-weight:900;font-size:1.15rem;color:#2b1408;text-decoration:none}.links{display:none;gap:1.1rem}.links a{color:#2b1408;font-weight:700;text-decoration:none}.links a:hover{color:#c2410c}
+.btn{display:inline-block;background:#c2410c;color:#fff;padding:.9rem 1.4rem;border-radius:999px;font-weight:800;text-decoration:none;box-shadow:0 8px 20px #0003;transition:.25s}.btn:hover{transform:translateY(-3px)}.btn.alt{background:transparent;color:#2b1408;border:2px solid #2b1408;box-shadow:none}nav .btn{padding:.55rem 1rem}
+.hero{padding:3.2rem 5vw 2.5rem;display:grid;gap:2rem;align-items:center}.eye{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:900;color:#c2410c}
+.lead{font-size:1.15rem;max-width:38em;margin:1rem 0}.rating{background:#fff8;border:1.5px solid #15803d;border-radius:14px;padding:.8rem 1rem;display:inline-block;margin:.6rem 0 1.2rem}.rating span{font-size:.85rem}
+.ctas{display:flex;flex-wrap:wrap;gap:.8rem}.panel{background:linear-gradient(150deg,#c2410c,#15803d);border-radius:120px 28px 28px 28px;min-height:340px;display:grid;place-items:center;color:#fff;text-align:center;padding:2rem;position:relative;overflow:hidden;animation:float 6s ease-in-out infinite}
+.panel .motif{font-size:6rem;line-height:1}.panel small{background:#0006;padding:.4rem .8rem;border-radius:999px}.badge{position:absolute;top:18px;right:18px;background:#fff7e8;color:#2b1408;font-weight:900;padding:.6rem .9rem;border-radius:50%;transform:rotate(8deg);box-shadow:0 8px 18px #0004}
+@keyframes float{50%{transform:translateY(-8px)}}@keyframes mar{to{transform:translateX(-50%)}}
+.marquee{background:#2b1408;color:#fff7e8;overflow:hidden;white-space:nowrap;padding:.7rem 0;font-weight:900;letter-spacing:.12em}.marquee div{display:inline-block;animation:mar 22s linear infinite}
+section{padding:3.4rem 5vw}.grid{display:grid;gap:1rem}.card,.dish{background:#fff9;border:1.5px solid #2b140822;border-radius:20px;padding:1.4rem;transition:.25s}.card:hover,.dish:hover{transform:translateY(-6px);box-shadow:0 16px 32px #0002}
+.num{font-family:'Arial Black',Arial,sans-serif;font-size:2rem;color:#c2410c;font-weight:900}.dark{background:#2b1408;color:#fff7e8;border-radius:32px;margin:0 3vw}.dark em{color:#15803d}.dark p{max-width:46em;font-size:1.1rem}
+.ph{background:linear-gradient(140deg,#fde9cf,#15803d66);border-radius:14px;min-height:130px;display:grid;place-items:center;text-align:center;padding:1rem;margin-bottom:1rem}.ph span{font-size:3rem}.ph small{font-size:.75rem}
+.tag{text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;font-weight:900;color:#c2410c}.price{font-weight:900;color:#c2410c;margin:.6rem 0}.mini{font-weight:800;color:#2b1408}
+.reviews{background:#fde9cf;border-radius:32px;margin:0 3vw;text-align:center}.big{font-family:'Arial Black',Arial,sans-serif;font-size:clamp(2.4rem,8vw,4.5rem);color:#c2410c;font-weight:900}
+details{background:#fff9;border:1.5px solid #2b140822;border-radius:14px;padding:1rem 1.2rem;margin:.6rem 0}summary{font-weight:800;cursor:pointer}
+form{display:grid;gap:.8rem;background:#fff9;padding:1.4rem;border-radius:20px;border:1.5px solid #2b140822}input,textarea,select{width:100%;padding:.85rem;border:1.5px solid #2b140844;border-radius:12px;font:inherit;background:#fff}button{border:0;cursor:pointer;font:inherit}
+table{width:100%;border-collapse:collapse}td{padding:.65rem .4rem;border-bottom:1px solid #2b140822}td:last-child{text-align:right;font-weight:700}
+.value{background:#c2410c;color:#fff;border-radius:32px;margin:0 3vw}.value em{color:#fff7e8}.value .card{background:#ffffff18;color:#fff;border-color:#ffffff44}.value .num{color:#fff7e8}
+footer{background:#2b1408;color:#fff7e8;padding:2.6rem 5vw;margin-top:3rem}footer a{color:#15803d;font-weight:800}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1.4fr 1fr 1fr;background:#2b1408;padding:.55rem;gap:.55rem}.sticky a{text-align:center;color:#fff;text-decoration:none;font-weight:900;padding:.8rem .3rem;border-radius:12px;background:#ffffff22}.sticky a:first-child{background:#c2410c}
+.reveal{opacity:0;transform:translateY(22px);transition:.7s}.reveal.on{opacity:1;transform:none}
+@media(min-width:760px){.links{display:flex}.hero{grid-template-columns:1.15fr .85fr}.grid{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<!-- outstanding-v4-plus -->
+<style>
+#progress{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,#c2410c,#f59e0b);z-index:99}
+.panel{will-change:transform;transition:transform .35s ease}.badge{animation:sway 5s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(-4deg) translateY(4px)}}
+.marquee:hover div{animation-play-state:paused}
+.journey{margin:0 3vw;border-radius:32px;background:#fff8;border:2px dashed #0003}
+.step{position:relative;overflow:hidden}.step:before{content:attr(data-n);position:absolute;right:.4rem;top:-.6rem;font-size:5rem;font-weight:900;opacity:.10;font-family:Georgia,serif}
+.proof{display:grid;gap:1rem;margin:1.4rem 0}.proof div{background:#ffffff20;border:1px solid #ffffff55;border-radius:16px;padding:1rem}
+:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
+@media(min-width:760px){.proof{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
-</head>
-<body>
-<div class="demo-bar">Demo-Entwurf — nicht die offizielle Website</div>
-<header>
-  <svg class="flame" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4c3 10-8 14-8 24a8 8 0 0 0 16 0c0-4-2-6-2-6s8 5 8 14a14 14 0 0 1-28 0C18 20 30 14 32 4z" fill="#ff7a1a"/><path d="M32 26c1.5 5-4 7-4 12a4.5 4.5 0 0 0 9 0c0-5-3.5-7-5-12z" fill="#ffb020"/></svg>
-  <h1>THAT'S <span class="accent">KEB'UP</span></h1>
-  <p class="slogan">„Wo Geschmack und Tradition sich treffen"</p>
-  <p class="rating"><span class="stars">★★★★★</span> 4,8 auf Google — über 190 Bewertungen</p>
-</header>
-<main>
-  <section>
-    <h2>Unsere Spezialitäten</h2>
-    <div class="cards">
-      <div class="card"><h3>Döner-Kreationen</h3><p>Mit zartem Rind- oder Hähnchenfleisch — frisch zubereitet, wie es sich gehört.</p></div>
-      <div class="card"><h3>Hausgemachte Lahmacun</h3><p>Nach traditionellem Rezept, direkt aus unserer Küche.</p></div>
-      <div class="card"><h3>Steinofenpizza</h3><p>Hausgemacht und knusprig aus dem Steinofen.</p></div>
-      <div class="card"><h3>Rinder- &amp; Hähnchenspieß</h3><p>Saftig gegrillt — auch als Tellergericht erhältlich.</p></div>
-      <div class="card"><h3>Salate &amp; Pommes</h3><p>Frische Salate und knusprige Pommes als Beilage oder für zwischendurch.</p></div>
-      <div class="card"><h3>Halal, vegetarisch &amp; vegan</h3><p>Für jeden Geschmack ist etwas dabei — sprechen Sie uns einfach an.</p></div>
-    </div>
-  </section>
-  <section>
-    <h2>Speisekarte</h2>
-    <div class="placeholder"><strong>[Platzhalter]</strong> Hier erscheint die vollständige Speisekarte mit allen Gerichten und Preisen — die Inhalte werden gemeinsam mit dem Inhaber ergänzt und bestätigt.</div>
-  </section>
-  <section>
-    <h2>Besuchen Sie uns</h2>
-    <div class="info">
-      <div class="card"><h3>Adresse</h3><p>THAT'S KEB'UP<br>Kemptener Straße 41<br>88131 Lindau (Bodensee)</p></div>
-      <div class="card"><h3>Telefon</h3><p><a href="tel:+491752173402" style="color:#ffb020;font-weight:700;text-decoration:none">+49 175 2173402</a></p></div>
-      <div class="card"><h3>Öffnungszeiten</h3><p><strong style="color:#ffb020">[Platzhalter]</strong> Die aktuellen Öffnungszeiten werden hier nach Bestätigung durch den Inhaber eingetragen.</p></div>
-      <div class="card"><h3>Zahlung</h3><p>Barzahlung</p></div>
-    </div>
-    <a class="call" href="tel:+491752173402">📞 Jetzt anrufen: +49 175 2173402</a>
-  </section>
-</main>
-<footer>
-  THAT'S KEB'UP · Kemptener Straße 41 · 88131 Lindau (Bodensee)<br>
-  Demo-Entwurf — nicht die offizielle Website. Alle Angaben ohne Gewähr.
-</footer>
-</body>
-</html>
+<div id="progress" aria-hidden="true"></div>
+
+<div class="demo">Demo-Entwurf — nicht die offizielle Website · Platzhalter werden vor Veröffentlichung gemeinsam gefüllt</div>
+<nav><a class="logo" href="#top">THAT'S KEB'UP</a><div class="links"><a href="#ueber-uns">Über uns</a><a href="#speisekarte">Speisekarte</a><a href="#bewertungen">Bewertungen</a><a href="#faq">FAQ</a><a href="#kontakt">Kontakt</a></div><a class="btn" href="tel:+491752173402">Anrufen</a></nav>
+<header class="hero" id="top"><div><p class="eye">Kemptener Straße 41 · Lindau</p><h1>Wo Geschmack<br>und <em>Tradition</em><br>sich treffen.</h1><p class="lead">Döner-Kreationen aus Rind und Hähnchen, hausgemachte Lahmacun und Steinofenpizza — frisch zubereitet in Lindau am Bodensee.</p><p class="rating">★★★★★ <b>4,8 Sterne</b> bei über 190 Google-Bewertungen</p><div class="ctas"><a class="btn" href="tel:+491752173402">📞 +49 175 2173402</a><a class="btn alt" href="#speisekarte">Speisekarte ansehen</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=THAT%27S+KEB%27UP+Kemptener+Straße+41+88131+Lindau+(Bodensee)" target="_blank" rel="noopener">Route</a></div></div>
+<div class="panel"><span class="badge">★<br>Top<br>bewertet</span><div><div class="motif" aria-hidden="true">🔥</div><p><b>THAT'S KEB'UP</b><br>Döner · Lahmacun · Steinofenpizza · Lindau</p><small>[Foto-Platzhalter: Ihr echtes Foto kommt hierher]</small></div></div></header>
+<div class="marquee" aria-hidden="true"><div>DÖNER ✦ LAHMACUN ✦ STEINOFENPIZZA ✦ SPIESSE ✦ TELLERGERICHTE ✦ DÖNER ✦ LAHMACUN ✦ STEINOFENPIZZA ✦ SPIESSE ✦ TELLERGERICHTE ✦ DÖNER ✦ LAHMACUN ✦ STEINOFENPIZZA ✦ SPIESSE ✦ TELLERGERICHTE ✦ DÖNER ✦ LAHMACUN ✦ STEINOFENPIZZA ✦ SPIESSE ✦ TELLERGERICHTE ✦ </div></div>
+<section><p class="eye">Warum Gäste kommen</p><h2>Vier Gründe für <em>THAT'S KEB'UP</em></h2><div class="grid"><article class="card reveal"><span class="num">01</span><h3>Döner-Kreationen</h3><p>Zartes Rind- oder Hähnchenfleisch, frisch zubereitet.</p></article><article class="card reveal"><span class="num">02</span><h3>Hausgemachte Lahmacun</h3><p>Nach traditionellem Rezept, direkt aus unserer Küche.</p></article><article class="card reveal"><span class="num">03</span><h3>Steinofenpizza</h3><p>Hausgemacht und knusprig aus dem Steinofen.</p></article><article class="card reveal"><span class="num">04</span><h3>Halal, vegetarisch & vegan</h3><p>Für jeden Geschmack ist etwas dabei.</p></article></div></section>
+<section class="dark" id="ueber-uns"><p class="eye">Über uns</p><h2>Frisch vom <em>Spieß</em>, ehrlich gemacht</h2><p>THAT'S KEB'UP steht für Geschmack und Tradition: Rinder- und Hähnchenspieße vom Grill, Tellergerichte, frische Salate und knusprige Pommes — dazu hausgemachte Lahmacun und Pizza aus dem Steinofen.</p><p style="margin-top:1rem">[Foto-Platzhalter: Gastraum / Team / Küche — echte Fotos des Hauses]</p></section>
+<section class="journey"><p class="eye">Ihr Erlebnis</p><h2>Frisch gemacht, nicht nur verkauft</h2><div class="grid grid3">
+<article class="card step reveal" data-n="1"><span class="num">01</span><h3>Vom Spieß geschnitten</h3><p>Rind oder Hähnchen, frisch zubereitet für Ihre Döner-Kreation.</p></article>
+<article class="card step reveal" data-n="2"><span class="num">02</span><h3>Hausgemacht dazu</h3><p>Lahmacun nach traditionellem Rezept oder Pizza aus dem Steinofen.</p></article>
+<article class="card step reveal" data-n="3"><span class="num">03</span><h3>Für alle am Tisch</h3><p>Halal, vegetarisch und vegan gekennzeichnet — niemand bleibt außen vor.</p></article></div></section>
+<section id="speisekarte"><p class="eye">Speisekarte</p><h2>Aus unserer <em>Küche</em></h2><p>[Platzhalter: vollständige Speisekarte mit Preisen und Allergenen wird gemeinsam ergänzt.]</p><div class="grid grid3" style="margin-top:1.2rem"><article class="dish reveal"><div class="ph" aria-hidden="true"><span>🔥</span><small>[Foto: Döner-Kreationen — Platzhalter]</small></div><span class="tag">Klassiker</span><h3>Döner-Kreationen</h3><p>Mit Rind- oder Hähnchenfleisch, frisch zubereitet</p><p class="price">[Preis]</p><a class="mini" href="tel:+491752173402">Bestellen / reservieren</a></article><article class="dish reveal"><div class="ph" aria-hidden="true"><span>🔥</span><small>[Foto: Lahmacun — Platzhalter]</small></div><span class="tag">Hausgemacht</span><h3>Lahmacun</h3><p>Nach traditionellem Rezept</p><p class="price">[Preis]</p><a class="mini" href="tel:+491752173402">Bestellen / reservieren</a></article><article class="dish reveal"><div class="ph" aria-hidden="true"><span>🔥</span><small>[Foto: Pizza — Platzhalter]</small></div><span class="tag">Steinofen</span><h3>Pizza</h3><p>Hausgemacht und knusprig</p><p class="price">[Preis]</p><a class="mini" href="tel:+491752173402">Bestellen / reservieren</a></article><article class="dish reveal"><div class="ph" aria-hidden="true"><span>🔥</span><small>[Foto: Rinder- & Hähnchenspieß — Platzhalter]</small></div><span class="tag">Grill</span><h3>Rinder- & Hähnchenspieß</h3><p>Saftig gegrillt, auch als Tellergericht</p><p class="price">[Preis]</p><a class="mini" href="tel:+491752173402">Bestellen / reservieren</a></article><article class="dish reveal"><div class="ph" aria-hidden="true"><span>🔥</span><small>[Foto: Tellergerichte — Platzhalter]</small></div><span class="tag">Teller</span><h3>Tellergerichte</h3><p>Mit Salat und Beilagen. [Auswahl bestätigen]</p><p class="price">[Preis]</p><a class="mini" href="tel:+491752173402">Bestellen / reservieren</a></article><article class="dish reveal"><div class="ph" aria-hidden="true"><span>🔥</span><small>[Foto: Salate & Pommes — Platzhalter]</small></div><span class="tag">Beilagen</span><h3>Salate & Pommes</h3><p>Frisch und knusprig, für zwischendurch</p><p class="price">[Preis]</p><a class="mini" href="tel:+491752173402">Bestellen / reservieren</a></article></div></section>
+<section class="reviews" id="bewertungen"><p class="eye">Bewertungen</p><div class="big"><b>4,8 Sterne</b> bei über 190 Google-Bewertungen</div><p>★★★★★ <b>4,8 Sterne</b> bei über 190 Google-Bewertungen</p><p style="margin-top:.8rem">Echte Gästestimmen erscheinen hier nur mit Einverständnis — [Platzhalter für ausgewählte Google-Bewertungen, keine erfundenen Zitate].</p><a class="btn" href="tel:+491752173402" style="margin-top:1rem">Selbst erleben — Tisch sichern</a></section>
+<section id="faq"><p class="eye">Häufige Fragen</p><h2>Gut zu <em>wissen</em></h2><details><summary>Gibt es vegetarische und vegane Optionen?</summary><p>Ja, halal, vegetarische und vegane Optionen sind gekennzeichnet.</p></details><details><summary>Wie kann man zahlen?</summary><p>Barzahlung ist angegeben. [Weitere Zahlungsarten bestätigen.]</p></details><details><summary>Kann man vorbestellen?</summary><p>Am besten telefonisch unter +49 175 2173402. [Ablauf bestätigen.]</p></details><details><summary>Wo finde ich THAT'S KEB'UP?</summary><p>Kemptener Straße 41, 88131 Lindau (Bodensee) — Route über den Button unten. [Parkhinweise ergänzen.]</p></details><details><summary>Wie reserviere ich einen Tisch?</summary><p>Am schnellsten telefonisch unter +49 175 2173402 oder über das Anfrageformular auf dieser Seite.</p></details></section>
+<section id="kontakt"><p class="eye">Anfrage & Besuch</p><h2>Reservieren oder <em>vorbeikommen</em></h2><div class="grid two">
+<form action="mailto:yildirimlar62@hotmail.de" method="post" enctype="text/plain"><h3>Anfrage senden</h3><label>Name<input name="Name" required placeholder="Ihr Name"></label><label>Telefon oder E-Mail<input name="Kontakt" required placeholder="Wie erreichen wir Sie?"></label><label>Anliegen<select name="Anliegen"><option>Tischreservierung</option><option>Feier / Gruppe</option><option>Catering / Sonstiges</option></select></label><label>Nachricht<textarea name="Nachricht" rows="4" placeholder="Datum, Uhrzeit, Personenzahl …"></textarea></label><button class="btn" type="submit">Anfrage per E-Mail senden</button><small>Demo-Formular: öffnet Ihr E-Mail-Programm. [Vor Veröffentlichung mit echtem Versand verbinden.]</small></form>
+<div class="card"><h3>Öffnungszeiten</h3><table><tr><td>Öffnungszeiten</td><td>[Werden nach Bestätigung durch den Inhaber eingetragen]</td></tr></table><p style="margin:.8rem 0">[Quellen weichen ab — Zeiten vor Veröffentlichung gemeinsam bestätigen.]</p><h3>Adresse & Kontakt</h3><p><b>THAT'S KEB'UP</b><br>Kemptener Straße 41<br>88131 Lindau (Bodensee)<br>Telefon: <a href="tel:+491752173402">+49 175 2173402</a><br>E-Mail: <a href="mailto:yildirimlar62@hotmail.de">yildirimlar62@hotmail.de</a></p><p style="margin-top:1rem"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=THAT%27S+KEB%27UP+Kemptener+Straße+41+88131+Lindau+(Bodensee)" target="_blank" rel="noopener">Route planen</a></p><p style="margin-top:.8rem">[Karten- und Park-Platzhalter]</p></div></div></section>
+<section class="value" id="ihre-website"><p class="eye" style="color:inherit">Für den Inhaber</p><h2>Eine Website, die für <em>THAT'S KEB'UP</em> arbeitet</h2><p style="max-width:44em;margin-bottom:1.4rem">Dieser Entwurf zeigt, wie Ihre eigene Website aussehen kann — statt nur auf Plattformen gefunden zu werden.</p><div class="grid grid3"><article class="card reveal"><span class="num">01</span><h3>Gefunden werden</h3><p>Eigene Website statt nur Plattform-Eintrag — mit Name, Ort und Küche, damit Gäste Sie bei Google finden.</p></article><article class="card reveal"><span class="num">02</span><h3>Vertrauen aufbauen</h3><p>Ihre echte Google-Bewertung prominent auf der Seite — der stärkste Beweis für neue Gäste.</p></article><article class="card reveal"><span class="num">03</span><h3>Speisekarte, die verkauft</h3><p>Gerichte mit Fotos und Preisen, die Appetit machen — jederzeit selbst aktualisierbar.</p></article><article class="card reveal"><span class="num">04</span><h3>Reservieren leicht gemacht</h3><p>Anrufen, Route und Anfrage mit einem Fingertipp — besonders auf dem Handy.</p></article><article class="card reveal"><span class="num">05</span><h3>Feiern & Catering anfragen</h3><p>Ein Formular für Gruppen, Feiern und Catering statt verpasster Anrufe.</p></article><article class="card reveal"><span class="num">06</span><h3>Alles an einem Ort</h3><p>Öffnungszeiten, Adresse, Anfahrt und Antworten auf die häufigsten Fragen — immer aktuell.</p></article></div><div class="proof"><div><b>Bereits bewiesen</b><p>Ihre verifizierte Google-Bewertung steht oben auf dieser Seite — kein erfundenes Lob, sondern Ihr echter Ruf als Verkaufsargument.</p></div>
+<div><b>Bereit in drei Schritten</b><p>1. Echte Fotos &amp; Preise einsetzen. 2. Zeiten und Karte bestätigen. 3. Eigene Domain, Impressum und Google-Profil verknüpfen.</p></div>
+<div><b>Danach gehört sie Ihnen</b><p>Keine Plattform-Abhängigkeit: Gäste finden, reservieren und fragen direkt bei Ihnen an — auf dem Handy in Sekunden.</p></div></div></section>
+<footer><h2 style="font-size:1.8rem">THAT'S KEB'UP</h2><p>Kemptener Straße 41 · 88131 Lindau (Bodensee) · <a href="tel:+491752173402">+49 175 2173402</a></p>
+<p style="margin-top:1rem"><b>Demo-Entwurf — nicht die offizielle Website.</b> Alle Angaben aus öffentlichen Einträgen, Platzhalter sind markiert. [Impressum-Platzhalter] · [Datenschutz-Platzhalter]</p>
+<p style="margin-top:1rem">Entwurf erstellt von Iyanu David Digital Revenue System · <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/" target="_blank" rel="noopener">Portfolio ansehen</a></p></footer>
+<div class="sticky"><a href="tel:+491752173402">📞 Anrufen</a><a href="https://www.google.com/maps/search/?api=1&query=THAT%27S+KEB%27UP+Kemptener+Straße+41+88131+Lindau+(Bodensee)" target="_blank" rel="noopener">Route</a><a href="#kontakt">Anfrage</a></div>
+<script>const o=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('on')),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>o.observe(el));</script>
+<script>
+const bar=document.getElementById('progress');addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+document.querySelectorAll('.reveal').forEach((el,i)=>el.style.transitionDelay=(i%3*90)+'ms');
+const panel=document.querySelector('.panel');if(panel&&matchMedia('(hover:hover)').matches){panel.addEventListener('pointermove',e=>{const r=panel.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;panel.style.transform=`perspective(900px) rotateY(${x*7}deg) rotateX(${-y*7}deg) translateY(-4px)`});panel.addEventListener('pointerleave',()=>panel.style.transform='');}
+</script></body></html>

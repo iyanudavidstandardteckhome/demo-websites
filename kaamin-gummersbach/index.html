@@ -1,45 +1,117 @@
 <!DOCTYPE html>
+<!-- outstanding-v4 -->
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>KAAMIN Clublounge & Restaurant — Gummersbach | Website-Entwurf</title>
-<style>
-*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',Arial,sans-serif;background:#f4f1ea;color:#222;padding-bottom:64px}
-.notice{background:#111;color:#fff;text-align:center;padding:10px 16px;font-size:14px}
-header{background:#17181c;color:#fff;text-align:center;padding:56px 20px 44px}
-header .mark{width:64px;height:64px;margin:0 auto 14px}
-h1{margin:0 0 10px;font-size:clamp(28px,6vw,46px);letter-spacing:.5px}
-.tag{color:#d4af37;font-size:clamp(16px,3vw,20px);margin:0 0 24px}
-.btn{display:inline-block;background:#d4af37;color:#161616;font-weight:700;text-decoration:none;padding:14px 28px;border-radius:999px;font-size:17px}
-section{max-width:920px;margin:0 auto;padding:36px 20px}
-h2{color:#17181c;border-bottom:3px solid #d4af37;padding-bottom:8px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.card{background:#fff;border:1px solid #e3dccb;border-radius:14px;padding:18px}
-.card h3{margin:0 0 6px;color:#17181c}.ph{color:#999;font-style:italic;font-size:13px}
-table{width:100%;border-collapse:collapse;background:#fff}td{padding:10px 12px;border-bottom:1px solid #eee}
-ul.facts li{margin:8px 0;font-size:17px}
-footer{background:#17181c;color:#ddd;text-align:center;padding:30px 20px;font-size:14px}
-footer a{color:#d4af37}
-.callbar{position:fixed;left:0;right:0;bottom:0;background:#d4af37;text-align:center;padding:14px;z-index:9}
-.callbar a{color:#161616;font-weight:800;text-decoration:none;font-size:17px}
+<title>KAAMIN Clublounge &amp; Restaurant — Clublounge &amp; Restaurant in Gummersbach | Demo-Entwurf</title>
+<meta name="description" content="KAAMIN Clublounge &amp; Restaurant in Gummersbach: Clublounge &amp; Restaurant. 4,8 Sterne bei über 100 Google-Bewertungen. Stauweiher 9, 51645 Gummersbach. Demo-Entwurf.">
+<style>:root{--ink:#17181c;--bg:#f2ead8;--acc:#d4af37;--card:#20222a;--font:'Trebuchet MS',sans-serif;--shape:6px 42px 6px 42px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:76px}
+h1,h2,h3{font-family:var(--font);line-height:1.12;margin:.2em 0}.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.demo{background:var(--ink);color:var(--bg);text-align:center;font-size:.82rem;padding:8px 14px}
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid #0002}
+nav .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px}
+.logo{font-family:var(--font);font-weight:800;font-size:1.05rem}.logo span{color:var(--acc)}
+.links{display:none;gap:18px}.links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.92rem}
+@media(min-width:820px){.links{display:flex}}
+.btn{display:inline-block;background:var(--acc);color:#fff;padding:14px 24px;border-radius:999px;text-decoration:none;font-weight:800;box-shadow:0 8px 22px #0003;transition:.25s}
+.btn:hover{transform:translateY(-3px)}.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink);box-shadow:none}
+.hero{padding:52px 0 30px}.hero-grid{display:grid;gap:30px}@media(min-width:860px){.hero-grid{grid-template-columns:1.15fr .85fr;align-items:center}}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.75rem;font-weight:800;color:var(--acc)}
+h1{font-size:clamp(2.2rem,6vw,4rem)}h1 em{color:var(--acc)}
+.lead{font-size:1.13rem;max-width:36em}.rating{display:inline-flex;gap:8px;align-items:center;background:var(--card);border:1px solid #0002;padding:9px 16px;border-radius:999px;font-weight:800;margin:14px 0}
+.stars{color:var(--acc);letter-spacing:2px}.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+.art{aspect-ratio:4/5;max-height:540px;width:100%;border-radius:var(--shape);background:radial-gradient(circle at 30% 25%,var(--acc),transparent 55%),linear-gradient(150deg,var(--ink),var(--acc));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:28px;position:relative;overflow:hidden}
+.art .motif{font-size:6rem;line-height:1;animation:float 4s ease-in-out infinite}.art p{font-family:var(--font);font-size:1.3rem}
+.badge{position:absolute;top:18px;right:18px;background:#fff;color:#111;border-radius:999px;padding:8px 14px;font-weight:800;transform:rotate(4deg)}
+@keyframes float{50%{transform:translateY(-12px) rotate(-3deg)}}
+.marquee{overflow:hidden;background:var(--ink);color:var(--bg);padding:12px 0;font-family:var(--font);white-space:nowrap}
+.marquee div{display:inline-block;animation:mq 26s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:56px 0}h2{font-size:clamp(1.8rem,4.5vw,2.7rem)}
+.grid{display:grid;gap:18px}@media(min-width:700px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid #0001;border-radius:20px;padding:24px;transition:.25s}.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px #0002}
+.num{font-family:var(--font);font-size:2rem;color:var(--acc);font-weight:800}
+.photo{height:150px;border-radius:14px;background:repeating-linear-gradient(45deg,#0001 0 12px,transparent 12px 24px),linear-gradient(140deg,var(--acc),var(--ink));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;text-align:center;padding:14px;margin-bottom:16px}
+.price{font-weight:900;color:var(--acc);font-size:1.15rem}.tag{display:inline-block;background:var(--acc);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.dark{background:var(--ink);color:var(--bg)}.dark .card{background:#ffffff14;color:var(--bg);border-color:#fff2}
+details{background:var(--card);border:1px solid #0001;border-radius:16px;padding:18px 22px;margin-bottom:12px}summary{font-weight:800;cursor:pointer;font-family:var(--font);font-size:1.05rem}
+form{display:grid;gap:14px}input,textarea,select{width:100%;padding:14px;border-radius:12px;border:1px solid #0003;font:inherit;background:var(--card);color:var(--ink)}
+table{width:100%;border-collapse:collapse}td{padding:10px 4px;border-bottom:1px solid #0002}td:last-child{text-align:right;font-weight:700}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:10px;padding:12px 16px;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-top:1px solid #0002}
+.sticky a{flex:1;text-align:center;padding:14px;border-radius:999px;font-weight:800;text-decoration:none}
+.sticky .call{background:var(--acc);color:#fff}.sticky .route{border:2px solid var(--ink);color:var(--ink)}
+footer{background:var(--ink);color:var(--bg);padding:44px 0 30px}footer a{color:var(--acc)}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* v4-plus: partner-level polish */
+#progress{position:fixed;top:0;left:0;height:4px;background:linear-gradient(90deg,var(--acc),var(--ink));width:0;z-index:99}
+.hero h1{background:linear-gradient(100deg,var(--ink) 55%,var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
+.art{transition:transform .5s cubic-bezier(.2,.8,.2,1)} .art:hover{transform:perspective(900px) rotateY(-4deg) rotateX(2deg) scale(1.015)}
+.art::after{content:"";position:absolute;inset:-40%;background:linear-gradient(115deg,transparent 42%,#ffffff38 50%,transparent 58%);animation:shine 5.5s ease-in-out infinite}
+@keyframes shine{0%,55%{transform:translateX(-70%)}85%,100%{transform:translateX(70%)}}
+.proof{display:grid;gap:14px;margin:-6px 0 8px}@media(min-width:700px){.proof{grid-template-columns:repeat(3,1fr)}}
+.proof div{background:var(--ink);color:var(--bg);border-radius:18px;padding:20px;text-align:center}
+.proof b{display:block;font-family:var(--font);font-size:2rem;color:var(--acc)}
+.journey{display:grid;gap:18px}@media(min-width:800px){.journey{grid-template-columns:repeat(3,1fr)}}
+.step{position:relative;padding-top:8px}.step::before{content:attr(data-n);position:absolute;top:-22px;left:18px;background:var(--acc);color:#fff;font-weight:900;border-radius:999px;padding:6px 14px}
+.card{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.btn{position:relative;overflow:hidden}.btn:active{transform:scale(.97)}
+.marquee:hover div{animation-play-state:paused}
+.reveal{transition-delay:calc(var(--i,0)*70ms)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 </style></head><body>
-<div class="notice">Unverbindlicher Website-Entwurf (Demo) — noch keine offizielle Website. Inhalte mit [Platzhalter] werden vor Veröffentlichung abgestimmt.</div>
-<header>
-<svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="#d4af37" stroke-width="3"/><text x="32" y="42" text-anchor="middle" font-size="26" fill="#d4af37" font-family="Georgia,serif">K</text></svg>
-<h1>KAAMIN Clublounge & Restaurant</h1><p class="tag">Clublounge & Restaurant in Gummersbach — BURN FOR TASTE</p>
-<a class="btn" href="tel:+4916097018500">Jetzt anrufen: +49 160 97018500</a>
-</header>
-<section><h2>Willkommen</h2><p style="font-size:18px;line-height:1.6">Herzlich willkommen im KAAMIN Clublounge & Restaurant im schönen Gummersbach!</p>
-<p style="font-size:17px">Unsere Gäste bewerten uns mit <strong>4,8 Sterne bei über 100 Google-Bewertungen</strong> — vielen Dank dafür!</p>
-<ul class="facts"><li>Abholservice / Takeaway</li><li>Außengastronomie und Klimaanlage</li><li>Kostenloses WLAN und Parkplätze</li><li>Catering, private Veranstaltungen und Hochzeitsfeiern</li><li>Separater Raucherbereich</li><li>Zahlung: bar, kontaktlos, Mastercard, VISA, EC und Apple Pay</li></ul></section>
-<section><h2>Aus unserer Küche</h2><div class="grid"><div class="card"><h3>Speisekarte</h3><p>[Platzhalter — aktuelle Gerichte und Preise werden mit dem Inhaber abgestimmt]</p><p class="ph">[Preis-Platzhalter]</p></div><div class="card"><h3>Getränke</h3><p>[Platzhalter — Getränkekarte folgt]</p><p class="ph">[Preis-Platzhalter]</p></div><div class="card"><h3>Veranstaltungen</h3><p>Catering, private Feiern und Hochzeiten auf Anfrage</p><p class="ph">[Preis-Platzhalter]</p></div></div>
-<p class="ph">[Platzhalter: vollständige Speisekarte mit aktuellen Preisen und Fotos folgt nach Abstimmung mit dem Inhaber.]</p></section>
-<section><h2>Öffnungszeiten</h2><table><tr><td>Montag</td><td>[Platzhalter — bitte bestätigen]</td></tr><tr><td>Dienstag – Freitag</td><td>15:00 – 22:00 Uhr</td></tr><tr><td>Samstag</td><td>08:30 – 22:30 Uhr</td></tr><tr><td>Sonntag</td><td>08:30 – 22:30 Uhr</td></tr></table>
-<p class="ph">[Platzhalter: Feiertagszeiten bitte bestätigen.]</p></section>
-<section><h2>Kontakt &amp; Anfahrt</h2>
-<p style="font-size:17px;line-height:1.7">KAAMIN Clublounge & Restaurant<br>Stauweiher 9, 51645 Gummersbach<br>
-Telefon: <a href="tel:+4916097018500">+49 160 97018500</a><br>
-E-Mail: <a href="mailto:kaamin1@gmx.de">kaamin1@gmx.de</a></p>
-<p class="ph">[Platzhalter: Karte / Anfahrt und Fotos werden hier ergänzt.]</p></section>
-<footer><p>KAAMIN Clublounge & Restaurant · Stauweiher 9, 51645 Gummersbach · <a href="tel:+4916097018500">+49 160 97018500</a></p>
-<p>Demo-Entwurf — keine offizielle Website. [Platzhalter: Impressum &amp; Datenschutz werden vor Veröffentlichung ergänzt.]</p></footer>
-<div class="callbar"><a href="tel:+4916097018500">📞 Anrufen: +49 160 97018500</a></div>
-</body></html>
+<div class="demo">Demo-Entwurf — nicht die offizielle Website von KAAMIN Clublounge &amp; Restaurant. Platzhalter werden vor Veröffentlichung mit dem Inhaber gefüllt.</div>
+<nav><div class="wrap"><div class="logo">K KAAMIN Clublounge &amp; Restaurant <span>· Gummersbach</span></div>
+<div class="links"><a href="#angebot">Angebot</a><a href="#speisekarte">Speisekarte</a><a href="#bewertungen">Bewertungen</a><a href="#ihre-website">Ihre Website</a><a href="#kontakt">Kontakt</a></div>
+<a class="btn" href="tel:+4916097018500">Anrufen</a></div></nav>
+<header class="hero"><div class="wrap hero-grid"><div>
+<p class="eyebrow">Clublounge &amp; Restaurant · Gummersbach</p><h1>Burn for Taste — in Gummersbach</h1><p class="lead">Clublounge &amp; Restaurant am Stauweiher: Außengastronomie, Catering, private Feiern und Hochzeiten — mit WLAN, Parkplätzen und Klimaanlage.</p>
+<div class="rating"><span class="stars">★★★★★</span> 4,8 · über 100 Google-Bewertungen</div>
+<div class="ctas"><a class="btn" href="tel:+4916097018500">☎ +49 160 97018500</a><a class="btn ghost" href="#speisekarte">Speisekarte ansehen</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=KAAMIN%20Clublounge%20%26%20Restaurant%20Stauweiher%209%2C%2051645%20Gummersbach" target="_blank" rel="noopener">Route</a></div>
+</div><div class="art reveal"><div class="badge">4,8 ★ bewertet</div><div class="motif">K</div><p>KAAMIN Clublounge &amp; Restaurant<br><small>[Foto-Platzhalter — Ihr echtes Foto kommt hierhin]</small></p></div>
+</div></header>
+<section style="padding:26px 0 6px"><div class="wrap"><div class="proof reveal">
+<div><b>4,8 ★</b>Google-Bewertung — echt, nicht erfunden</div>
+<div><b>über</b>über 100 Google-Bewertungen als Vertrauensbeweis</div>
+<div><b>1 Tipp</b>Anrufen, Route oder Anfrage — immer griffbereit</div></div></div></section>
+<section style="padding-top:34px"><div class="wrap"><p class="eyebrow">So wird aus Suche ein Gast</p><h2>Der Weg Ihrer Gäste — ohne Portal-Umweg</h2>
+<div class="journey">
+<article class="card step reveal" data-n="Schritt 1"><h3>Finden</h3><p>Wer in der Nähe sucht, landet auf Ihrer eigenen Seite — mit Bewertung, Zeiten und Anfahrt sofort sichtbar, statt zwischen Verzeichnis-Einträgen zu wählen.</p></article>
+<article class="card step reveal" data-n="Schritt 2"><h3>Überzeugen</h3><p>Echte Bewertungen, ehrliche Speisekarte und Ihre Geschichte beantworten die Fragen, die Gäste sonst dem Portal stellen — in Ihrem Ton, mit Ihren Fotos.</p></article>
+<article class="card step reveal" data-n="Schritt 3"><h3>Anrufen & kommen</h3><p>Ein Fingertipp zum Anruf, zur Route oder zur Anfrage. Kein Konto, kein Umweg — der Gast ist bei Ihnen, nicht bei einer Plattform.</p></article>
+</div></div></section>
+<div class="marquee"><div>KAAMIN Clublounge &amp; Restaurant ✦ Clublounge &amp; Restaurant ✦ Gummersbach ✦ 4,8 ★ ✦ KAAMIN Clublounge &amp; Restaurant ✦ Clublounge &amp; Restaurant ✦ Gummersbach ✦ 4,8 ★ ✦ KAAMIN Clublounge &amp; Restaurant ✦ Clublounge &amp; Restaurant ✦ Gummersbach ✦ 4,8 ★ ✦ KAAMIN Clublounge &amp; Restaurant ✦ Clublounge &amp; Restaurant ✦ Gummersbach ✦ 4,8 ★ ✦ KAAMIN Clublounge &amp; Restaurant ✦ Clublounge &amp; Restaurant ✦ Gummersbach ✦ 4,8 ★ ✦ KAAMIN Clublounge &amp; Restaurant ✦ Clublounge &amp; Restaurant ✦ Gummersbach ✦ 4,8 ★ ✦ KAAMIN Clublounge &amp; Restaurant ✦ Clublounge &amp; Restaurant ✦ Gummersbach ✦ 4,8 ★ ✦ KAAMIN Clublounge &amp; Restaurant ✦ Clublounge &amp; Restaurant ✦ Gummersbach ✦ 4,8 ★ ✦ </div></div>
+<section id="angebot"><div class="wrap"><p class="eyebrow">Warum Gäste kommen</p><h2>Das macht KAAMIN Clublounge &amp; Restaurant aus</h2><div class="grid g2"><article class="card reveal"><div class="num">01</div><h3>Feiern &amp; Hochzeiten</h3><p>Catering, private Veranstaltungen und Hochzeitsfeiern.</p></article><article class="card reveal"><div class="num">02</div><h3>Außengastronomie</h3><p>Draußen sitzen, drinnen Lounge-Atmosphäre.</p></article><article class="card reveal"><div class="num">03</div><h3>Komfort</h3><p>Klimaanlage, kostenloses WLAN, Parkplätze, separater Raucherbereich.</p></article><article class="card reveal"><div class="num">04</div><h3>Takeaway</h3><p>Abholservice für zu Hause.</p></article></div></div></section>
+<section><div class="wrap grid g2"><div class="reveal"><p class="eyebrow">Über uns</p><h2>Persönlich statt Portal</h2><p class="lead">Herzlich willkommen im KAAMIN am Stauweiher 9 in Gummersbach — Inhaber Kaan Secer und Team freuen sich auf Gäste, Feiern und Hochzeiten. Zahlung bar, kontaktlos, Mastercard, VISA, EC und Apple Pay.</p><a class="btn" href="tel:+4916097018500">Jetzt anrufen</a></div>
+<div class="art reveal" style="aspect-ratio:auto;min-height:320px"><div class="motif">K</div><p>[Foto-Platzhalter — Gastraum / Team / Lieblingsgericht]</p></div></div></section>
+<section id="speisekarte"><div class="wrap"><p class="eyebrow">Speisekarte</p><h2>Aus unserer Küche</h2>
+<p>Gerichte aus öffentlichen Einträgen — Preise und Fotos sind ehrlich als Platzhalter markiert und werden mit dem Inhaber gefüllt. Keine erfundenen Preise, keine fremden Fotos.</p>
+<div class="grid g3"><article class="card reveal"><div class="photo">[Foto-Platzhalter — echtes Foto folgt]</div><span class="tag">Clublounge &amp; Restaurant</span><h3>Aus unserer Küche</h3><p>[Gerichte: Platzhalter — mit Inhaber abgestimmt]</p><p class="price">[Preis]</p></article><article class="card reveal"><div class="photo">[Foto-Platzhalter — echtes Foto folgt]</div><span class="tag">Clublounge &amp; Restaurant</span><h3>Getränke</h3><p>[Getränkekarte: Platzhalter]</p><p class="price">[Preis]</p></article><article class="card reveal"><div class="photo">[Foto-Platzhalter — echtes Foto folgt]</div><span class="tag">Clublounge &amp; Restaurant</span><h3>Veranstaltungen</h3><p>Catering &amp; Hochzeiten auf Anfrage</p><p class="price">[Preis]</p></article></div></div></section>
+<section id="bewertungen" class="dark"><div class="wrap"><p class="eyebrow">Bewertungen</p><h2>4,8 Sterne — von echten Gästen</h2>
+<div class="rating"><span class="stars">★★★★★</span> 4,8 · über 100 Google-Bewertungen</div>
+<p class="lead">Über 100 Google-Bewertungen mit 4,8 Sternen — vielen Dank an alle Gäste!</p><p>Keine erfundenen Zitate: Auf der echten Website erscheinen hier ausgewählte, echte Google-Bewertungen mit Namen.</p>
+<a class="btn" href="tel:+4916097018500">Selbst überzeugen — anrufen</a></div></section>
+<section id="ihre-website"><div class="wrap"><p class="eyebrow">Für den Inhaber</p><h2>Was diese Website für KAAMIN Clublounge &amp; Restaurant leisten kann</h2>
+<p class="lead">Heute gehört Ihre Sichtbarkeit Portalen: Sie stehen neben Wettbewerbern, mit fremden Fotos und Zeiten, die Sie nicht kontrollieren. Eine eigene Website dreht das um — Ihre Bewertung, Ihre Karte, Ihre Geschichte, Ihr Anruf-Button. Sechs konkrete Hebel für dieses Haus:</p>
+<div class="grid g3"><article class="card reveal"><div class="num">01</div><p>Hochzeits- und Catering-Anfragen über ein Formular</p></article><article class="card reveal"><div class="num">02</div><p>Lounge-Atmosphäre mit eigenen Fotos zeigen</p></article><article class="card reveal"><div class="num">03</div><p>Wochenend-Frühstückszeiten sichtbar machen</p></article><article class="card reveal"><div class="num">04</div><p>„Restaurant Gummersbach“ selbst bei Google führen</p></article><article class="card reveal"><div class="num">05</div><p>Veranstaltungen und Pakete klar darstellen</p></article><article class="card reveal"><div class="num">06</div><p>Anruf und Route mit einem Tipp vom Handy</p></article></div></div></section>
+<section><div class="wrap"><p class="eyebrow">Fragen</p><h2>Häufige Fragen</h2><details class="reveal"><summary>Hochzeiten möglich?</summary><p>Ja, Hochzeitsfeiern und Catering auf Anfrage.</p></details><details class="reveal"><summary>Parken?</summary><p>Parkplätze vorhanden, WLAN kostenlos.</p></details><details class="reveal"><summary>Zahlung?</summary><p>Bar, kontaktlos, Mastercard, VISA, EC, Apple Pay.</p></details><details class="reveal"><summary>Raucherbereich?</summary><p>Separater Raucherbereich vorhanden.</p></details></div></section>
+<section id="kontakt"><div class="wrap grid g2"><div class="reveal"><p class="eyebrow">Anfrage</p><h2>Tisch oder Feier anfragen</h2>
+<form action="mailto:kaamin1@gmx.de" method="post" enctype="text/plain">
+<label>Ihr Name<input name="name" required placeholder="Name"></label>
+<label>Telefon oder E-Mail<input name="kontakt" required placeholder="Wie erreichen wir Sie?"></label>
+<label>Anliegen<select name="anliegen"><option>Tischreservierung</option><option>Feier / Veranstaltung</option><option>Bestellung / Abholung</option><option>Sonstiges</option></select></label>
+<label>Nachricht<textarea name="nachricht" rows="4" placeholder="Datum, Personen, Wünsche …"></textarea></label>
+<button class="btn" type="submit">Anfrage senden</button><small>Das Formular öffnet Ihr E-Mail-Programm (Demo — kein Server).</small></form></div>
+<div class="reveal"><p class="eyebrow">Besuch</p><h2>Zeiten & Anfahrt</h2><table><tr><td>Montag</td><td>[Platzhalter — bitte bestätigen]</td></tr><tr><td>Dienstag–Freitag</td><td>15:00–22:00 Uhr</td></tr><tr><td>Samstag &amp; Sonntag</td><td>08:30–22:30 Uhr</td></tr><tr><td>Feiertage</td><td>[Platzhalter]</td></tr></table>
+<p><strong>KAAMIN Clublounge &amp; Restaurant</strong><br>Stauweiher 9, 51645 Gummersbach<br>Telefon: <a href="tel:+4916097018500">+49 160 97018500</a></p><p>E-Mail: <a href="mailto:kaamin1@gmx.de">kaamin1@gmx.de</a></p>
+<p><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=KAAMIN%20Clublounge%20%26%20Restaurant%20Stauweiher%209%2C%2051645%20Gummersbach" target="_blank" rel="noopener">In Google Maps öffnen</a></p>
+<p>[Karte / Parken / Impressum / Datenschutz: Platzhalter]</p></div></div></section>
+<footer><div class="wrap"><p><strong>KAAMIN Clublounge &amp; Restaurant</strong> · Stauweiher 9, 51645 Gummersbach · <a href="tel:+4916097018500">+49 160 97018500</a></p>
+<p>Demo-Entwurf — nicht die offizielle Website. Alle Angaben aus öffentlichen Einträgen; Platzhalter sind markiert.</p>
+<p>Entwurf erstellt von Iyanu David Digital Revenue System · <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/">https://iyanudavidstandardteckhome.github.io/Revenue-System/</a></p>
+<p>[Impressum] · [Datenschutz] — Platzhalter</p></div></footer>
+<div class="sticky"><a class="call" href="tel:+4916097018500">☎ Anrufen</a><a class="route" href="https://www.google.com/maps/search/?api=1&query=KAAMIN%20Clublounge%20%26%20Restaurant%20Stauweiher%209%2C%2051645%20Gummersbach" target="_blank" rel="noopener">Route</a><a class="route" href="#kontakt">Anfrage</a></div>
+<script>const o=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')));document.querySelectorAll('.reveal').forEach(el=>o.observe(el));
+const pr=document.createElement('div');pr.id='progress';document.body.appendChild(pr);
+addEventListener('scroll',()=>{const h=document.documentElement;pr.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+document.querySelectorAll('.grid').forEach(g=>[...g.children].forEach((c,i)=>c.style.setProperty('--i',i%6)));
+</script></body></html>

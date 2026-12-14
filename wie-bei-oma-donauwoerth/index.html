@@ -1,75 +1,77 @@
 <!DOCTYPE html>
-<html lang="de">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Restaurant Café Wie bei Oma — Donauwörth</title>
+<!-- outstanding-v4 -->
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wie bei Oma — Restaurant Café · Donauwörth | Demo-Entwurf</title>
+<meta name="description" content="Wie bei Oma in Donauwörth: Traditionelle deutsche und kroatische Küche — frisch, hausgemacht und mit Liebe gekocht, damit jeder Bissen wie bei Oma schmeckt.">
 <style>
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:'Segoe UI',Arial,sans-serif;background:#fdf6ec;color:#4a3421;line-height:1.65}
-  .demo{background:#8e3b2f;color:#fff;text-align:center;padding:.6rem 1rem;font-weight:bold;font-size:.95rem}
-  header{text-align:center;padding:3.2rem 1rem 2.4rem;background:linear-gradient(180deg,#f7e3c3,#fdf6ec)}
-  .heart{font-size:2rem}
-  h1{font-family:Georgia,serif;font-size:2.7rem;color:#8e3b2f}
-  .sub{font-style:italic;color:#7a5c3e;max-width:560px;margin:.6rem auto 0}
-  .stars{color:#d48806;font-weight:bold;margin-top:.9rem}
-  .cta{display:inline-block;margin-top:1.3rem;background:#8e3b2f;color:#fff;text-decoration:none;font-weight:bold;padding:.9rem 2rem;border-radius:999px}
-  main{max-width:840px;margin:0 auto;padding:1.5rem 1.2rem 3rem}
-  section{margin-bottom:2.2rem;background:#fff;border:1px solid #eeddc0;border-radius:14px;padding:1.4rem 1.6rem}
-  h2{font-family:Georgia,serif;color:#8e3b2f;margin-bottom:.8rem;font-size:1.45rem}
-  ul{list-style:none}
-  li{padding:.4rem 0;border-bottom:1px dotted #e5cf9f}
-  table{width:100%;border-collapse:collapse}
-  td{padding:.4rem 0;border-bottom:1px dotted #e5cf9f}
-  td:last-child{text-align:right}
-  .placeholder{border:1px dashed #c9a45c;border-radius:8px;padding:.9rem;color:#7a5c3e;font-style:italic;margin-top:.8rem}
-  footer{text-align:center;padding:1.8rem 1rem;color:#7a5c3e;font-size:.9rem}
-  a{color:#8e3b2f}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:#fbf3e4;color:#36241a;line-height:1.65;padding-bottom:76px}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.08}h1{font-size:clamp(2.6rem,9vw,5.2rem);letter-spacing:-.02em}h2{font-size:clamp(2rem,6vw,3.4rem);margin:.4rem 0 1rem}h3{font-size:1.25rem;margin:.5rem 0}em{color:#9a3412;font-style:italic}
+.demo{background:#36241a;color:#fbf3e4;text-align:center;padding:.55rem 1rem;font-size:.85rem;font-weight:700}
+nav{position:sticky;top:0;z-index:50;display:flex;gap:1rem;align-items:center;justify-content:space-between;padding:.8rem 5vw;background:#fbf3e4f2;backdrop-filter:blur(10px);border-bottom:2px solid #36241a}
+.logo{font-family:Georgia,serif;font-weight:900;font-size:1.15rem;color:#36241a;text-decoration:none}.links{display:none;gap:1.1rem}.links a{color:#36241a;font-weight:700;text-decoration:none}.links a:hover{color:#9a3412}
+.btn{display:inline-block;background:#9a3412;color:#fff;padding:.9rem 1.4rem;border-radius:999px;font-weight:800;text-decoration:none;box-shadow:0 8px 20px #0003;transition:.25s}.btn:hover{transform:translateY(-3px)}.btn.alt{background:transparent;color:#36241a;border:2px solid #36241a;box-shadow:none}nav .btn{padding:.55rem 1rem}
+.hero{padding:3.2rem 5vw 2.5rem;display:grid;gap:2rem;align-items:center}.eye{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:900;color:#9a3412}
+.lead{font-size:1.15rem;max-width:38em;margin:1rem 0}.rating{background:#fff8;border:1.5px solid #65a30d;border-radius:14px;padding:.8rem 1rem;display:inline-block;margin:.6rem 0 1.2rem}.rating span{font-size:.85rem}
+.ctas{display:flex;flex-wrap:wrap;gap:.8rem}.panel{background:linear-gradient(150deg,#9a3412,#65a30d);border-radius:28px;min-height:340px;display:grid;place-items:center;color:#fff;text-align:center;padding:2rem;position:relative;overflow:hidden;animation:float 6s ease-in-out infinite}
+.panel .motif{font-size:6rem;line-height:1}.panel small{background:#0006;padding:.4rem .8rem;border-radius:999px}.badge{position:absolute;top:18px;right:18px;background:#fbf3e4;color:#36241a;font-weight:900;padding:.6rem .9rem;border-radius:50%;transform:rotate(8deg);box-shadow:0 8px 18px #0004}
+@keyframes float{50%{transform:translateY(-8px)}}@keyframes mar{to{transform:translateX(-50%)}}
+.marquee{background:#36241a;color:#fbf3e4;overflow:hidden;white-space:nowrap;padding:.7rem 0;font-weight:900;letter-spacing:.12em}.marquee div{display:inline-block;animation:mar 22s linear infinite}
+section{padding:3.4rem 5vw}.grid{display:grid;gap:1rem}.card,.dish{background:#fff9;border:1.5px solid #36241a22;border-radius:20px;padding:1.4rem;transition:.25s}.card:hover,.dish:hover{transform:translateY(-6px);box-shadow:0 16px 32px #0002}
+.num{font-family:Georgia,serif;font-size:2rem;color:#9a3412;font-weight:900}.dark{background:#36241a;color:#fbf3e4;border-radius:32px;margin:0 3vw}.dark em{color:#65a30d}.dark p{max-width:46em;font-size:1.1rem}
+.ph{background:linear-gradient(140deg,#f3e2c7,#65a30d66);border-radius:14px;min-height:130px;display:grid;place-items:center;text-align:center;padding:1rem;margin-bottom:1rem}.ph span{font-size:3rem}.ph small{font-size:.75rem}
+.tag{text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;font-weight:900;color:#9a3412}.price{font-weight:900;color:#9a3412;margin:.6rem 0}.mini{font-weight:800;color:#36241a}
+.reviews{background:#f3e2c7;border-radius:32px;margin:0 3vw;text-align:center}.big{font-family:Georgia,serif;font-size:clamp(2.4rem,8vw,4.5rem);color:#9a3412;font-weight:900}
+details{background:#fff9;border:1.5px solid #36241a22;border-radius:14px;padding:1rem 1.2rem;margin:.6rem 0}summary{font-weight:800;cursor:pointer}
+form{display:grid;gap:.8rem;background:#fff9;padding:1.4rem;border-radius:20px;border:1.5px solid #36241a22}input,textarea,select{width:100%;padding:.85rem;border:1.5px solid #36241a44;border-radius:12px;font:inherit;background:#fff}button{border:0;cursor:pointer;font:inherit}
+table{width:100%;border-collapse:collapse}td{padding:.65rem .4rem;border-bottom:1px solid #36241a22}td:last-child{text-align:right;font-weight:700}
+.value{background:#9a3412;color:#fff;border-radius:32px;margin:0 3vw}.value em{color:#fbf3e4}.value .card{background:#ffffff18;color:#fff;border-color:#ffffff44}.value .num{color:#fbf3e4}
+footer{background:#36241a;color:#fbf3e4;padding:2.6rem 5vw;margin-top:3rem}footer a{color:#65a30d;font-weight:800}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1.4fr 1fr 1fr;background:#36241a;padding:.55rem;gap:.55rem}.sticky a{text-align:center;color:#fff;text-decoration:none;font-weight:900;padding:.8rem .3rem;border-radius:12px;background:#ffffff22}.sticky a:first-child{background:#9a3412}
+.reveal{opacity:0;transform:translateY(22px);transition:.7s}.reveal.on{opacity:1;transform:none}
+@media(min-width:760px){.links{display:flex}.hero{grid-template-columns:1.15fr .85fr}.grid{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<!-- outstanding-v4-plus -->
+<style>
+#progress{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,#9a3412,#f59e0b);z-index:99}
+.panel{will-change:transform;transition:transform .35s ease}.badge{animation:sway 5s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(-4deg) translateY(4px)}}
+.marquee:hover div{animation-play-state:paused}
+.journey{margin:0 3vw;border-radius:32px;background:#fff8;border:2px dashed #0003}
+.step{position:relative;overflow:hidden}.step:before{content:attr(data-n);position:absolute;right:.4rem;top:-.6rem;font-size:5rem;font-weight:900;opacity:.10;font-family:Georgia,serif}
+.proof{display:grid;gap:1rem;margin:1.4rem 0}.proof div{background:#ffffff20;border:1px solid #ffffff55;border-radius:16px;padding:1rem}
+:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
+@media(min-width:760px){.proof{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
-</head>
-<body>
-<div class="demo">Demo-Entwurf — nicht die offizielle Website</div>
-<header>
-  <div class="heart">💛</div>
-  <h1>Wie bei Oma</h1>
-  <p class="sub">Traditionelle deutsche und kroatische Küche — frisch und hausgemacht, damit jeder Bissen wie bei Oma schmeckt.</p>
-  <p class="stars">★★★★★ 4,8–4,9 auf Google</p>
-  <a class="cta" href="tel:+4915120463491">📞 Tisch reservieren: 01512 0463491</a>
-</header>
-<main>
-  <section>
-    <h2>Unsere Küche</h2>
-    <p>In unserem kleinen Familienrestaurant genießen Sie kroatische &amp; deutsche Spezialitäten – mit Liebe gekocht, wie bei Oma. Wir verwenden nur frische Zutaten und bereiten alles täglich selbst zu.</p>
-    <ul>
-      <li>Deftiger Sauerbraten</li>
-      <li>Würzige Cevapcici</li>
-      <li>Kalbfleisch mit Ofenkartoffeln — jedes Wochenende frisch gebraten</li>
-    </ul>
-    <p class="placeholder">[Platzhalter: vollständige Speisekarte mit Preisen wird hier ergänzt]</p>
-  </section>
-  <section>
-    <h2>Feiern &amp; Gutscheine</h2>
-    <p>Ob romantische Hochzeit, fröhliche Geburtstagsfeier oder liebevolles Familienfest — wir schaffen den perfekten Rahmen für Ihre besonderen Anlässe. Reservierungen für Hochzeiten und Familienfeiern nehmen wir gerne entgegen. Gutscheine sind direkt im Restaurant erhältlich.</p>
-    <p class="placeholder">[Platzhalter: Fotos von Restaurant und Feiern werden hier ergänzt]</p>
-  </section>
-  <section>
-    <h2>Bei uns inklusive</h2>
-    <p>Barrierefrei · Büfett · Catering · Kinderecke · Außenbereich · Essen zum Mitnehmen · kostenloses WLAN · Haustiere erlaubt</p>
-  </section>
-  <section>
-    <h2>Öffnungszeiten</h2>
-    <table>
-      <tr><td>Dienstag – Freitag</td><td>11:00 – 22:00 Uhr</td></tr>
-      <tr><td>Samstag – Sonntag</td><td>10:00 – 22:00 Uhr</td></tr>
-    </table>
-  </section>
-  <section>
-    <h2>Kontakt &amp; Anfahrt</h2>
-    <p>Restaurant Café Wie bei Oma<br>Hindenburgstraße 22<br>86609 Donauwörth</p>
-    <p>Telefon: <a href="tel:+4915120463491">01512 0463491</a><br>
-    E-Mail: <a href="mailto:wiebeioma22@gmail.com">wiebeioma22@gmail.com</a></p>
-  </section>
-</main>
-<footer>Restaurant Café Wie bei Oma · Hindenburgstraße 22 · 86609 Donauwörth — Demo-Entwurf, nicht die offizielle Website.</footer>
-</body>
-</html>
+<div id="progress" aria-hidden="true"></div>
+
+<div class="demo">Demo-Entwurf — nicht die offizielle Website · Platzhalter werden vor Veröffentlichung gemeinsam gefüllt</div>
+<nav><a class="logo" href="#top">Wie bei Oma</a><div class="links"><a href="#ueber-uns">Über uns</a><a href="#speisekarte">Speisekarte</a><a href="#bewertungen">Bewertungen</a><a href="#faq">FAQ</a><a href="#kontakt">Kontakt</a></div><a class="btn" href="tel:+4915120463491">Anrufen</a></nav>
+<header class="hero" id="top"><div><p class="eye">Hindenburgstraße 22 · Familienrestaurant</p><h1>Gekocht wie<br><em>bei Oma</em>.</h1><p class="lead">Traditionelle deutsche und kroatische Küche — frisch, hausgemacht und mit Liebe gekocht, damit jeder Bissen wie bei Oma schmeckt.</p><p class="rating">★★★★★ <b>4,8–4,9 Sterne</b> bei über 200 Google-Bewertungen</p><div class="ctas"><a class="btn" href="tel:+4915120463491">📞 01512 0463491</a><a class="btn alt" href="#speisekarte">Speisekarte ansehen</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=Wie+bei+Oma+Hindenburgstraße+22+86609+Donauwörth" target="_blank" rel="noopener">Route</a></div></div>
+<div class="panel"><span class="badge">★<br>Top<br>bewertet</span><div><div class="motif" aria-hidden="true">💛</div><p><b>Wie bei Oma</b><br>Restaurant Café · Donauwörth</p><small>[Foto-Platzhalter: Ihr echtes Foto kommt hierher]</small></div></div></header>
+<div class="marquee" aria-hidden="true"><div>SAUERBRATEN ✦ CEVAPCICI ✦ OFENKARTOFFELN ✦ HAUSGEMACHT ✦ SAUERBRATEN ✦ CEVAPCICI ✦ OFENKARTOFFELN ✦ HAUSGEMACHT ✦ SAUERBRATEN ✦ CEVAPCICI ✦ OFENKARTOFFELN ✦ HAUSGEMACHT ✦ SAUERBRATEN ✦ CEVAPCICI ✦ OFENKARTOFFELN ✦ HAUSGEMACHT ✦ </div></div>
+<section><p class="eye">Warum Gäste kommen</p><h2>Vier Gründe für <em>Wie bei Oma</em></h2><div class="grid"><article class="card reveal"><span class="num">01</span><h3>Deutsch & kroatisch</h3><p>Spezialitäten aus zwei Küchen, täglich selbst zubereitet.</p></article><article class="card reveal"><span class="num">02</span><h3>Frische Zutaten</h3><p>Nur frische Zutaten, alles täglich selbst gemacht.</p></article><article class="card reveal"><span class="num">03</span><h3>Feiern & Gutscheine</h3><p>Hochzeiten, Geburtstage, Familienfeste — Gutscheine im Restaurant.</p></article><article class="card reveal"><span class="num">04</span><h3>Für alle da</h3><p>Barrierefrei, Kinderecke, Außenbereich, WLAN, Haustiere erlaubt.</p></article></div></section>
+<section class="dark" id="ueber-uns"><p class="eye">Über uns</p><h2>Ein kleines Familienrestaurant mit <em>großem Herz</em></h2><p>Bei uns genießen Sie kroatische und deutsche Spezialitäten — von deftigem Sauerbraten und würzigen Cevapcici bis zu Kalbfleisch mit Ofenkartoffeln, jedes Wochenende frisch gebraten. Dazu Büfett, Catering und Essen zum Mitnehmen.</p><p style="margin-top:1rem">[Foto-Platzhalter: Gastraum / Team / Küche — echte Fotos des Hauses]</p></section>
+<section class="journey"><p class="eye">Ihr Erlebnis</p><h2>Sonntag bei Oma — nur ohne Abwasch</h2><div class="grid grid3">
+<article class="card step reveal" data-n="1"><span class="num">01</span><h3>Ankommen & Platz nehmen</h3><p>Familienrestaurant, Kinderecke, Außenbereich — alle sind willkommen.</p></article>
+<article class="card step reveal" data-n="2"><span class="num">02</span><h3>Deutsch oder kroatisch</h3><p>Sauerbraten oder Cevapcici, frisch und täglich selbst zubereitet.</p></article>
+<article class="card step reveal" data-n="3"><span class="num">03</span><h3>Wochenend-Klassiker</h3><p>Kalbfleisch mit Ofenkartoffeln, jedes Wochenende frisch gebraten.</p></article></div></section>
+<section id="speisekarte"><p class="eye">Speisekarte</p><h2>Aus unserer <em>Küche</em></h2><p>[Platzhalter: vollständige Speisekarte mit Preisen und Allergenen wird gemeinsam ergänzt.]</p><div class="grid grid3" style="margin-top:1.2rem"><article class="dish reveal"><div class="ph" aria-hidden="true"><span>💛</span><small>[Foto: Sauerbraten — Platzhalter]</small></div><span class="tag">Klassiker</span><h3>Sauerbraten</h3><p>Deftig und traditionell</p><p class="price">[Preis]</p><a class="mini" href="tel:+4915120463491">Bestellen / reservieren</a></article><article class="dish reveal"><div class="ph" aria-hidden="true"><span>💛</span><small>[Foto: Cevapcici — Platzhalter]</small></div><span class="tag">Kroatisch</span><h3>Cevapcici</h3><p>Würzig, wie sie sein sollen</p><p class="price">[Preis]</p><a class="mini" href="tel:+4915120463491">Bestellen / reservieren</a></article><article class="dish reveal"><div class="ph" aria-hidden="true"><span>💛</span><small>[Foto: Kalbfleisch mit Ofenkartoffeln — Platzhalter]</small></div><span class="tag">Wochenende</span><h3>Kalbfleisch mit Ofenkartoffeln</h3><p>Jedes Wochenende frisch gebraten</p><p class="price">[Preis]</p><a class="mini" href="tel:+4915120463491">Bestellen / reservieren</a></article><article class="dish reveal"><div class="ph" aria-hidden="true"><span>💛</span><small>[Foto: Deutsche & kroatische Spezialitäten — Platzhalter]</small></div><span class="tag">Familie</span><h3>Deutsche & kroatische Spezialitäten</h3><p>[Auswahl bestätigen]</p><p class="price">[Preis]</p><a class="mini" href="tel:+4915120463491">Bestellen / reservieren</a></article><article class="dish reveal"><div class="ph" aria-hidden="true"><span>💛</span><small>[Foto: Büfett & Catering — Platzhalter]</small></div><span class="tag">Feiern</span><h3>Büfett & Catering</h3><p>Für Hochzeiten und Familienfeste. [Details bestätigen]</p><p class="price">[Preis]</p><a class="mini" href="tel:+4915120463491">Bestellen / reservieren</a></article><article class="dish reveal"><div class="ph" aria-hidden="true"><span>💛</span><small>[Foto: Café & Kuchen — Platzhalter]</small></div><span class="tag">Süß</span><h3>Café & Kuchen</h3><p>[Auswahl bestätigen]</p><p class="price">[Preis]</p><a class="mini" href="tel:+4915120463491">Bestellen / reservieren</a></article></div></section>
+<section class="reviews" id="bewertungen"><p class="eye">Bewertungen</p><div class="big"><b>4,8–4,9 Sterne</b> bei über 200 Google-Bewertungen</div><p>★★★★★ <b>4,8–4,9 Sterne</b> bei über 200 Google-Bewertungen</p><p style="margin-top:.8rem">Echte Gästestimmen erscheinen hier nur mit Einverständnis — [Platzhalter für ausgewählte Google-Bewertungen, keine erfundenen Zitate].</p><a class="btn" href="tel:+4915120463491" style="margin-top:1rem">Selbst erleben — Tisch sichern</a></section>
+<section id="faq"><p class="eye">Häufige Fragen</p><h2>Gut zu <em>wissen</em></h2><details><summary>Kann man hier Hochzeit feiern?</summary><p>Ja, Reservierungen für Hochzeiten und Familienfeiern werden gerne entgegengenommen.</p></details><details><summary>Gibt es Gutscheine?</summary><p>Ja, Gutscheine sind direkt im Restaurant erhältlich.</p></details><details><summary>Sind Kinder und Hunde willkommen?</summary><p>Ja: Kinderecke, Außenbereich und Haustiere erlaubt.</p></details><details><summary>Wo finde ich Wie bei Oma?</summary><p>Hindenburgstraße 22, 86609 Donauwörth — Route über den Button unten. [Parkhinweise ergänzen.]</p></details><details><summary>Wie reserviere ich einen Tisch?</summary><p>Am schnellsten telefonisch unter 01512 0463491 oder über das Anfrageformular auf dieser Seite.</p></details></section>
+<section id="kontakt"><p class="eye">Anfrage & Besuch</p><h2>Reservieren oder <em>vorbeikommen</em></h2><div class="grid two">
+<form action="mailto:wiebeioma22@gmail.com" method="post" enctype="text/plain"><h3>Anfrage senden</h3><label>Name<input name="Name" required placeholder="Ihr Name"></label><label>Telefon oder E-Mail<input name="Kontakt" required placeholder="Wie erreichen wir Sie?"></label><label>Anliegen<select name="Anliegen"><option>Tischreservierung</option><option>Feier / Gruppe</option><option>Catering / Sonstiges</option></select></label><label>Nachricht<textarea name="Nachricht" rows="4" placeholder="Datum, Uhrzeit, Personenzahl …"></textarea></label><button class="btn" type="submit">Anfrage per E-Mail senden</button><small>Demo-Formular: öffnet Ihr E-Mail-Programm. [Vor Veröffentlichung mit echtem Versand verbinden.]</small></form>
+<div class="card"><h3>Öffnungszeiten</h3><table><tr><td>Dienstag–Freitag</td><td>11:00–22:00 Uhr</td></tr><tr><td>Samstag & Sonntag</td><td>10:00–22:00 Uhr</td></tr><tr><td>Montag</td><td>[Ruhetag prüfen]</td></tr></table><p style="margin:.8rem 0">[Zeiten vor Veröffentlichung bestätigen — Quellen weichen ab.]</p><h3>Adresse & Kontakt</h3><p><b>Wie bei Oma</b><br>Hindenburgstraße 22<br>86609 Donauwörth<br>Telefon: <a href="tel:+4915120463491">01512 0463491</a><br>E-Mail: <a href="mailto:wiebeioma22@gmail.com">wiebeioma22@gmail.com</a></p><p style="margin-top:1rem"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Wie+bei+Oma+Hindenburgstraße+22+86609+Donauwörth" target="_blank" rel="noopener">Route planen</a></p><p style="margin-top:.8rem">[Karten- und Park-Platzhalter]</p></div></div></section>
+<section class="value" id="ihre-website"><p class="eye" style="color:inherit">Für den Inhaber</p><h2>Eine Website, die für <em>Wie bei Oma</em> arbeitet</h2><p style="max-width:44em;margin-bottom:1.4rem">Dieser Entwurf zeigt, wie Ihre eigene Website aussehen kann — statt nur auf Plattformen gefunden zu werden.</p><div class="grid grid3"><article class="card reveal"><span class="num">01</span><h3>Gefunden werden</h3><p>Eigene Website statt nur Plattform-Eintrag — mit Name, Ort und Küche, damit Gäste Sie bei Google finden.</p></article><article class="card reveal"><span class="num">02</span><h3>Vertrauen aufbauen</h3><p>Ihre echte Google-Bewertung prominent auf der Seite — der stärkste Beweis für neue Gäste.</p></article><article class="card reveal"><span class="num">03</span><h3>Speisekarte, die verkauft</h3><p>Gerichte mit Fotos und Preisen, die Appetit machen — jederzeit selbst aktualisierbar.</p></article><article class="card reveal"><span class="num">04</span><h3>Reservieren leicht gemacht</h3><p>Anrufen, Route und Anfrage mit einem Fingertipp — besonders auf dem Handy.</p></article><article class="card reveal"><span class="num">05</span><h3>Feiern & Catering anfragen</h3><p>Ein Formular für Gruppen, Feiern und Catering statt verpasster Anrufe.</p></article><article class="card reveal"><span class="num">06</span><h3>Alles an einem Ort</h3><p>Öffnungszeiten, Adresse, Anfahrt und Antworten auf die häufigsten Fragen — immer aktuell.</p></article></div><div class="proof"><div><b>Bereits bewiesen</b><p>Ihre verifizierte Google-Bewertung steht oben auf dieser Seite — kein erfundenes Lob, sondern Ihr echter Ruf als Verkaufsargument.</p></div>
+<div><b>Bereit in drei Schritten</b><p>1. Echte Fotos &amp; Preise einsetzen. 2. Zeiten und Karte bestätigen. 3. Eigene Domain, Impressum und Google-Profil verknüpfen.</p></div>
+<div><b>Danach gehört sie Ihnen</b><p>Keine Plattform-Abhängigkeit: Gäste finden, reservieren und fragen direkt bei Ihnen an — auf dem Handy in Sekunden.</p></div></div></section>
+<footer><h2 style="font-size:1.8rem">Wie bei Oma</h2><p>Hindenburgstraße 22 · 86609 Donauwörth · <a href="tel:+4915120463491">01512 0463491</a></p>
+<p style="margin-top:1rem"><b>Demo-Entwurf — nicht die offizielle Website.</b> Alle Angaben aus öffentlichen Einträgen, Platzhalter sind markiert. [Impressum-Platzhalter] · [Datenschutz-Platzhalter]</p>
+<p style="margin-top:1rem">Entwurf erstellt von Iyanu David Digital Revenue System · <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/" target="_blank" rel="noopener">Portfolio ansehen</a></p></footer>
+<div class="sticky"><a href="tel:+4915120463491">📞 Anrufen</a><a href="https://www.google.com/maps/search/?api=1&query=Wie+bei+Oma+Hindenburgstraße+22+86609+Donauwörth" target="_blank" rel="noopener">Route</a><a href="#kontakt">Anfrage</a></div>
+<script>const o=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('on')),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>o.observe(el));</script>
+<script>
+const bar=document.getElementById('progress');addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+document.querySelectorAll('.reveal').forEach((el,i)=>el.style.transitionDelay=(i%3*90)+'ms');
+const panel=document.querySelector('.panel');if(panel&&matchMedia('(hover:hover)').matches){panel.addEventListener('pointermove',e=>{const r=panel.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;panel.style.transform=`perspective(900px) rotateY(${x*7}deg) rotateX(${-y*7}deg) translateY(-4px)`});panel.addEventListener('pointerleave',()=>panel.style.transform='');}
+</script></body></html>

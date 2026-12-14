@@ -1,176 +1,81 @@
 <!DOCTYPE html>
-<html lang="de">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Restaurant Tajine — Marokkanische Küche in Bad Nauheim</title>
-<meta name="description" content="Restaurant Tajine in der Hauptstraße 30, 61231 Bad Nauheim: marokkanische und orientalische Küche, hausgemachte Gerichte, frisches Brot und Minztee.">
-<style>
-  :root{
-    --teal:#0d4f4a; --teal-dark:#08332f; --terra:#c25e3a; --terra-soft:#e08a63;
-    --sand:#f6ecdc; --sand-deep:#eeddbe; --ink:#2b2118; --cream:#fffaf0;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:Georgia,'Times New Roman',serif;background:var(--sand);color:var(--ink);line-height:1.6}
-  .demo-banner{background:var(--terra);color:#fff;text-align:center;padding:.55rem 1rem;font-family:Verdana,sans-serif;font-size:.82rem;letter-spacing:.02em}
-  header{background:linear-gradient(160deg,var(--teal-dark),var(--teal) 70%);color:var(--cream);text-align:center;padding:3.2rem 1.2rem 2.6rem}
-  header .kicker{font-family:Verdana,sans-serif;text-transform:uppercase;letter-spacing:.35em;font-size:.72rem;color:var(--terra-soft)}
-  header h1{font-size:clamp(2.4rem,7vw,4rem);font-weight:normal;margin:.4rem 0 .2rem}
-  header .sub{font-style:italic;color:var(--sand-deep);font-size:1.1rem}
-  .pattern{display:block;width:100%;height:26px}
-  .call-btn{display:inline-block;margin-top:1.6rem;background:var(--terra);color:#fff;text-decoration:none;font-family:Verdana,sans-serif;font-size:1rem;padding:.85rem 1.9rem;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
-  .call-btn:hover{background:var(--terra-soft)}
-  main{max-width:920px;margin:0 auto;padding:2.4rem 1.2rem 1rem}
-  section{margin-bottom:2.6rem}
-  h2{color:var(--teal);font-weight:normal;font-size:1.7rem;text-align:center;margin-bottom:.4rem}
-  .rule{width:90px;height:3px;background:var(--terra);margin:.5rem auto 1.3rem;border-radius:2px}
-  .lead{text-align:center;max-width:640px;margin:0 auto;font-size:1.06rem}
-  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
-  .card{background:var(--cream);border:1px solid var(--sand-deep);border-radius:110px 110px 14px 14px;padding:2rem 1.4rem 1.5rem;text-align:center;box-shadow:0 3px 10px rgba(43,33,24,.08)}
-  .card h3{color:var(--terra);font-weight:normal;font-size:1.25rem;margin:.7rem 0 .35rem}
-  .card p{font-size:.97rem}
-  .price{font-family:Verdana,sans-serif;font-size:.85rem;color:var(--teal);margin-top:.6rem}
-  .menu-note{text-align:center;font-style:italic;color:#6b5a48;margin-top:1rem}
-  .info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
-  .info{background:var(--cream);border:1px solid var(--sand-deep);border-radius:14px;padding:1.5rem 1.6rem}
-  .info h3{color:var(--teal);font-weight:normal;font-size:1.2rem;margin-bottom:.7rem}
-  .info table{width:100%;border-collapse:collapse;font-size:.97rem}
-  .info td{padding:.28rem 0;vertical-align:top}
-  .info td:last-child{text-align:right;white-space:nowrap}
-  .info ul{list-style:none}
-  .info li{padding:.22rem 0 .22rem 1.3rem;position:relative}
-  .info li::before{content:"✦";position:absolute;left:0;color:var(--terra);font-size:.8rem;top:.45rem}
-  .info a{color:var(--terra);text-decoration:none;font-weight:bold}
-  .photo-slot{background:repeating-linear-gradient(45deg,var(--sand-deep),var(--sand-deep) 12px,var(--sand) 12px,var(--sand) 24px);border:2px dashed var(--terra-soft);border-radius:14px;text-align:center;padding:2.6rem 1rem;color:#6b5a48;font-style:italic}
-  footer{background:var(--teal-dark);color:var(--sand-deep);text-align:center;padding:2rem 1.2rem 2.4rem;font-size:.92rem}
-  footer .name{color:var(--cream);font-size:1.15rem;margin-bottom:.4rem}
-  footer a{color:var(--terra-soft);text-decoration:none}
-  .sticky-call{position:fixed;left:0;right:0;bottom:0;background:var(--terra);text-align:center;padding:.9rem;font-family:Verdana,sans-serif}
-  .sticky-call a{color:#fff;text-decoration:none;font-size:1.05rem}
-  @media(min-width:700px){.sticky-call{display:none}}
-  body{padding-bottom:3.6rem}
-  @media(min-width:700px){body{padding-bottom:0}}
-</style>
-</head>
-<body>
+<!-- outstanding-v4 -->
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restaurant Tajine — Bad Nauheim | Marokkanische &amp; orientalische Küche (Demo-Entwurf)</title>
+<meta name="description" content="Restaurant Tajine in Bad Nauheim: Marokkanische &amp; orientalische Küche, 4,8 Sterne bei 595–597 Google-Bewertungen. Demo-Entwurf — nicht die offizielle Website.">
+<style>:root{--cream:#f6ecdc;--ink:#1e2b26;--primary:#14524a;--accent:#c25e2e;--accent2:#e0a458;--soft:#e6d3b3;--line:#e6d3b3}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--ink);line-height:1.6;padding-bottom:78px}a{color:inherit;text-decoration:none}.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.demo{background:var(--ink);color:var(--cream);text-align:center;font:700 11px Arial;letter-spacing:.14em;text-transform:uppercase;padding:9px 12px}
+nav{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--cream) 92%,#fff);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:13px 20px;max-width:1160px;margin:auto}.logo{font-size:23px;font-weight:700;line-height:1.05}.logo small{display:block;font:700 10px Arial;letter-spacing:.28em;text-transform:uppercase;color:var(--accent);margin-top:3px}.links{display:none;gap:24px;font:700 12px Arial;letter-spacing:.12em;text-transform:uppercase}.links a:hover{color:var(--primary)}
+.btn{display:inline-flex;justify-content:center;gap:8px;font:700 14px Arial;padding:14px 24px;border-radius:999px;border:2px solid var(--primary);color:var(--primary);transition:.2s;cursor:pointer;background:transparent}.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}.dark{background:var(--primary);color:#fff}.light{background:var(--cream);border-color:var(--cream)}.sm{padding:10px 18px;font-size:13px}
+.hero{padding:54px 0 46px;background:radial-gradient(850px 480px at 88% -10%,var(--soft),transparent 60%),var(--cream);overflow:hidden}.grid{display:grid;gap:36px;align-items:center}.eyebrow{font:700 11px Arial;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);margin-bottom:16px}.eyebrow:before{content:"";display:inline-block;width:34px;height:2px;background:var(--accent);vertical-align:middle;margin-right:12px}
+h1{font-size:clamp(38px,7vw,68px);line-height:1.04;font-weight:600}h1 em,h2 em{color:var(--primary);font-style:italic}.sub{font-size:19px;margin:20px 0;max-width:34em}.rating{display:inline-flex;gap:10px;align-items:center;background:#fff8;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font:700 14px Arial;margin-bottom:22px}.stars{color:var(--accent2);letter-spacing:2px}.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.art{position:relative;border-radius:28px;min-height:380px;background:linear-gradient(150deg,var(--primary),var(--ink));color:var(--cream);display:grid;place-items:center;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.22)}.art:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 25% 20%,#ffffff33,transparent 42%),repeating-linear-gradient(45deg,transparent 0 26px,#ffffff10 26px 27px)}.motif{font-size:120px;filter:drop-shadow(0 16px 24px rgba(0,0,0,.35));animation:float 5s ease-in-out infinite;z-index:1}@keyframes float{50%{transform:translateY(-12px) rotate(-2deg)}}.badge{position:absolute;z-index:2;right:18px;top:18px;background:var(--accent2);color:var(--ink);font:800 13px Arial;padding:12px 14px;border-radius:50%;width:104px;height:104px;display:grid;place-items:center;text-align:center;transform:rotate(8deg);line-height:1.25}.artcap{position:absolute;z-index:2;left:20px;bottom:18px;font:700 11px Arial;letter-spacing:.18em;text-transform:uppercase;opacity:.92}
+.marquee{background:var(--primary);color:#fff;overflow:hidden;padding:11px 0;font:700 13px Arial;letter-spacing:.22em;text-transform:uppercase;white-space:nowrap}.marquee div{display:inline-block;animation:m 26s linear infinite}@keyframes m{to{transform:translateX(-50%)}}
+section{padding:64px 0}h2{font-size:clamp(30px,5vw,46px);line-height:1.12;font-weight:600;margin-bottom:16px}.lead{font-size:18px;max-width:42em}
+.cards{display:grid;gap:18px;margin-top:32px}.card{background:#fff9;border:1px solid var(--line);border-radius:20px;padding:26px;transition:.25s}.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(0,0,0,.13)}.num{font:800 13px Arial;color:var(--accent);letter-spacing:.2em}.card h3{font-size:22px;margin:10px 0 8px}.price{font:800 14px Arial;color:var(--primary);margin-top:14px}.photo{height:120px;border-radius:14px;background:linear-gradient(135deg,var(--soft),var(--accent2));display:grid;place-items:center;font-size:46px;margin-bottom:16px}
+.band{background:var(--ink);color:var(--cream)}.band .card{background:#ffffff12;border-color:#ffffff2a;color:var(--cream)}.band h2 em{color:var(--accent2)}
+.rev{font-size:20px}.rev b{font-size:42px;color:var(--primary)}
+details{border-bottom:1px solid var(--line);padding:18px 0}summary{cursor:pointer;font-size:19px;font-weight:700}details p{margin-top:8px}
+form{display:grid;gap:14px;margin-top:26px}label{font:700 12px Arial;letter-spacing:.1em;text-transform:uppercase}input,textarea,select{width:100%;padding:14px;border:1px solid var(--line);border-radius:12px;background:#fff;font:16px Arial;margin-top:6px}
+.hours{width:100%;border-collapse:collapse;margin-top:20px}.hours td{padding:12px 6px;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right;font-weight:700}
+footer{background:var(--ink);color:var(--cream);padding:48px 0 34px}footer a{text-decoration:underline}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:70;display:flex;gap:10px}.sticky a{flex:1;text-align:center;padding:16px;border-radius:999px;font:800 15px Arial;box-shadow:0 14px 30px rgba(0,0,0,.28)}.sticky .call{background:var(--primary);color:#fff}.sticky .route{background:var(--cream);border:2px solid var(--primary);color:var(--primary)}
+.reveal{opacity:0;transform:translateY(22px);transition:.7s}.reveal.in{opacity:1;transform:none}
+@media(min-width:820px){.links{display:flex}.grid{grid-template-columns:1.05fr .95fr}.cards{grid-template-columns:repeat(2,1fr)}.cards4{grid-template-columns:repeat(4,1fr)}.cards3{grid-template-columns:repeat(3,1fr)}.sticky{left:auto;right:22px}.sticky a{padding:16px 28px}}
+</style></head>
+<body id="top">
+<div class="demo">Demo-Entwurf — nicht die offizielle Website · Angaben vor Veröffentlichung prüfen</div>
+<nav><div class="nav"><a class="logo" href="#top">Tajine<small>Hauptstraße · Marokkanisch</small></a>
+<div class="links"><a href="#ueber-uns">Über uns</a><a href="#speisekarte">Speisekarte</a><a href="#bewertungen">Bewertungen</a><a href="#ihre-website">Ihre Website</a><a href="#kontakt">Kontakt</a></div>
+<a class="btn dark sm" href="tel:+4960323073749">☎ +49 6032 3073749</a></div></nav>
 
-<div class="demo-banner">Website-Entwurf (Demo) — noch nicht die offizielle Website des Restaurants. Angaben mit [Platzhalter] werden vor Veröffentlichung gemeinsam gefüllt.</div>
+<header class="hero"><div class="wrap grid"><div>
+<p class="eyebrow">Marokkanische &amp; orientalische Küche · Bad Nauheim</p><h1>Marokko <em>mitten in</em> Bad Nauheim</h1><p class="sub">Hausgemachte Spezialitäten mit duftenden Gewürzen, frischem Brot — und einem Glas heißem Minztee zum Abschluss.</p>
+<div class="rating"><span class="stars">★★★★★</span> 4,8 / 5 · 595–597 Google-Bewertungen</div>
+<div class="ctas"><a class="btn dark" href="tel:+4960323073749">Tisch reservieren</a><a class="btn" href="#speisekarte">Speisekarte ansehen</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Restaurant%20Tajine%20Hauptstra%C3%9Fe%2030%2C%2061231%20Bad%20Nauheim" target="_blank" rel="noopener">Route starten</a></div>
+</div><div class="art"><div class="badge">4,8 ★<br>595–597 Bewertungen</div><div class="motif">🫖</div><p class="artcap">[Platzhalter: Ihr Foto hier] · Hauptstraße 30, 61231 Bad Nauheim</p></div>
+</div></header>
+<div class="marquee"><div>Tajine &amp;nbsp;✦&amp;nbsp; Bad Nauheim &amp;nbsp;✦&amp;nbsp; Marokkanische &amp; orientalische Küche &amp;nbsp;✦&amp;nbsp; 4,8 Sterne · 595–597 Bewertungen &amp;nbsp;✦&amp;nbsp; Tajine &amp;nbsp;✦&amp;nbsp; Bad Nauheim &amp;nbsp;✦&amp;nbsp; Marokkanische &amp; orientalische Küche &amp;nbsp;✦&amp;nbsp; 4,8 Sterne · 595–597 Bewertungen &nbsp;✦&nbsp; Tajine &amp;nbsp;✦&amp;nbsp; Bad Nauheim &amp;nbsp;✦&amp;nbsp; Marokkanische &amp; orientalische Küche &amp;nbsp;✦&amp;nbsp; 4,8 Sterne · 595–597 Bewertungen &amp;nbsp;✦&amp;nbsp; Tajine &amp;nbsp;✦&amp;nbsp; Bad Nauheim &amp;nbsp;✦&amp;nbsp; Marokkanische &amp; orientalische Küche &amp;nbsp;✦&amp;nbsp; 4,8 Sterne · 595–597 Bewertungen &nbsp;✦&nbsp;</div></div>
 
-<header>
-  <div class="kicker">Bad Nauheim · Hauptstraße 30</div>
-  <h1>Restaurant Tajine</h1>
-  <p class="sub">Marokkanische &amp; orientalische Küche — hausgemacht, wie zu Hause</p>
-  <svg width="150" height="92" viewBox="0 0 150 92" role="img" aria-label="Tajine-Topf" style="margin-top:1.2rem">
-    <ellipse cx="75" cy="84" rx="58" ry="7" fill="#08332f"/>
-    <path d="M17 78 Q75 94 133 78 L128 66 Q75 80 22 66 Z" fill="#c25e3a"/>
-    <path d="M30 66 Q75 18 120 66 Q75 78 30 66 Z" fill="#e08a63"/>
-    <path d="M42 58 Q75 30 108 58" fill="none" stroke="#f6ecdc" stroke-width="3" stroke-linecap="round"/>
-    <circle cx="75" cy="22" r="7" fill="#f6ecdc"/>
-    <path d="M58 12 q4 -7 0 -12 M75 10 q4 -7 0 -12 M92 12 q4 -7 0 -12" fill="none" stroke="#eeddbe" stroke-width="2.5" stroke-linecap="round" transform="translate(0,6)"/>
-  </svg>
-  <br>
-  <a class="call-btn" href="tel:+4960323073749">☎ Anrufen: 06032 3073749</a>
-</header>
+<section><div class="wrap"><p class="eyebrow">Warum Gäste kommen</p><h2>Das macht Tajine <em>aus</em></h2><div class="cards cards4"><article class="card reveal"><div class="num">01</div><h3>Hausgemacht</h3><p>Wie zu Hause, frisch zubereitet.</p></article><article class="card reveal"><div class="num">02</div><h3>Barrierefrei</h3><p>Plus Sitzplätze im Freien.</p></article><article class="card reveal"><div class="num">03</div><h3>Lieferservice</h3><p>Genuss auch zu Hause.</p></article><article class="card reveal"><div class="num">04</div><h3>Hunde erlaubt</h3><p>Kartenzahlung möglich.</p></article></div></div></section>
 
-<svg class="pattern" viewBox="0 0 920 26" preserveAspectRatio="none" aria-hidden="true">
-  <defs>
-    <pattern id="geo" width="46" height="26" patternUnits="userSpaceOnUse">
-      <rect width="46" height="26" fill="#0d4f4a"/>
-      <path d="M23 3 L36 13 L23 23 L10 13 Z" fill="none" stroke="#c25e3a" stroke-width="2"/>
-      <circle cx="23" cy="13" r="3" fill="#eeddbe"/>
-      <circle cx="0" cy="13" r="2.4" fill="#e08a63"/><circle cx="46" cy="13" r="2.4" fill="#e08a63"/>
-    </pattern>
-  </defs>
-  <rect width="920" height="26" fill="url(#geo)"/>
-</svg>
+<section id="ueber-uns" style="padding-top:0"><div class="wrap"><p class="eyebrow">Über uns</p><h2>Willkommen <em>bei uns</em></h2><p class="lead">Mitten in Bad Nauheim serviert das Restaurant Tajine marokkanische und orientalische Spezialitäten — frisch und hausgemacht, mit duftenden Gewürzen, frischem Brot und heißem Minztee.</p><p style="margin-top:14px">[Platzhalter: Ihre Geschichte, Ihr Team und Ihre eigenen Fotos ergänzen wir gemeinsam — nichts Erfundenes, nur Ihr Haus, gut erzählt.]</p></div></section>
 
-<main>
-  <section>
-    <h2>Willkommen im Tajine</h2>
-    <div class="rule"></div>
-    <p class="lead">Mitten in Bad Nauheim servieren wir marokkanische und orientalische Spezialitäten — frisch und hausgemacht zubereitet, mit duftenden Gewürzen, frischem Brot und einem Glas heißem Minztee zum Abschluss.</p>
-  </section>
+<section id="speisekarte" class="band"><div class="wrap"><p class="eyebrow">Aus unserer Küche</p><h2>Highlights der <em>Speisekarte</em></h2><p class="lead">[Platzhalter: vollständige Speisekarte mit Ihren Gerichten, echten Fotos und Preisen wird hier eingetragen.]</p><div class="cards cards4"><article class="card reveal"><div class="photo">🫖</div><div class="num">Marokkanische &amp; orientalische Küche</div><h3>Tajine</h3><p>Langsam geschmort im traditionellen Tongefäß, würzig und zart. [Varianten &amp; Preise: Platzhalter]</p><p class="price">[Preis — Platzhalter]</p></article><article class="card reveal"><div class="photo">🫖</div><div class="num">Marokkanische &amp; orientalische Küche</div><h3>Kofta</h3><p>Würzige Hackfleischbällchen nach orientalischer Art. [Preis: Platzhalter]</p><p class="price">[Preis — Platzhalter]</p></article><article class="card reveal"><div class="photo">🫖</div><div class="num">Marokkanische &amp; orientalische Küche</div><h3>Falafel</h3><p>Knusprige Kichererbsenbällchen — auch vegetarisch. [Preis: Platzhalter]</p><p class="price">[Preis — Platzhalter]</p></article><article class="card reveal"><div class="photo">🫖</div><div class="num">Marokkanische &amp; orientalische Küche</div><h3>Frisches Brot &amp; Minztee</h3><p>Gehört einfach dazu. [Preis: Platzhalter]</p><p class="price">[Preis — Platzhalter]</p></article></div>
+<div class="ctas" style="margin-top:28px"><a class="btn light" href="tel:+4960323073749">Fragen zur Karte? Anrufen</a></div></div></section>
 
-  <section>
-    <h2>Aus unserer Küche</h2>
-    <div class="rule"></div>
-    <div class="cards">
-      <div class="card">
-        <svg width="54" height="40" viewBox="0 0 54 40" aria-hidden="true"><path d="M4 32 Q27 40 50 32 L46 25 Q27 32 8 25 Z" fill="#c25e3a"/><path d="M11 25 Q27 4 43 25 Q27 31 11 25 Z" fill="#e08a63"/><circle cx="27" cy="7" r="3.4" fill="#0d4f4a"/></svg>
-        <h3>Tajine</h3>
-        <p>Unser Namensgeber: langsam geschmort im traditionellen Tongefäß, würzig und zart.</p>
-        <p class="price">[Platzhalter: Varianten &amp; Preise]</p>
-      </div>
-      <div class="card">
-        <svg width="54" height="40" viewBox="0 0 54 40" aria-hidden="true"><circle cx="17" cy="24" r="9" fill="#c25e3a"/><circle cx="30" cy="17" r="9" fill="#e08a63"/><circle cx="40" cy="27" r="8" fill="#0d4f4a"/><path d="M6 36 Q27 42 48 36" fill="none" stroke="#0d4f4a" stroke-width="2.5" stroke-linecap="round"/></svg>
-        <h3>Kofta</h3>
-        <p>Würzige Hackfleischbällchen nach orientalischer Art — ein Klassiker unserer Karte.</p>
-        <p class="price">[Platzhalter: Preis]</p>
-      </div>
-      <div class="card">
-        <svg width="54" height="40" viewBox="0 0 54 40" aria-hidden="true"><circle cx="16" cy="20" r="8" fill="#7a8b3d"/><circle cx="29" cy="14" r="8" fill="#93a84e"/><circle cx="39" cy="24" r="8" fill="#5f7029"/><path d="M6 35 Q27 41 48 35" fill="none" stroke="#c25e3a" stroke-width="2.5" stroke-linecap="round"/></svg>
-        <h3>Falafel</h3>
-        <p>Knusprig frittierte Kichererbsenbällchen — auch für unsere vegetarischen Gäste.</p>
-        <p class="price">[Platzhalter: Preis]</p>
-      </div>
-      <div class="card">
-        <svg width="54" height="40" viewBox="0 0 54 40" aria-hidden="true"><path d="M12 14 h26 l-3 20 h-20 Z" fill="none" stroke="#0d4f4a" stroke-width="3"/><path d="M38 18 q10 2 6 10" fill="none" stroke="#0d4f4a" stroke-width="3"/><path d="M20 9 q3 -5 0 -9 M29 9 q3 -5 0 -9" fill="none" stroke="#c25e3a" stroke-width="2.5" stroke-linecap="round" transform="translate(0,4)"/></svg>
-        <h3>Frisches Brot &amp; Minztee</h3>
-        <p>Zu jedem Gericht gehört frisches Brot — und danach ein süßer, heißer Minztee.</p>
-        <p class="price">[Platzhalter: Preis]</p>
-      </div>
-    </div>
-    <p class="menu-note">[Platzhalter: Die vollständige Speisekarte mit allen Gerichten und Preisen wird hier eingefügt.]</p>
-  </section>
+<section id="bewertungen"><div class="wrap"><p class="eyebrow">Bewertungen</p><h2>Gäste sagen es <em>am besten</em></h2>
+<div class="cards cards3">
+<article class="card reveal rev"><b>4,8</b><p><span class="stars">★★★★★</span><br>Sterne auf Google</p></article>
+<article class="card reveal rev"><b>595–597</b><p>Google-Bewertungen<br>für Restaurant Tajine in Bad Nauheim</p></article>
+<article class="card reveal"><h3>Echte Stimmen, keine Erfindung</h3><p>[Platzhalter: Hier erscheinen ausgewählte echte Gästestimmen mit Ihrer Freigabe — wir erfinden keine Zitate und keine Namen.]</p></article>
+</div></div></section>
 
-  <section>
-    <div class="photo-slot">[Platzhalter: Foto unseres Restaurants / unserer Gerichte]</div>
-  </section>
+<section id="ihre-website" class="band"><div class="wrap"><p class="eyebrow">Für das Haus</p><h2>Was diese Website <em>für Sie</em> tut</h2><p class="lead">Sie haben die Bewertungen und die Gäste — diese Seite sorgt dafür, dass aus Suchenden auch Anrufer werden.</p><div class="cards cards3"><article class="card reveal"><div class="num">01</div><h3>Gefunden werden</h3><p>Wer in Bad Nauheim nach Marokkanische &amp; orientalische Küche sucht, findet Sie — mit Adresse, Zeiten und Karte auf einen Blick.</p></article><article class="card reveal"><div class="num">02</div><h3>Bewertungen, die verkaufen</h3><p>Ihre 4,8 Sterne bei 595–597 Google-Bewertungen stehen prominent neben jedem Anruf-Button — Vertrauen vor dem ersten Klingeln.</p></article><article class="card reveal"><div class="num">03</div><h3>Reservieren ohne Umwege</h3><p>Anrufen, Route starten oder Anfrage senden: auf dem Handy immer nur einen Daumen entfernt.</p></article><article class="card reveal"><div class="num">04</div><h3>Speisekarte, die Appetit macht</h3><p>Ihre Gerichte mit Ihren echten Fotos und Preisen — statt veralteter Verzeichnisse, die niemand pflegt.</p></article><article class="card reveal"><div class="num">05</div><h3>Feiern &amp; Gruppen</h3><p>Anfragen für Feiern und Gruppen kommen strukturiert bei Ihnen an, statt im Telefonalltag unterzugehen.</p></article><article class="card reveal"><div class="num">06</div><h3>Ihre eigene Adresse im Netz</h3><p>Kein Plattform-Profil, das anderen gehört — Ihre Website, Ihr Name, Ihre Regeln. Mit Impressum, Datenschutz und Pflege nach Absprache.</p></article></div></div></section>
 
-  <section>
-    <h2>Öffnungszeiten &amp; Service</h2>
-    <div class="rule"></div>
-    <div class="info-grid">
-      <div class="info">
-        <h3>Öffnungszeiten</h3>
-        <table>
-          <tr><td>Montag</td><td>17:00 – 22:00</td></tr>
-          <tr><td>Dienstag</td><td>Ruhetag</td></tr>
-          <tr><td>Mittwoch – Sonntag</td><td>12:00 – 15:00<br>17:00 – 22:00</td></tr>
-        </table>
-      </div>
-      <div class="info">
-        <h3>Gut zu wissen</h3>
-        <ul>
-          <li>Barrierefrei zugänglich</li>
-          <li>Lieferservice</li>
-          <li>Sitzplätze im Freien</li>
-          <li>Hunde erlaubt</li>
-          <li>Kartenzahlung: kontaktlos, Mastercard, VISA, EC-Karte</li>
-        </ul>
-      </div>
-      <div class="info">
-        <h3>Kontakt &amp; Anfahrt</h3>
-        <p>Restaurant Tajine<br>Hauptstraße 30<br>61231 Bad Nauheim</p>
-        <p style="margin-top:.7rem">Telefon: <a href="tel:+4960323073749">06032 3073749</a></p>
-        <p>[Platzhalter: E-Mail / Reservierung]</p>
-      </div>
-    </div>
-  </section>
-</main>
+<section><div class="wrap"><p class="eyebrow">Häufige Fragen</p><h2>Gut zu <em>wissen</em></h2><details><summary>Wo finde ich Sie?</summary><p>Hauptstraße 30, 61231 Bad Nauheim. Die Route startet direkt über den Button unten.</p></details><details><summary>Wie reserviere ich einen Tisch?</summary><p>Einfach anrufen: +49 6032 3073749 — oder das Anfrageformular auf dieser Seite nutzen.</p></details><details><summary>Gibt es vegetarische Gerichte?</summary><p>Ja, zum Beispiel Falafel — fragen Sie gern nach weiteren Optionen.</p></details><details><summary>Sind die Angaben auf dieser Seite aktuell?</summary><p>Dies ist ein Demo-Entwurf. Alle Angaben stammen aus öffentlichen Einträgen und werden vor einer Veröffentlichung gemeinsam mit Ihnen geprüft und ergänzt — inklusive Speisekarte, Preisen und Ihren eigenen Fotos.</p></details></div></section>
 
-<svg class="pattern" viewBox="0 0 920 26" preserveAspectRatio="none" aria-hidden="true">
-  <rect width="920" height="26" fill="url(#geo)"/>
-</svg>
+<section id="anfrage" style="padding-top:0"><div class="wrap"><p class="eyebrow">Anfrage</p><h2>Tisch oder Feier <em>anfragen</em></h2>
+<form id="enquiry"><label>Name<input id="f-name" required autocomplete="name"></label><label>Telefon<input id="f-phone" type="tel" autocomplete="tel"></label>
+<label>Anliegen<select id="f-type"><option>Tischreservierung</option><option>Feier / Gruppe</option><option>Sonstige Anfrage</option></select></label>
+<label>Nachricht<textarea id="f-msg" rows="4" placeholder="Datum, Uhrzeit, Personenzahl …"></textarea></label>
+<button class="btn dark" type="submit">Anfrage per E-Mail senden</button><p>Demo-Formular: öffnet Ihr E-Mail-Programm an khalidhilali@icloud.com. Oder direkt anrufen: <a href="tel:+4960323073749"><b>+49 6032 3073749</b></a></p></form></div></section>
 
-<footer>
-  <p class="name">Restaurant Tajine</p>
-  <p>Hauptstraße 30 · 61231 Bad Nauheim · <a href="tel:+4960323073749">06032 3073749</a></p>
-  <p style="margin-top:.8rem">[Platzhalter: Impressum · Datenschutz]</p>
-  <p style="margin-top:.4rem;font-style:italic">Dies ist ein unverbindlicher Website-Entwurf (Demo).</p>
-</footer>
+<section id="kontakt" style="padding-top:0"><div class="wrap"><p class="eyebrow">Öffnungszeiten & Anfahrt</p><h2>So finden Sie <em>uns</em></h2>
+<div class="grid"><div><table class="hours"><tr><td>Montag</td><td>17:00–22:00 Uhr</td></tr><tr><td>Dienstag</td><td>Ruhetag</td></tr><tr><td>Mittwoch–Sonntag</td><td>12:00–15:00 &amp; 17:00–22:00 Uhr</td></tr></table><p style="margin-top:12px">[Platzhalter: Feiertagszeiten / Karte / Parkhinweise ergänzen]</p></div>
+<div><p class="lead"><b>Restaurant Tajine</b><br>Hauptstraße 30, 61231 Bad Nauheim<br>☎ <a href="tel:+4960323073749">+49 6032 3073749</a><br>✉ <a href="mailto:khalidhilali@icloud.com">khalidhilali@icloud.com</a></p>
+<div class="ctas" style="margin-top:20px"><a class="btn dark" href="https://www.google.com/maps/search/?api=1&query=Restaurant%20Tajine%20Hauptstra%C3%9Fe%2030%2C%2061231%20Bad%20Nauheim" target="_blank" rel="noopener">Route in Google Maps</a><a class="btn" href="tel:+4960323073749">Jetzt anrufen</a></div></div></div></div></section>
 
-<div class="sticky-call"><a href="tel:+4960323073749">☎ Jetzt anrufen: 06032 3073749</a></div>
+<footer><div class="wrap"><p style="font-size:24px"><b>Restaurant Tajine</b> · Bad Nauheim</p>
+<p style="margin:14px 0">Demo-Entwurf — nicht die offizielle Website. [Platzhalter: Impressum · Datenschutz]</p>
+<p>Entwurf erstellt von Iyanu David Digital Revenue System · <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/" target="_blank" rel="noopener">Portfolio ansehen</a></p></div></footer>
 
-</body>
-</html>
+<div class="sticky"><a class="call" href="tel:+4960323073749">☎ Jetzt anrufen</a><a class="route" href="https://www.google.com/maps/search/?api=1&query=Restaurant%20Tajine%20Hauptstra%C3%9Fe%2030%2C%2061231%20Bad%20Nauheim" target="_blank" rel="noopener">Route</a></div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.getElementById('enquiry').addEventListener('submit',e=>{e.preventDefault();
+const n=document.getElementById('f-name').value,p=document.getElementById('f-phone').value,t=document.getElementById('f-type').value,m=document.getElementById('f-msg').value;
+location.href='mailto:khalidhilali@icloud.com?subject='+encodeURIComponent(t+' — '+n)+'&body='+encodeURIComponent(m+'\n\nName: '+n+'\nTelefon: '+p);});
+</script></body></html>

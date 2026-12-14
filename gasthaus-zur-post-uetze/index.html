@@ -1,19 +1,117 @@
-<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gasthaus Zur Post – Schwüblingsen, Uetze</title><style>*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:#f7f1e5;color:#2b2118}header{background:#3d2b1f;color:#f7f1e5;padding:48px 20px;text-align:center}.badge{display:inline-block;border:1px solid #c9a86a;color:#e8d5ae;padding:6px 14px;border-radius:999px;font-size:13px;letter-spacing:.12em}h1{font-size:clamp(34px,6vw,58px);margin:16px 0 8px}.sub{font-style:italic;color:#e8d5ae}.call{display:inline-block;margin-top:22px;background:#c0392b;color:#fff;padding:14px 28px;border-radius:999px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold}main{max-width:920px;margin:auto;padding:28px 18px 60px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.card{background:#fff;border:1px solid #e3d5bd;border-radius:14px;padding:20px}h2{color:#3d2b1f;border-bottom:2px solid #c9a86a;padding-bottom:6px}.notice{background:#fff3cd;border:1px dashed #c9a86a;padding:12px;border-radius:10px;font-family:Arial,sans-serif;font-size:14px}table{width:100%;border-collapse:collapse}td{padding:7px 4px;border-bottom:1px solid #eee}footer{text-align:center;padding:24px;color:#6b5a48;font-size:14px}</style></head><body>
-<header><span class="badge">SCHWÜBLINGSEN · UETZE</span><h1>Gasthaus Zur Post</h1><p class="sub">Gutes Essen = Gute Laune — Ihre Gastgeber Sven &amp; Björn</p>
-<svg width="120" height="54" viewBox="0 0 120 54" aria-hidden="true"><path d="M10 44 L60 10 L110 44" fill="none" stroke="#c9a86a" stroke-width="4"/><rect x="34" y="30" width="52" height="20" fill="#c9a86a" opacity=".35"/><circle cx="60" cy="38" r="5" fill="#c0392b"/></svg><br>
-<a class="call" href="tel:+4951759569831">☎ 05175 9569831 anrufen</a></header>
-<main><p class="notice"><strong>Demo-Entwurf:</strong> Dies ist ein unverbindlicher Website-Entwurf. Angaben mit [Platzhalter] werden vor Veröffentlichung gemeinsam ergänzt.</p>
-<section><h2>Willkommen</h2><p>Die Küche ist das Reich von Sven, gelernter Koch aus Thüringen, der Gerichte aus seiner alten Heimat nach Niedersachsen gebracht hat. Björn sorgt im Service für Aufmerksamkeit auf Augenhöhe. Im Sommer öffnet der Biergarten mit Außenküche und Grill — Sie können zuschauen, wie Ihr Essen zubereitet wird.</p></section>
-<div class="grid">
-<div class="card"><h2>Aus der Küche</h2><p>Schnitzel, Currywurst, Gołąbki, Pasta &amp; Carbonara, Steak, Salate, Suppen und hausgemachte, regionale Spezialitäten. [Platzhalter: aktuelle Speisekarte mit Preisen]</p></div>
-<div class="card"><h2>Feiern im Saal</h2><p>Festsaal für bis zu 120 Personen — Familienfeiern, Hochzeiten, Geburtstage und Trauerfeiern. [Platzhalter: Paketdetails]</p></div>
-<div class="card"><h2>Mini-Hotel</h2><p>Zwei moderne Zimmer über dem Gasthaus: Doppelzimmer „Zum Rindvieh“ ab 78&nbsp;€ und Familienzimmer „Zum Hirsch“ ab 88&nbsp;€ pro Nacht, mit gemeinsamer Kitchenette und Bad. Auch als Ferienwohnung für bis zu 7 Personen.</p></div>
-</div>
-<section><h2>Öffnungszeiten</h2><table>
-<tr><td>Montag &amp; Dienstag</td><td>17:30 – 20:30 Uhr</td></tr>
-<tr><td>Mittwoch &amp; Donnerstag</td><td>Ruhetag</td></tr>
-<tr><td>Freitag</td><td>17:30 – 20:30 Uhr</td></tr>
-<tr><td>Samstag</td><td>geschlossen [Platzhalter: Veranstaltungen]</td></tr>
-<tr><td>Sonntag</td><td>11:30 – 14:00 &amp; 17:30 – 20:30 Uhr</td></tr></table></section>
-<section><h2>Kontakt &amp; Anfahrt</h2><p>Lahkamp 8, Schwüblingsen, 31311 Uetze<br>E-Mail: <a href="mailto:mail@zur-post-schwueblingsen.de">mail@zur-post-schwueblingsen.de</a><br>Telefon: <a href="tel:+4951759569831">05175 9569831</a></p><p>[Platzhalter: Karte, Parken, Impressum]</p></section>
-</main><footer>Gasthaus Zur Post · Lahkamp 8 · 31311 Uetze — Demo-Entwurf, keine offizielle Website.</footer></body></html>
+<!DOCTYPE html>
+<!-- outstanding-v4 -->
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gasthaus Zur Post — Deutsche &amp; regionale Küche in Schwüblingsen · Uetze | Demo-Entwurf</title>
+<meta name="description" content="Gasthaus Zur Post in Schwüblingsen · Uetze: Deutsche &amp; regionale Küche. 4,8 Sterne bei 238 Google-Bewertungen. Lahkamp 8, 31311 Uetze (Schwüblingsen). Demo-Entwurf.">
+<style>:root{--ink:#173d2a;--bg:#f6efe2;--acc:#c98a2d;--card:#fffaf0;--font:Georgia,serif;--shape:18px 120px 18px 18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:76px}
+h1,h2,h3{font-family:var(--font);line-height:1.12;margin:.2em 0}.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.demo{background:var(--ink);color:var(--bg);text-align:center;font-size:.82rem;padding:8px 14px}
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid #0002}
+nav .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px}
+.logo{font-family:var(--font);font-weight:800;font-size:1.05rem}.logo span{color:var(--acc)}
+.links{display:none;gap:18px}.links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.92rem}
+@media(min-width:820px){.links{display:flex}}
+.btn{display:inline-block;background:var(--acc);color:#fff;padding:14px 24px;border-radius:999px;text-decoration:none;font-weight:800;box-shadow:0 8px 22px #0003;transition:.25s}
+.btn:hover{transform:translateY(-3px)}.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink);box-shadow:none}
+.hero{padding:52px 0 30px}.hero-grid{display:grid;gap:30px}@media(min-width:860px){.hero-grid{grid-template-columns:1.15fr .85fr;align-items:center}}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.75rem;font-weight:800;color:var(--acc)}
+h1{font-size:clamp(2.2rem,6vw,4rem)}h1 em{color:var(--acc)}
+.lead{font-size:1.13rem;max-width:36em}.rating{display:inline-flex;gap:8px;align-items:center;background:var(--card);border:1px solid #0002;padding:9px 16px;border-radius:999px;font-weight:800;margin:14px 0}
+.stars{color:var(--acc);letter-spacing:2px}.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+.art{aspect-ratio:4/5;max-height:540px;width:100%;border-radius:var(--shape);background:radial-gradient(circle at 30% 25%,var(--acc),transparent 55%),linear-gradient(150deg,var(--ink),var(--acc));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:28px;position:relative;overflow:hidden}
+.art .motif{font-size:6rem;line-height:1;animation:float 4s ease-in-out infinite}.art p{font-family:var(--font);font-size:1.3rem}
+.badge{position:absolute;top:18px;right:18px;background:#fff;color:#111;border-radius:999px;padding:8px 14px;font-weight:800;transform:rotate(4deg)}
+@keyframes float{50%{transform:translateY(-12px) rotate(-3deg)}}
+.marquee{overflow:hidden;background:var(--ink);color:var(--bg);padding:12px 0;font-family:var(--font);white-space:nowrap}
+.marquee div{display:inline-block;animation:mq 26s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:56px 0}h2{font-size:clamp(1.8rem,4.5vw,2.7rem)}
+.grid{display:grid;gap:18px}@media(min-width:700px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid #0001;border-radius:20px;padding:24px;transition:.25s}.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px #0002}
+.num{font-family:var(--font);font-size:2rem;color:var(--acc);font-weight:800}
+.photo{height:150px;border-radius:14px;background:repeating-linear-gradient(45deg,#0001 0 12px,transparent 12px 24px),linear-gradient(140deg,var(--acc),var(--ink));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;text-align:center;padding:14px;margin-bottom:16px}
+.price{font-weight:900;color:var(--acc);font-size:1.15rem}.tag{display:inline-block;background:var(--acc);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.dark{background:var(--ink);color:var(--bg)}.dark .card{background:#ffffff14;color:var(--bg);border-color:#fff2}
+details{background:var(--card);border:1px solid #0001;border-radius:16px;padding:18px 22px;margin-bottom:12px}summary{font-weight:800;cursor:pointer;font-family:var(--font);font-size:1.05rem}
+form{display:grid;gap:14px}input,textarea,select{width:100%;padding:14px;border-radius:12px;border:1px solid #0003;font:inherit;background:var(--card);color:var(--ink)}
+table{width:100%;border-collapse:collapse}td{padding:10px 4px;border-bottom:1px solid #0002}td:last-child{text-align:right;font-weight:700}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:10px;padding:12px 16px;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-top:1px solid #0002}
+.sticky a{flex:1;text-align:center;padding:14px;border-radius:999px;font-weight:800;text-decoration:none}
+.sticky .call{background:var(--acc);color:#fff}.sticky .route{border:2px solid var(--ink);color:var(--ink)}
+footer{background:var(--ink);color:var(--bg);padding:44px 0 30px}footer a{color:var(--acc)}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* v4-plus: partner-level polish */
+#progress{position:fixed;top:0;left:0;height:4px;background:linear-gradient(90deg,var(--acc),var(--ink));width:0;z-index:99}
+.hero h1{background:linear-gradient(100deg,var(--ink) 55%,var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
+.art{transition:transform .5s cubic-bezier(.2,.8,.2,1)} .art:hover{transform:perspective(900px) rotateY(-4deg) rotateX(2deg) scale(1.015)}
+.art::after{content:"";position:absolute;inset:-40%;background:linear-gradient(115deg,transparent 42%,#ffffff38 50%,transparent 58%);animation:shine 5.5s ease-in-out infinite}
+@keyframes shine{0%,55%{transform:translateX(-70%)}85%,100%{transform:translateX(70%)}}
+.proof{display:grid;gap:14px;margin:-6px 0 8px}@media(min-width:700px){.proof{grid-template-columns:repeat(3,1fr)}}
+.proof div{background:var(--ink);color:var(--bg);border-radius:18px;padding:20px;text-align:center}
+.proof b{display:block;font-family:var(--font);font-size:2rem;color:var(--acc)}
+.journey{display:grid;gap:18px}@media(min-width:800px){.journey{grid-template-columns:repeat(3,1fr)}}
+.step{position:relative;padding-top:8px}.step::before{content:attr(data-n);position:absolute;top:-22px;left:18px;background:var(--acc);color:#fff;font-weight:900;border-radius:999px;padding:6px 14px}
+.card{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.btn{position:relative;overflow:hidden}.btn:active{transform:scale(.97)}
+.marquee:hover div{animation-play-state:paused}
+.reveal{transition-delay:calc(var(--i,0)*70ms)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+</style></head><body>
+<div class="demo">Demo-Entwurf — nicht die offizielle Website von Gasthaus Zur Post. Platzhalter werden vor Veröffentlichung mit dem Inhaber gefüllt.</div>
+<nav><div class="wrap"><div class="logo">✉ Gasthaus Zur Post <span>· Schwüblingsen · Uetze</span></div>
+<div class="links"><a href="#angebot">Angebot</a><a href="#speisekarte">Speisekarte</a><a href="#bewertungen">Bewertungen</a><a href="#ihre-website">Ihre Website</a><a href="#kontakt">Kontakt</a></div>
+<a class="btn" href="tel:+4951759569831">Anrufen</a></div></nav>
+<header class="hero"><div class="wrap hero-grid"><div>
+<p class="eyebrow">Deutsche &amp; regionale Küche · Schwüblingsen · Uetze</p><h1>Gutes Essen = gute Laune — in Schwüblingsen</h1><p class="lead">Ihre Gastgeber Sven &amp; Björn: Thüringer Küche von gelerntem Koch Sven, Service auf Augenhöhe von Björn, Biergarten mit Außenküche und Festsaal für bis zu 120 Gäste.</p>
+<div class="rating"><span class="stars">★★★★★</span> 4,8 · 238 Google-Bewertungen</div>
+<div class="ctas"><a class="btn" href="tel:+4951759569831">☎ +49 5175 9569831</a><a class="btn ghost" href="#speisekarte">Speisekarte ansehen</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Gasthaus%20Zur%20Post%20Lahkamp%208%2C%2031311%20Uetze%20%28Schw%C3%BCblingsen%29" target="_blank" rel="noopener">Route</a></div>
+</div><div class="art reveal"><div class="badge">4,8 ★ bewertet</div><div class="motif">✉</div><p>Gasthaus Zur Post<br><small>[Foto-Platzhalter — Ihr echtes Foto kommt hierhin]</small></p></div>
+</div></header>
+<section style="padding:26px 0 6px"><div class="wrap"><div class="proof reveal">
+<div><b>4,8 ★</b>Google-Bewertung — echt, nicht erfunden</div>
+<div><b>238</b>238 Google-Bewertungen als Vertrauensbeweis</div>
+<div><b>1 Tipp</b>Anrufen, Route oder Anfrage — immer griffbereit</div></div></div></section>
+<section style="padding-top:34px"><div class="wrap"><p class="eyebrow">So wird aus Suche ein Gast</p><h2>Der Weg Ihrer Gäste — ohne Portal-Umweg</h2>
+<div class="journey">
+<article class="card step reveal" data-n="Schritt 1"><h3>Finden</h3><p>Wer in der Nähe sucht, landet auf Ihrer eigenen Seite — mit Bewertung, Zeiten und Anfahrt sofort sichtbar, statt zwischen Verzeichnis-Einträgen zu wählen.</p></article>
+<article class="card step reveal" data-n="Schritt 2"><h3>Überzeugen</h3><p>Echte Bewertungen, ehrliche Speisekarte und Ihre Geschichte beantworten die Fragen, die Gäste sonst dem Portal stellen — in Ihrem Ton, mit Ihren Fotos.</p></article>
+<article class="card step reveal" data-n="Schritt 3"><h3>Anrufen & kommen</h3><p>Ein Fingertipp zum Anruf, zur Route oder zur Anfrage. Kein Konto, kein Umweg — der Gast ist bei Ihnen, nicht bei einer Plattform.</p></article>
+</div></div></section>
+<div class="marquee"><div>Gasthaus Zur Post ✦ Deutsche &amp; regionale Küche ✦ Schwüblingsen · Uetze ✦ 4,8 ★ ✦ Gasthaus Zur Post ✦ Deutsche &amp; regionale Küche ✦ Schwüblingsen · Uetze ✦ 4,8 ★ ✦ Gasthaus Zur Post ✦ Deutsche &amp; regionale Küche ✦ Schwüblingsen · Uetze ✦ 4,8 ★ ✦ Gasthaus Zur Post ✦ Deutsche &amp; regionale Küche ✦ Schwüblingsen · Uetze ✦ 4,8 ★ ✦ Gasthaus Zur Post ✦ Deutsche &amp; regionale Küche ✦ Schwüblingsen · Uetze ✦ 4,8 ★ ✦ Gasthaus Zur Post ✦ Deutsche &amp; regionale Küche ✦ Schwüblingsen · Uetze ✦ 4,8 ★ ✦ Gasthaus Zur Post ✦ Deutsche &amp; regionale Küche ✦ Schwüblingsen · Uetze ✦ 4,8 ★ ✦ Gasthaus Zur Post ✦ Deutsche &amp; regionale Küche ✦ Schwüblingsen · Uetze ✦ 4,8 ★ ✦ </div></div>
+<section id="angebot"><div class="wrap"><p class="eyebrow">Warum Gäste kommen</p><h2>Das macht Gasthaus Zur Post aus</h2><div class="grid g2"><article class="card reveal"><div class="num">01</div><h3>Küche mit Herkunft</h3><p>Sven bringt Gerichte aus seiner thüringischen Heimat nach Niedersachsen.</p></article><article class="card reveal"><div class="num">02</div><h3>Biergarten &amp; Grill</h3><p>Im Sommer draußen sitzen und zuschauen, wie Ihr Essen zubereitet wird.</p></article><article class="card reveal"><div class="num">03</div><h3>Festsaal bis 120</h3><p>Familienfeiern, Hochzeiten, Geburtstage und Trauerfeiern.</p></article><article class="card reveal"><div class="num">04</div><h3>Mini-Hotel</h3><p>Zwei moderne Zimmer über dem Gasthaus — ab 78 € bzw. 88 € pro Nacht.</p></article></div></div></section>
+<section><div class="wrap grid g2"><div class="reveal"><p class="eyebrow">Über uns</p><h2>Persönlich statt Portal</h2><p class="lead">Ein inhabergeführtes Gasthaus im Dorfkern: Küche ist Svens Reich, Björn sorgt im Service für Aufmerksamkeit auf Augenhöhe. Dazu Biergarten, Saal und zwei Zimmer — alles unter einem Dach, alles persönlich.</p><a class="btn" href="tel:+4951759569831">Jetzt anrufen</a></div>
+<div class="art reveal" style="aspect-ratio:auto;min-height:320px"><div class="motif">✉</div><p>[Foto-Platzhalter — Gastraum / Team / Lieblingsgericht]</p></div></div></section>
+<section id="speisekarte"><div class="wrap"><p class="eyebrow">Speisekarte</p><h2>Aus unserer Küche</h2>
+<p>Gerichte aus öffentlichen Einträgen — Preise und Fotos sind ehrlich als Platzhalter markiert und werden mit dem Inhaber gefüllt. Keine erfundenen Preise, keine fremden Fotos.</p>
+<div class="grid g3"><article class="card reveal"><div class="photo">[Foto-Platzhalter — echtes Foto folgt]</div><span class="tag">Deutsche &amp; regionale Küche</span><h3>Schnitzel &amp; Steak</h3><p>Klassiker aus Svens Küche</p><p class="price">[Preis]</p></article><article class="card reveal"><div class="photo">[Foto-Platzhalter — echtes Foto folgt]</div><span class="tag">Deutsche &amp; regionale Küche</span><h3>Gołąbki</h3><p>Ein Stück Thüringen auf dem Teller</p><p class="price">[Preis]</p></article><article class="card reveal"><div class="photo">[Foto-Platzhalter — echtes Foto folgt]</div><span class="tag">Deutsche &amp; regionale Küche</span><h3>Pasta &amp; Carbonara</h3><p>Auch Nudelgerichte stehen auf der Karte</p><p class="price">[Preis]</p></article><article class="card reveal"><div class="photo">[Foto-Platzhalter — echtes Foto folgt]</div><span class="tag">Deutsche &amp; regionale Küche</span><h3>Suppen &amp; Salate</h3><p>Frisch und regional</p><p class="price">[Preis]</p></article><article class="card reveal"><div class="photo">[Foto-Platzhalter — echtes Foto folgt]</div><span class="tag">Deutsche &amp; regionale Küche</span><h3>Currywurst</h3><p>Der ehrliche Klassiker</p><p class="price">[Preis]</p></article><article class="card reveal"><div class="photo">[Foto-Platzhalter — echtes Foto folgt]</div><span class="tag">Deutsche &amp; regionale Küche</span><h3>Mini-Hotel</h3><p>„Zum Rindvieh“ ab 78 € · „Zum Hirsch“ ab 88 €</p><p class="price">ab 78 €</p></article></div></div></section>
+<section id="bewertungen" class="dark"><div class="wrap"><p class="eyebrow">Bewertungen</p><h2>4,8 Sterne — von echten Gästen</h2>
+<div class="rating"><span class="stars">★★★★★</span> 4,8 · 238 Google-Bewertungen</div>
+<p class="lead">238 Gäste bewerten das Gasthaus mit 4,8 Sternen — ein starkes Signal für Küche, Service und Feiern im Saal.</p><p>Keine erfundenen Zitate: Auf der echten Website erscheinen hier ausgewählte, echte Google-Bewertungen mit Namen.</p>
+<a class="btn" href="tel:+4951759569831">Selbst überzeugen — anrufen</a></div></section>
+<section id="ihre-website"><div class="wrap"><p class="eyebrow">Für den Inhaber</p><h2>Was diese Website für Gasthaus Zur Post leisten kann</h2>
+<p class="lead">Heute gehört Ihre Sichtbarkeit Portalen: Sie stehen neben Wettbewerbern, mit fremden Fotos und Zeiten, die Sie nicht kontrollieren. Eine eigene Website dreht das um — Ihre Bewertung, Ihre Karte, Ihre Geschichte, Ihr Anruf-Button. Sechs konkrete Hebel für dieses Haus:</p>
+<div class="grid g3"><article class="card reveal"><div class="num">01</div><p>Saal-Anfragen direkt über die Website statt nur telefonisch</p></article><article class="card reveal"><div class="num">02</div><p>Mini-Hotel-Zimmer mit Preisen sichtbar für Durchreisende</p></article><article class="card reveal"><div class="num">03</div><p>Speisekarte aktuell — statt nur auf Portalen gefunden zu werden</p></article><article class="card reveal"><div class="num">04</div><p>Biergarten-Saison und Veranstaltungen ankündigen</p></article><article class="card reveal"><div class="num">05</div><p>Google-Suche „Gasthaus Uetze“ auf die eigene Seite führen</p></article><article class="card reveal"><div class="num">06</div><p>Anfahrt, Zeiten und Telefon auf einen Blick fürs Handy</p></article></div></div></section>
+<section><div class="wrap"><p class="eyebrow">Fragen</p><h2>Häufige Fragen</h2><details class="reveal"><summary>Kann ich im Saal feiern?</summary><p>Ja — der Festsaal fasst bis zu 120 Personen. [Paketdetails: Platzhalter]</p></details><details class="reveal"><summary>Gibt es Übernachtungen?</summary><p>Ja, zwei Zimmer über dem Gasthaus, auch als Ferienwohnung für bis zu 7 Personen.</p></details><details class="reveal"><summary>Wann ist geöffnet?</summary><p>Mo/Di/Fr abends und sonntags mittags &amp; abends — siehe Zeiten unten.</p></details><details class="reveal"><summary>Parken?</summary><p>[Parken: Platzhalter — wird mit dem Inhaber ergänzt]</p></details></div></section>
+<section id="kontakt"><div class="wrap grid g2"><div class="reveal"><p class="eyebrow">Anfrage</p><h2>Tisch oder Feier anfragen</h2>
+<form action="mailto:mail@zur-post-schwueblingsen.de" method="post" enctype="text/plain">
+<label>Ihr Name<input name="name" required placeholder="Name"></label>
+<label>Telefon oder E-Mail<input name="kontakt" required placeholder="Wie erreichen wir Sie?"></label>
+<label>Anliegen<select name="anliegen"><option>Tischreservierung</option><option>Feier / Veranstaltung</option><option>Bestellung / Abholung</option><option>Sonstiges</option></select></label>
+<label>Nachricht<textarea name="nachricht" rows="4" placeholder="Datum, Personen, Wünsche …"></textarea></label>
+<button class="btn" type="submit">Anfrage senden</button><small>Das Formular öffnet Ihr E-Mail-Programm (Demo — kein Server).</small></form></div>
+<div class="reveal"><p class="eyebrow">Besuch</p><h2>Zeiten & Anfahrt</h2><table><tr><td>Montag &amp; Dienstag</td><td>17:30–20:30 Uhr</td></tr><tr><td>Mittwoch &amp; Donnerstag</td><td>Ruhetag</td></tr><tr><td>Freitag</td><td>17:30–20:30 Uhr</td></tr><tr><td>Samstag</td><td>geschlossen [Veranstaltungen: Platzhalter]</td></tr><tr><td>Sonntag</td><td>11:30–14:00 &amp; 17:30–20:30 Uhr</td></tr></table>
+<p><strong>Gasthaus Zur Post</strong><br>Lahkamp 8, 31311 Uetze (Schwüblingsen)<br>Telefon: <a href="tel:+4951759569831">+49 5175 9569831</a></p><p>E-Mail: <a href="mailto:mail@zur-post-schwueblingsen.de">mail@zur-post-schwueblingsen.de</a></p>
+<p><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Gasthaus%20Zur%20Post%20Lahkamp%208%2C%2031311%20Uetze%20%28Schw%C3%BCblingsen%29" target="_blank" rel="noopener">In Google Maps öffnen</a></p>
+<p>[Karte / Parken / Impressum / Datenschutz: Platzhalter]</p></div></div></section>
+<footer><div class="wrap"><p><strong>Gasthaus Zur Post</strong> · Lahkamp 8, 31311 Uetze (Schwüblingsen) · <a href="tel:+4951759569831">+49 5175 9569831</a></p>
+<p>Demo-Entwurf — nicht die offizielle Website. Alle Angaben aus öffentlichen Einträgen; Platzhalter sind markiert.</p>
+<p>Entwurf erstellt von Iyanu David Digital Revenue System · <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/">https://iyanudavidstandardteckhome.github.io/Revenue-System/</a></p>
+<p>[Impressum] · [Datenschutz] — Platzhalter</p></div></footer>
+<div class="sticky"><a class="call" href="tel:+4951759569831">☎ Anrufen</a><a class="route" href="https://www.google.com/maps/search/?api=1&query=Gasthaus%20Zur%20Post%20Lahkamp%208%2C%2031311%20Uetze%20%28Schw%C3%BCblingsen%29" target="_blank" rel="noopener">Route</a><a class="route" href="#kontakt">Anfrage</a></div>
+<script>const o=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')));document.querySelectorAll('.reveal').forEach(el=>o.observe(el));
+const pr=document.createElement('div');pr.id='progress';document.body.appendChild(pr);
+addEventListener('scroll',()=>{const h=document.documentElement;pr.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+document.querySelectorAll('.grid').forEach(g=>[...g.children].forEach((c,i)=>c.style.setProperty('--i',i%6)));
+</script></body></html>

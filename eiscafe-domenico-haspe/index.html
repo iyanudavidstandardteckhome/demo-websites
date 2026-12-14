@@ -1,17 +1,149 @@
-<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Eiscafé Domenico Haspe — Eis aus eigener Herstellung</title>
-<style>*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:#fff7ec;color:#4a2c1a}header{background:linear-gradient(135deg,#7b2d4e,#c94f6d);color:#fff;padding:56px 20px;text-align:center}h1{font-size:2.6rem;margin:.2em}section{max-width:900px;margin:auto;padding:28px 20px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}.card{background:#fff;border-radius:16px;padding:18px;box-shadow:0 4px 18px #0002;text-align:center}.btn{display:inline-block;background:#7b2d4e;color:#fff;padding:14px 24px;border-radius:999px;text-decoration:none;font-family:sans-serif}.demo{background:#ffe9a8;padding:10px;text-align:center;font-family:sans-serif}footer{text-align:center;padding:24px;font-family:sans-serif}</style></head>
-<body><div class="demo">Demo-Entwurf — unverbindlich, Fotos &amp; Preise sind Platzhalter</div>
-<header><svg width="90" height="90" viewBox="0 0 100 100"><circle cx="50" cy="38" r="26" fill="#ffd9e2"/><path d="M30 55 L50 95 L70 55 Z" fill="#d99a4e"/></svg>
-<h1>Eiscafé Domenico Haspe</h1><p>Eis aus eigener Herstellung. Seit 1995 — in Hagen-Haspe.</p>
-<p><a class="btn" href="tel:+4923316256813">Anrufen: 02331 6256813</a></p></header>
-<section><h2>Unsere Eisbecher</h2><div class="cards">
-<div class="card">🍧<h3>Domenico-Becher</h3><p>Der Klassiker des Hauses.</p></div>
-<div class="card">🍒<h3>Amarena-Becher</h3><p>Mit Amarena-Kirschen.</p></div>
-<div class="card">🍓<h3>Erdbeer-Becher</h3><p>Fruchtig &amp; frisch.</p></div>
-<div class="card">🌰<h3>Haselnuss-Becher</h3><p>Nussig-cremig.</p></div>
-<div class="card">☀️<h3>Sommer-Becher</h3><p>Leicht für warme Tage.</p></div></div>
-<p>Außerdem: Kuchen &amp; Käsekuchen, Tiramisu, Waffeln, Milchshakes, Kaffee &amp; Tee — auch glutenfrei, vegan und laktosefrei möglich (laut Eintrag).</p></section>
-<section><h2>Besuchen Sie uns</h2><p>Voerderstraße 9, 58135 Hagen (Haspe)<br>Mo–Sa 10:00–20:00 Uhr · So 12:00–20:00 Uhr<br>Außenbereich &amp; beheizte Terrasse, kostenloses WLAN, barrierefrei, Essen zum Mitnehmen.</p>
-<p><a class="btn" href="tel:+4923316256813">Jetzt anrufen</a></p></section>
-<footer>Eiscafé Domenico Haspe · Demo-Entwurf · [Impressum-Platzhalter]</footer></body></html>
+<!DOCTYPE html>
+<!-- outstanding-v4 -->
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eiscafé Domenico Haspe in Hagen-Haspe — Eis aus eigener Herstellung — seit 1995</title>
+<meta name="description" content="Eiscafé Domenico Haspe, Voerderstraße 9, 58135 Hagen (Haspe): Eis aus eigener Herstellung — seit 1995. 5,0 Sterne aus 45 Bewertungen (Places 4,98/45). Öffnungszeiten, Highlights und Kontakt.">
+<style>:root{--bg:#fdf3ec;--ink:#2e1f22;--pri:#8c2f4a;--acc:#e0a458;--soft:#f9e2d8;--dark:#2e1f22;--disp:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Verdana,Geneva,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;padding-bottom:74px;overflow-x:hidden}
+a{color:inherit}.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.demo{background:var(--dark);color:#fff;text-align:center;font-size:.78rem;padding:.5rem 1rem;letter-spacing:.03em}
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid #0002}
+nav .wrap{display:flex;align-items:center;gap:1rem;padding-top:.7rem;padding-bottom:.7rem}
+.logo{font-family:var(--disp);font-weight:700;font-size:1.15rem;color:var(--pri);text-decoration:none;display:flex;gap:.55rem;align-items:center}
+.logo i{font-style:normal;background:var(--pri);color:#fff;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-size:1rem;flex:none}
+nav .links{margin-left:auto;display:flex;gap:1.1rem;font-size:.85rem}nav .links a{text-decoration:none;font-weight:600}nav .links a:hover{color:var(--pri)}
+@media(max-width:760px){nav .links a:not(:last-child){display:none}}
+.btn{display:inline-block;background:var(--pri);color:#fff!important;text-decoration:none;padding:.85rem 1.5rem;border-radius:999px;font-weight:700;transition:.25s;box-shadow:0 8px 20px #0003}
+.btn:hover{transform:translateY(-3px);background:var(--acc);color:var(--dark)!important}
+.btn.ghost{background:transparent;color:var(--pri)!important;border:2px solid var(--pri);box-shadow:none}.btn.ghost:hover{background:var(--pri);color:#fff!important}
+.hero{position:relative;padding:4.2rem 0 3.4rem;background:radial-gradient(700px 380px at 85% 10%,var(--soft),transparent),radial-gradient(500px 300px at 5% 90%,var(--soft),transparent)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.72rem;font-weight:700;color:var(--pri)}
+h1{font-family:var(--disp);font-size:clamp(2.4rem,6vw,4rem);line-height:1.05;margin:.6rem 0}h1 em{color:var(--pri)}
+h2{font-family:var(--disp);font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:.5rem 0 1rem}h2 em{color:var(--pri)}
+.lead{font-size:1.08rem;max-width:36em}
+.rating{display:flex;align-items:center;gap:.7rem;margin:1.3rem 0;flex-wrap:wrap}
+.stars{color:var(--acc);font-size:1.25rem;letter-spacing:.1em;text-shadow:0 1px 0 #0002}
+.rating b{font-size:1.5rem;color:var(--pri)}.rating span{font-size:.88rem;opacity:.85}
+.openbadge{display:inline-flex;gap:.45rem;align-items:center;background:#e7f4e4;color:#1d5c1d;border:1px solid #9ccc9c;padding:.32rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700}
+.openbadge.closed{background:#f7e3e3;color:#7c2222;border-color:#dfa3a3}.dot{width:9px;height:9px;border-radius:50%;background:currentColor;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.ctas{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+.art{position:relative;border-radius:28px;min-height:340px;background:linear-gradient(150deg,var(--pri),var(--dark));color:#fff;display:grid;place-items:center;text-align:center;padding:2.4rem;overflow:hidden;box-shadow:0 24px 50px #0004}
+.art:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 20%,#fff3,transparent 42%),repeating-linear-gradient(45deg,transparent 0 26px,#ffffff10 26px 27px)}
+.art .motif{font-family:var(--disp);font-size:6.5rem;line-height:1;position:relative;animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px) rotate(-2deg)}}
+.art p{position:relative;font-size:.85rem;opacity:.92;max-width:26em}
+.badge{position:absolute;top:18px;right:18px;width:104px;height:104px;z-index:2}
+.badge svg{width:100%;height:100%;animation:spin 16s linear infinite}.badge text{font-size:10.5px;letter-spacing:2.5px;fill:#fff;font-weight:700}
+.badge .core{position:absolute;inset:30px;background:var(--acc);color:var(--dark);border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:.95rem}
+@keyframes spin{to{transform:rotate(360deg)}}
+.marquee{background:var(--pri);color:#fff;overflow:hidden;padding:.7rem 0;transform:rotate(-.6deg) scale(1.02)}
+.marquee div{display:flex;gap:2.6rem;white-space:nowrap;width:max-content;animation:mq 26s linear infinite;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.85rem}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:3.8rem 0}.alt{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;margin-top:1.6rem}
+.card{background:#fff;border-radius:20px;padding:1.5rem;box-shadow:0 6px 22px #0001;transition:.3s;border-top:5px solid var(--acc)}
+.card:hover{transform:translateY(-7px);box-shadow:0 18px 36px #0002}
+.card .num{font-family:var(--disp);color:var(--acc);font-size:1.6rem;font-weight:700}
+.card h3{margin:.35rem 0 .45rem;color:var(--pri);font-family:var(--disp);font-size:1.22rem}
+.tag{display:inline-block;background:var(--soft);color:var(--pri);font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:.25rem .65rem;border-radius:999px}
+.ph{margin-top:.9rem;border:2px dashed #0003;border-radius:12px;padding:.55rem .8rem;font-size:.78rem;opacity:.75;text-align:center;background:#00000006}
+.dark{background:var(--dark);color:#fff}.dark h2 em{color:var(--acc)}.dark .card{background:#ffffff12;color:#fff;border-top-color:var(--acc)}.dark .card h3{color:var(--acc)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:start}@media(max-width:820px){.split{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 6px 22px #0001}
+td{padding:.75rem 1.1rem;border-bottom:1px solid #0001}td:last-child{text-align:right;font-weight:700;color:var(--pri)}
+details{background:#fff;border-radius:14px;padding:1rem 1.2rem;margin-bottom:.7rem;box-shadow:0 4px 14px #0001}
+summary{cursor:pointer;font-weight:700;color:var(--pri)}details p{margin-top:.5rem}
+form{background:#fff;border-radius:20px;padding:1.6rem;box-shadow:0 10px 30px #0002;display:grid;gap:.85rem}
+label{font-size:.85rem;font-weight:700}input,textarea,select{width:100%;padding:.8rem;border:1.5px solid #0003;border-radius:12px;font:inherit;background:var(--bg)}
+input:focus,textarea:focus,select:focus{outline:3px solid var(--acc);border-color:transparent}
+.bigscore{font-family:var(--disp);font-size:5rem;color:var(--pri);line-height:1}
+footer{background:var(--dark);color:#fff;padding:2.6rem 0 2rem;font-size:.9rem}footer a{color:var(--acc)}
+.stickycta{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:.6rem;padding:.65rem .8rem;background:color-mix(in srgb,var(--dark) 94%,transparent);backdrop-filter:blur(8px)}
+.stickycta a{flex:1;text-align:center;text-decoration:none;font-weight:800;padding:.85rem .4rem;border-radius:14px;background:var(--acc);color:var(--dark)}
+.stickycta a.alt2{background:#fff;color:var(--dark)}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s cubic-bezier(.2,.7,.3,1)}.reveal.in{opacity:1;transform:none}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;margin-top:1.6rem;text-align:center}
+.stat{background:#fff;border-radius:18px;padding:1.3rem;box-shadow:0 6px 20px #0001}.stat b{font-family:var(--disp);font-size:2rem;color:var(--pri);display:block}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem;margin-top:1.6rem}
+.step{position:relative;background:linear-gradient(160deg,#fff,var(--soft));border-radius:22px;padding:1.8rem 1.5rem;overflow:hidden}
+.step i{font-style:normal;font-family:var(--disp);font-size:4.2rem;color:var(--acc);opacity:.45;position:absolute;right:.6rem;top:-.4rem}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-top:1.6rem}
+.gal{min-height:190px;border-radius:20px;display:grid;place-items:center;text-align:center;padding:1.2rem;color:#fff;background:linear-gradient(150deg,var(--pri),var(--dark));position:relative;overflow:hidden;transition:.3s}
+.gal:hover{transform:scale(1.03) rotate(-.5deg)}.gal:nth-child(2n){background:linear-gradient(150deg,var(--acc),var(--pri));color:var(--dark)}
+.gal span{font-size:.82rem;background:#0006;color:#fff;padding:.4rem .8rem;border-radius:999px}
+.banner{border-radius:28px;padding:2.6rem;background:linear-gradient(120deg,var(--pri),var(--dark));color:#fff;text-align:center;box-shadow:0 22px 44px #0003}
+.banner h2{color:#fff}.banner h2 em{color:var(--acc)}
+body.v1 .hero .wrap{direction:rtl}body.v1 .hero .wrap>*{direction:ltr}body.v1 .art{border-radius:50% 50% 28px 28px/38% 38% 28px 28px}body.v1 .card{border-radius:6px 26px 6px 26px}
+body.v2 h1{text-transform:uppercase;letter-spacing:-.01em}body.v2 .art{border-radius:12px;transform:rotate(1.2deg)}body.v2 .card{border-top:0;border-left:6px solid var(--acc);border-radius:14px}body.v2 .btn{border-radius:14px}
+body.v0 .art{border-radius:28px 90px 28px 90px}body.v0 .card:nth-child(2n){transform:translateY(10px)}body.v0 .card:nth-child(2n):hover{transform:translateY(2px)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body class="v0">
+<div class="demo">Demo-Entwurf — nicht die offizielle Website von Domenico. Platzhalter werden mit dem Inhaber durch echte Inhalte ersetzt.</div>
+<nav><div class="wrap"><a class="logo" href="#start"><i>D</i>Domenico</a>
+<div class="links"><a href="#highlights">Highlights</a><a href="#ueber-uns">Über uns</a><a href="#karte">Karte</a><a href="#bewertungen">Bewertungen</a><a href="#ihre-website">Ihre Website</a><a href="#kontakt">Kontakt</a></div></div></nav>
+<header class="hero" id="start"><div class="wrap"><div class="reveal in">
+<p class="eyebrow">Hagen-Haspe · Eis aus eigener Herstellung — seit 1995</p><h1>Eis aus eigener Herstellung. <em>Seit 1995.</em></h1><p class="lead">Fast drei Jahrzehnte Eis-Handwerk in Hagen-Haspe: vom Domenico-Becher bis zum Amarena-Becher — dazu Kuchen, Waffeln, Tiramisu und eine beheizte Terrasse.</p>
+<div class="rating"><span class="stars">★★★★★</span><b>5,0</b><span>aus 45 Bewertungen (Places 4,98/45)</span><span class="openbadge" id="openbadge"><span class="dot"></span>Öffnungszeiten prüfen …</span></div>
+<div class="ctas"><a class="btn" href="tel:+4923316256813">☎ 02331 6256813 anrufen</a><a class="btn ghost" href="#karte">Highlights ansehen</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Eiscafé+Domenico+Haspe+Voerderstraße+9,+58135+Hagen+(Haspe)" target="_blank" rel="noopener">Route planen</a></div>
+<p style="margin-top:1rem;font-size:.9rem">📍 Voerderstraße 9, 58135 Hagen (Haspe)</p></div>
+<div class="art reveal in"><div class="badge"><svg viewBox="0 0 100 100"><defs><path id="circ" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><text><textPath href="#circ">DOMENICO · HAGEN-HASPE · </textPath></text></svg><div class="core">5,0 ★</div></div>
+<div><div class="motif">D</div><p>[Foto-Platzhalter: Hier gehört Ihr echtes Foto hin — Ihr Lokal, Ihre Spezialität, Ihr Team. Keine Stockfotos, keine fremden Bilder.]</p></div></div>
+</div></header>
+<div class="marquee" aria-hidden="true"><div><span>✦ Seit 1995</span><span>✦ Eigene Herstellung</span><span>✦ Beheizte Terrasse</span><span>✦ Vegan &amp; glutenfrei möglich</span><span>✦ Barrierefrei</span><span>✦ Hagen-Haspe</span><span>✦ Seit 1995</span><span>✦ Eigene Herstellung</span><span>✦ Beheizte Terrasse</span><span>✦ Vegan &amp; glutenfrei möglich</span><span>✦ Barrierefrei</span><span>✦ Hagen-Haspe</span></div></div>
+<section id="highlights"><div class="wrap"><p class="eyebrow">Warum Gäste kommen</p><h2>Vier Gründe, <em>heute</em> vorbeizukommen</h2><div class="grid"><article class="card reveal"><div class="num">01</div><h3>Seit 1995</h3><p>Eis aus eigener Herstellung — Erfahrung, die man schmeckt.</p></article><article class="card reveal"><div class="num">02</div><h3>Beheizte Terrasse</h3><p>Draußen sitzen, auch wenn es kühler wird.</p></article><article class="card reveal"><div class="num">03</div><h3>Für alle</h3><p>Glutenfrei, vegan und laktosefrei möglich — barrierefrei dazu.</p></article><article class="card reveal"><div class="num">04</div><h3>Mehr als Eis</h3><p>Kuchen, Käsekuchen, Tiramisu, Waffeln, Shakes, Kaffee &amp; Tee.</p></article></div></div></section>
+<section class="alt" id="ueber-uns"><div class="wrap split"><div class="reveal"><p class="eyebrow">Über uns</p><h2>Ein Hasper Original seit 1995</h2><p class="lead">Seit 1995 machen wir unser Eis selbst — und unsere Gäste danken es mit Bestnoten. Außenbereich mit beheizter Terrasse, kostenloses WLAN, barrierefrei und alles auch zum Mitnehmen. Auch glutenfrei, vegan und laktosefrei möglich.</p>
+<div class="ctas"><a class="btn" href="tel:+4923316256813">Tisch &amp; Fragen: 02331 6256813</a></div></div>
+<div class="art reveal" style="min-height:300px"><div><div class="motif" style="font-size:4.5rem">D</div><p>[Foto-Platzhalter: Gastraum / Außenansicht — echtes Foto des Inhabers]</p></div></div></div></section>
+<section id="karte"><div class="wrap"><p class="eyebrow">Aus unserer Küche</p><h2>Highlights, die <em>Hunger machen</em></h2>
+<p class="lead">Eine Auswahl unserer Spezialitäten. Die vollständige Karte mit Preisen ergänzen wir gemeinsam — hier wird nichts erfunden.</p><div class="grid"><article class="card reveal"><span class="tag">Klassiker</span><h3>Domenico-Becher</h3><p>Der Klassiker des Hauses — unser Namensgeber.</p><div class="ph">[Foto-Platzhalter: echtes Foto &amp; Preis ergänzen]</div></article><article class="card reveal"><span class="tag">Klassiker</span><h3>Amarena-Becher</h3><p>Mit Amarena-Kirschen — süß, fruchtig, unverwechselbar.</p><div class="ph">[Foto-Platzhalter: echtes Foto &amp; Preis ergänzen]</div></article><article class="card reveal"><span class="tag">Fruchtig</span><h3>Erdbeer-Becher</h3><p>Fruchtig und frisch, der Sommer im Becher.</p><div class="ph">[Foto-Platzhalter: echtes Foto &amp; Preis ergänzen]</div></article><article class="card reveal"><span class="tag">Nussig</span><h3>Haselnuss-Becher</h3><p>Nussig-cremig für alle Haselnuss-Fans.</p><div class="ph">[Foto-Platzhalter: echtes Foto &amp; Preis ergänzen]</div></article><article class="card reveal"><span class="tag">Saison</span><h3>Sommer-Becher</h3><p>Leicht für warme Tage.</p><div class="ph">[Foto-Platzhalter: echtes Foto &amp; Preis ergänzen]</div></article><article class="card reveal"><span class="tag">Café</span><h3>Kuchen &amp; Waffeln</h3><p>Käsekuchen, Tiramisu, Waffeln, Milchshakes, Kaffee &amp; Tee.</p><div class="ph">[Foto-Platzhalter: echtes Foto &amp; Preis ergänzen]</div></article></div></div></section>
+<section class="dark" id="bewertungen"><div class="wrap split"><div class="reveal"><p class="eyebrow" style="color:var(--acc)">Gäste-Stimmen</p><h2>Was Ihre Gäste <em>schon wissen</em></h2>
+<p>Diese Bewertung ist echt und öffentlich nachprüfbar — keine erfundenen Zitate, keine gekauften Sterne. Echte Gästestimmen ergänzen wir mit Erlaubnis der Verfasser.</p>
+<div class="ph" style="border-color:#fff5">[Platzhalter: 2–3 echte Bewertungs-Zitate mit Erlaubnis einfügen]</div></div>
+<div class="reveal" style="text-align:center"><div class="bigscore" id="score" data-v="5.0">0,0</div><div class="stars" style="font-size:1.8rem">★★★★★</div>
+<p><strong>5,0 von 5</strong> aus 45 Bewertungen (Places 4,98/45)</p><div class="ctas" style="justify-content:center"><a class="btn" href="tel:+4923316256813">Selbst erleben: anrufen</a></div></div></div></section>
+
+<section><div class="wrap"><p class="eyebrow">Ihr Besuch</p><h2>In drei Schritten <em>bei uns</em></h2><div class="steps">
+<article class="step reveal"><i>1</i><h3>Entdecken</h3><p>Highlights, Öffnungszeiten und Bewertungen auf einen Blick — Sie wissen sofort, ob wir zu Ihrem Moment passen.</p></article>
+<article class="step reveal"><i>2</i><h3>Anrufen oder anfragen</h3><p>Ein Tipp auf den Anruf-Button oder das kurze Formular — Reservierung, Feier oder Frage, ohne Warteschleife im Portal.</p></article>
+<article class="step reveal"><i>3</i><h3>Genießen &amp; wiederkommen</h3><p>Route öffnen, ankommen, genießen. Und wenn es Ihnen gefallen hat: Eine Bewertung hilft dem nächsten Gast.</p></article></div>
+<div class="stats reveal"><div class="stat"><b>5,0 ★</b>Bewertungen (Places 4,98/45)</div><div class="stat"><b>45</b>Bewertungen gesamt</div><div class="stat"><b>Hagen-Haspe</b>Unser Zuhause</div><div class="stat"><b>1 Tipp</b>Anruf &amp; Route</div></div></div></section>
+<section class="alt"><div class="wrap"><p class="eyebrow">Ein Blick hinein</p><h2>Echte Fotos schlagen <em>jede Beschreibung</em></h2>
+<p class="lead">Diese Flächen warten auf Ihre echten Bilder — Ihr Lokal, Ihre Spezialitäten, Ihr Team. Ehrlich fotografiert wirkt stärker als jedes Stockfoto.</p>
+<div class="gallery"><div class="gal reveal"><span>[Foto-Platzhalter: Außenansicht]</span></div><div class="gal reveal"><span>[Foto-Platzhalter: Spezialität des Hauses]</span></div><div class="gal reveal"><span>[Foto-Platzhalter: Gastraum / Atmosphäre]</span></div><div class="gal reveal"><span>[Foto-Platzhalter: Team / Inhaber]</span></div></div>
+<div class="banner reveal" style="margin-top:2rem"><p class="eyebrow" style="color:var(--acc)">Hagen-Haspe</p><h2>Eis aus eigener Herstellung. <em>Seit 1995.</em></h2><p style="max-width:38em;margin:auto">Eis aus eigener Herstellung — seit 1995 — 5,0 Sterne aus 45 Bewertungen (Places 4,98/45). Rufen Sie an oder kommen Sie einfach vorbei.</p>
+<div class="ctas" style="justify-content:center"><a class="btn" href="tel:+4923316256813">☎ 02331 6256813</a><a class="btn ghost" style="color:#fff!important;border-color:#fff" href="#kontakt">Anfrage senden</a></div></div></div></section>
+<section id="ihre-website"><div class="wrap"><p class="eyebrow">Für den Inhaber</p><h2>Eine Website, die für <em>Domenico</em> arbeitet</h2>
+<p class="lead">Sie haben die Bewertungen, die Spezialitäten und die Stammgäste. Was fehlt, ist der Ort, an dem neue Gäste Sie finden, Ihnen vertrauen und anrufen — ohne Portal dazwischen. Genau dafür ist dieser Entwurf gebaut:</p>
+<div class="grid"><article class="card reveal"><div class="num">01</div><h3>Seit 1995 — und unsichtbar online</h3><p>Fast 30 Jahre Handwerk verdienen mehr als einen Verzeichnis-Eintrag. Ihre Geschichte wird hier zur Marke.</p></article><article class="card reveal"><div class="num">02</div><h3>Bestnoten als Beweis</h3><p>45 Bewertungen nahe der 5,0 — prominent gezeigt, direkt neben Anruf und Route.</p></article><article class="card reveal"><div class="num">03</div><h3>Becher mit Namen verkaufen</h3><p>Domenico-, Amarena-, Haselnuss-Becher: Mit echten Fotos wird daraus eine Karte, die Appetit macht.</p></article><article class="card reveal"><div class="num">04</div><h3>Beheizte Terrasse = längere Saison</h3><p>Ihr Alleinstellungsmerkmal für kühle Tage gehört in die Überschrift, nicht ins Kleingedruckte.</p></article><article class="card reveal"><div class="num">05</div><h3>Für alle Gäste da</h3><p>Vegan, glutenfrei, laktosefrei, barrierefrei — diese Kundschaft sucht aktiv und findet künftig Sie.</p></article><article class="card reveal"><div class="num">06</div><h3>Haspe sucht, Domenico erscheint</h3><p>Lokale Suche entscheidet in Sekunden. Eine schnelle, mobile Website gewinnt diesen Moment.</p></article></div>
+<p class="reveal" style="margin-top:1.6rem"><strong>So geht es weiter:</strong> 1) Wir ersetzen Platzhalter durch Ihre echten Fotos, Karte und Preise. 2) Die Seite geht unter Ihrer eigenen Adresse online — schnell, mobil, mit lokaler Google-Sichtbarkeit. 3) Sie pflegen Zeiten und Angebote jederzeit selbst. Unverbindlich ansehen, in Ruhe entscheiden.</p></div></section>
+<section class="alt" id="faq"><div class="wrap"><p class="eyebrow">Gut zu wissen</p><h2>Häufige <em>Fragen</em></h2><details class="reveal"><summary>Seit wann gibt es Sie?</summary><p>Seit 1995 — Eis aus eigener Herstellung in Hagen-Haspe.</p></details><details class="reveal"><summary>Gibt es veganes oder glutenfreies Eis?</summary><p>Ja, glutenfrei, vegan und laktosefrei ist möglich — sprechen Sie uns an.</p></details><details class="reveal"><summary>Kann man draußen sitzen?</summary><p>Ja, Außenbereich mit beheizter Terrasse.</p></details><details class="reveal"><summary>Ist es barrierefrei?</summary><p>Ja, barrierefreier Zugang und kostenloses WLAN gehören dazu.</p></details><details class="reveal"><summary>Gibt es auch Kuchen?</summary><p>Ja — Kuchen, Käsekuchen, Tiramisu und Waffeln gibt es auch.</p></details></div></section>
+<section id="kontakt"><div class="wrap split"><div class="reveal"><p class="eyebrow">Besuch &amp; Kontakt</p><h2>Kommen Sie <em>vorbei</em></h2>
+<p class="lead"><strong>Eiscafé Domenico Haspe</strong><br>Voerderstraße 9, 58135 Hagen (Haspe)<br>☎ <a href="tel:+4923316256813">02331 6256813</a><br>✉ <a href="mailto:Omer.kuren36@gmail.com">Omer.kuren36@gmail.com</a></p>
+<table style="margin-top:1.2rem"><tr><td>Montag – Samstag</td><td>10:00–20:00 Uhr</td></tr><tr><td>Sonntag</td><td>12:00–20:00 Uhr</td></tr></table><p style="margin-top:.8rem;font-size:.9rem">Außenbereich &amp; beheizte Terrasse, kostenloses WLAN, barrierefrei, zum Mitnehmen.</p>
+<div class="ctas"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Eiscafé+Domenico+Haspe+Voerderstraße+9,+58135+Hagen+(Haspe)" target="_blank" rel="noopener">Route in Google Maps</a><a class="btn ghost" href="tel:+4923316256813">Jetzt anrufen</a></div></div>
+<form class="reveal" action="mailto:Omer.kuren36@gmail.com" method="post" enctype="text/plain"><h3 style="font-family:var(--disp);color:var(--pri);font-size:1.4rem">Anfrage senden</h3>
+<label>Ihr Name<input name="Name" required placeholder="Max Mustermann"></label>
+<label>Telefon oder E-Mail<input name="Kontakt" required placeholder="Wie erreichen wir Sie?"></label>
+<label>Anliegen<select name="Anliegen"><option>Reservierung</option><option>Feier / Gruppe</option><option>Catering / Bestellung</option><option>Sonstige Frage</option></select></label>
+<label>Ihre Nachricht<textarea name="Nachricht" rows="4" placeholder="Datum, Personen, Wünsche …"></textarea></label>
+<button class="btn" type="submit" style="border:0;cursor:pointer;font:inherit">Anfrage per E-Mail senden</button>
+<p style="font-size:.8rem;opacity:.75">Demo-Formular: Öffnet Ihr E-Mail-Programm — es werden keine Daten gespeichert.</p></form></div></section>
+<footer><div class="wrap"><p><strong>Eiscafé Domenico Haspe</strong> · Voerderstraße 9, 58135 Hagen (Haspe) · <a href="tel:+4923316256813">02331 6256813</a></p>
+<p style="margin-top:.7rem">Demo-Entwurf — nicht die offizielle Website. Alle Angaben ohne Gewähr; Platzhalter werden vor Veröffentlichung mit dem Inhaber geprüft. [Impressum &amp; Datenschutz als Platzhalter]</p>
+<p style="margin-top:.7rem">Entwurf erstellt von Iyanu David Digital Revenue System · <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/" target="_blank" rel="noopener">Portfolio ansehen</a></p></div></footer>
+<div class="stickycta"><a href="tel:+4923316256813">☎ Anrufen</a><a class="alt2" href="https://www.google.com/maps/search/?api=1&query=Eiscafé+Domenico+Haspe+Voerderstraße+9,+58135+Hagen+(Haspe)" target="_blank" rel="noopener">Route</a><a class="alt2" href="#kontakt">Anfrage</a></div>
+<script>const HOURS=[[[10, 20]], [[10, 20]], [[10, 20]], [[10, 20]], [[10, 20]], [[10, 20]], [[12, 20]]];
+const H=HOURS;const now=new Date();let day=(now.getDay()+6)%7;const t=now.getHours()+now.getMinutes()/60;
+let open=false;for(const[a,b]of H[day])if(t>=a&&t<b)open=true;
+const el=document.getElementById('openbadge');
+if(el){el.classList.toggle('closed',!open);el.innerHTML='<span class="dot"></span>'+(open?'Jetzt geöffnet':'Gerade geschlossen — siehe Öffnungszeiten');}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(x=>io.observe(x));
+const score=document.getElementById('score');if(score){const target=parseFloat(score.dataset.v);let s=null;
+const step=ts=>{if(!s)s=ts;const p=Math.min((ts-s)/1400,1);score.textContent=(target*p).toFixed(1).replace('.',',');if(p<1)requestAnimationFrame(step)};
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){requestAnimationFrame(step);o.disconnect()}}).observe(score);}
+</script></body></html>

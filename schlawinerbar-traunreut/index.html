@@ -1,121 +1,223 @@
 <!DOCTYPE html>
-<html lang="de">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Schlawinerbar Traunreut — Burger, Bar &amp; gute Laune (Website-Entwurf)</title>
-<style>
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:Georgia,'Times New Roman',serif;background:#14100c;color:#f3e9d7;line-height:1.6}
-  .demo{background:#f5b921;color:#14100c;text-align:center;padding:.55rem 1rem;font-family:Arial,Helvetica,sans-serif;font-size:.85rem;font-weight:bold;letter-spacing:.02em}
-  header{padding:3.2rem 1.2rem 2.4rem;text-align:center;background:radial-gradient(ellipse at 50% 0%,#3a2a16 0%,#14100c 70%)}
-  header svg{width:92px;height:92px;margin-bottom:1rem}
-  h1{font-size:2.6rem;letter-spacing:.04em;color:#f5b921;text-transform:uppercase}
-  .sub{font-style:italic;color:#d8c49a;margin-top:.4rem;font-size:1.1rem}
-  .stars{margin-top:1rem;font-family:Arial,Helvetica,sans-serif;color:#f3e9d7}
-  .stars b{color:#f5b921}
-  .call{display:inline-block;margin-top:1.6rem;background:#f5b921;color:#14100c;font-family:Arial,Helvetica,sans-serif;font-weight:bold;font-size:1.1rem;padding:.85rem 1.9rem;border-radius:999px;text-decoration:none}
-  .call:hover{background:#ffc93c}
-  main{max-width:860px;margin:0 auto;padding:2rem 1.2rem 5.5rem}
-  section{margin-bottom:2.6rem}
-  h2{color:#f5b921;font-size:1.5rem;border-bottom:2px solid #3a2a16;padding-bottom:.4rem;margin-bottom:1rem;text-transform:uppercase;letter-spacing:.05em}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
-  .card{background:#1f1811;border:1px solid #3a2a16;border-radius:12px;padding:1.1rem 1.2rem}
-  .card h3{color:#f5b921;margin-bottom:.35rem;font-size:1.05rem}
-  ul{list-style:none}
-  ul li{padding:.28rem 0;border-bottom:1px dotted #3a2a16}
-  ul li:last-child{border-bottom:none}
-  table{width:100%;border-collapse:collapse;font-family:Arial,Helvetica,sans-serif}
-  td{padding:.45rem .2rem;border-bottom:1px dotted #3a2a16}
-  td:last-child{text-align:right}
-  .closed{color:#9a8560}
-  .placeholder{border:2px dashed #6b5322;border-radius:12px;padding:1.2rem;text-align:center;color:#d8c49a;font-style:italic}
-  footer{text-align:center;padding:2rem 1.2rem 6rem;color:#9a8560;font-size:.9rem;border-top:1px solid #3a2a16}
-  footer a{color:#f5b921}
-  .sticky{position:fixed;left:0;right:0;bottom:0;background:#f5b921;text-align:center;padding:.95rem;font-family:Arial,Helvetica,sans-serif;font-weight:bold;font-size:1.05rem}
-  .sticky a{color:#14100c;text-decoration:none;display:block}
-  @media(min-width:700px){.sticky{display:none}footer{padding-bottom:2.5rem}main{padding-bottom:2.5rem}}
-</style>
-</head>
+<!-- outstanding-v4 -->
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Schlawinerbar — Burger in Traunreut (Demo-Entwurf)</title>
+<meta name="description" content="Schlawinerbar in Traunreut: Burger · Bar · gute Laune. ★ 4,8 bei über 330 Google-Bewertungen. Traunwalchener Str. 1, 83301 Traunreut. Demo-Entwurf — nicht die offizielle Website.">
+<style>:root{--bg:#16130f;--ink:#f7ecd7;--pri:#e8a317;--pri2:#b23a2e;--acc:#ffd166;--dark:#0d0b08;--card:#221c13;--mut:#cbb89a;--serif:'Trebuchet MS',Verdana,sans-serif;--sans:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:76px;overflow-x:hidden}
+a{color:inherit}.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.demo{background:var(--dark);color:#fff;text-align:center;font-size:.82rem;padding:8px 14px}
+.demo b{color:var(--acc)}
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}
+.navin{display:flex;align-items:center;gap:18px;padding:13px 20px;max-width:1120px;margin:auto}
+.logo{font-family:var(--serif);font-weight:700;font-size:1.25rem;text-decoration:none;white-space:nowrap}.logo i{color:var(--pri);font-style:normal}
+.navlinks{display:flex;gap:20px;margin-left:auto;font-size:.92rem;align-items:center}.navlinks a{text-decoration:none;opacity:.85}.navlinks a:hover{opacity:1;color:var(--pri)}
+.navcall{background:var(--pri);color:#fff!important;padding:9px 18px;border-radius:99px;font-weight:700;opacity:1!important;box-shadow:0 6px 18px color-mix(in srgb,var(--pri) 45%,transparent)}
+@media(max-width:760px){.navlinks a:not(.navcall){display:none}}
+.hero{position:relative;padding:64px 0 54px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-30% -10% auto;height:560px;background:radial-gradient(420px 300px at 82% 18%,color-mix(in srgb,var(--acc) 55%,transparent),transparent 70%),radial-gradient(520px 380px at 8% 0%,color-mix(in srgb,var(--pri) 34%,transparent),transparent 70%);pointer-events:none}
+.herogrid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+@media(max-width:820px){.herogrid{grid-template-columns:1fr}}
+.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.74rem;font-weight:700;color:var(--pri)}
+h1{font-family:var(--serif);font-size:clamp(2.5rem,6.4vw,4.3rem);line-height:1.05;margin:14px 0 18px}
+h1 em,h2 em{color:var(--pri);font-style:italic}
+.lead{font-size:1.13rem;color:var(--mut);max-width:34em}
+.rating{display:flex;align-items:center;gap:12px;margin:24px 0 6px;flex-wrap:wrap}
+.stars{color:var(--acc);font-size:1.3rem;letter-spacing:3px}
+.rating b{font-size:1.25rem}.rating span{color:var(--mut)}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.btn{display:inline-block;padding:15px 28px;border-radius:99px;font-weight:700;text-decoration:none;transition:.25s;border:2px solid var(--pri)}
+.btn.pri{background:var(--pri);color:#fff;box-shadow:0 12px 28px color-mix(in srgb,var(--pri) 45%,transparent)}
+.btn.ghost{color:var(--pri);background:transparent}
+.btn:hover{transform:translateY(-3px)}
+.openbadge{display:inline-flex;gap:8px;align-items:center;margin-top:18px;font-size:.9rem;font-weight:600}
+.dot{width:10px;height:10px;border-radius:50%;background:#2e9e4f;animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(46,158,79,0)}100%{box-shadow:0 0 0 0 rgba(46,158,79,0)}}
+.art{position:relative;border-radius:200px 200px 26px 26px;background:linear-gradient(160deg,var(--pri),var(--pri2));min-height:430px;display:flex;align-items:center;justify-content:center;box-shadow:0 30px 60px color-mix(in srgb,var(--dark) 35%,transparent);overflow:hidden}
+.art:before{content:"";position:absolute;inset:16px;border:2px dashed rgba(255,255,255,.45);border-radius:190px 190px 20px 20px}
+.art .motif{font-size:8.5rem;animation:float 5s ease-in-out infinite;filter:drop-shadow(0 22px 22px rgba(0,0,0,.35))}
+@keyframes float{50%{transform:translateY(-16px) rotate(-3deg)}}
+.art .ph{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.55);color:#fff;padding:7px 16px;border-radius:99px;font-size:.8rem;white-space:nowrap}
+.badge{position:absolute;top:34px;right:14px;background:var(--acc);color:#241a08;font-weight:800;padding:10px 18px;border-radius:99px;transform:rotate(5deg);box-shadow:0 12px 24px rgba(0,0,0,.25);animation:float 6s ease-in-out infinite;z-index:2}
+.marquee{background:var(--dark);color:#fff;overflow:hidden;padding:13px 0;transform:rotate(-1deg) scale(1.02)}
+.mtrack{display:flex;gap:44px;white-space:nowrap;width:max-content;animation:scroll 26s linear infinite;font-family:var(--serif);font-size:1.05rem}
+.mtrack span:after{content:" ✦";color:var(--acc)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:72px 0}
+h2{font-family:var(--serif);font-size:clamp(1.9rem,4.4vw,2.9rem);line-height:1.15;margin:10px 0 16px}
+.sub{color:var(--mut);max-width:44em}
+.feats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:36px}
+@media(max-width:900px){.feats{grid-template-columns:repeat(2,1fr)}}@media(max-width:520px){.feats{grid-template-columns:1fr}}
+.feat{background:var(--card);border:1px solid color-mix(in srgb,var(--ink) 10%,transparent);border-radius:20px;padding:26px;transition:.3s}
+.feat:hover{transform:translateY(-6px);box-shadow:0 22px 40px color-mix(in srgb,var(--dark) 18%,transparent)}
+.feat .num{font-family:var(--serif);font-size:2rem;color:var(--pri);font-weight:700}
+.feat h3{margin:8px 0 6px}.feat p{color:var(--mut);font-size:.95rem}
+.aboutgrid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+@media(max-width:820px){.aboutgrid{grid-template-columns:1fr}}
+.aboutgrid p{color:var(--mut);margin-bottom:16px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:8px}
+.chip{border:1.5px solid color-mix(in srgb,var(--pri) 55%,transparent);color:var(--pri);padding:7px 15px;border-radius:99px;font-size:.88rem;font-weight:600;background:color-mix(in srgb,var(--pri) 7%,transparent)}
+.menuwrap{background:var(--dark);color:#f7efe2;border-radius:36px;padding:56px 0}
+.menuwrap .sub{color:#cbb9a4}.menuwrap h2 em{color:var(--acc)}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+@media(max-width:900px){.mgrid{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.mgrid{grid-template-columns:1fr}}
+.mcard{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:24px;transition:.3s}
+.mcard:hover{transform:translateY(-6px) rotate(-.4deg);background:rgba(255,255,255,.1)}
+.mcard .tag{text-transform:uppercase;letter-spacing:.18em;font-size:.7rem;color:var(--acc);font-weight:700}
+.mcard h3{font-family:var(--serif);font-size:1.3rem;margin:8px 0 6px}
+.mcard p{color:#d8c8b2;font-size:.95rem}
+.price{display:inline-block;margin-top:14px;border:1.5px dashed var(--acc);color:var(--acc);padding:4px 13px;border-radius:99px;font-size:.85rem;font-weight:700}
+.phnote{margin-top:26px;border:1.5px dashed rgba(255,255,255,.4);border-radius:16px;padding:16px 20px;color:#e6d7bf;font-size:.95rem}
+.revgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;align-items:center}
+@media(max-width:820px){.revgrid{grid-template-columns:1fr}}
+.bigscore{font-family:var(--serif);font-size:6rem;line-height:1;color:var(--pri)}
+.theme{background:var(--card);border-left:5px solid var(--acc);border-radius:0 18px 18px 0;padding:20px 24px;margin-bottom:16px;box-shadow:0 12px 28px color-mix(in srgb,var(--dark) 10%,transparent);font-size:1.05rem}
+.value{background:linear-gradient(150deg,color-mix(in srgb,var(--pri) 12%,var(--bg)),color-mix(in srgb,var(--acc) 16%,var(--bg)));border-radius:36px}
+.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+@media(max-width:900px){.vgrid{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.vgrid{grid-template-columns:1fr}}
+.vcard{background:var(--card);border-radius:20px;padding:26px;transition:.3s;border-top:5px solid var(--pri)}
+.vcard:hover{transform:translateY(-6px);box-shadow:0 24px 44px color-mix(in srgb,var(--dark) 20%,transparent)}
+.vcard .ic{font-size:1.7rem}.vcard h3{margin:10px 0 7px;font-size:1.08rem}.vcard p{color:var(--mut);font-size:.95rem}
+details{background:var(--card);border:1px solid color-mix(in srgb,var(--ink) 11%,transparent);border-radius:16px;padding:18px 22px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer;list-style:none}summary:after{content:" +";color:var(--pri);float:right;font-size:1.2rem}
+details[open] summary:after{content:" –"}details p{color:var(--mut);margin-top:10px}
+.contactgrid{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+@media(max-width:820px){.contactgrid{grid-template-columns:1fr}}
+form{background:var(--card);border-radius:24px;padding:28px;box-shadow:0 24px 48px color-mix(in srgb,var(--dark) 14%,transparent)}
+label{display:block;font-size:.88rem;font-weight:700;margin:14px 0 5px}
+input,select,textarea{width:100%;padding:13px 15px;border:1.5px solid color-mix(in srgb,var(--ink) 22%,transparent);border-radius:12px;font:inherit;background:var(--bg);color:var(--ink)}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--pri)}
+form button{width:100%;margin-top:20px;cursor:pointer;font:inherit}
+.hours{list-style:none;padding:0;margin:18px 0}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px dashed color-mix(in srgb,var(--ink) 20%,transparent)}
+.hours span{color:var(--mut)}
+footer{background:var(--dark);color:#e9dcc8;padding:52px 0 40px;text-align:center}
+footer .flogo{font-family:var(--serif);font-size:1.8rem;color:#fff}
+footer a{color:var(--acc)}footer p{margin:10px auto;max-width:44em;font-size:.94rem;color:#c9b79d}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;gap:10px;max-width:640px;margin:auto}
+.sticky a{flex:1;text-align:center;padding:16px 8px;border-radius:99px;font-weight:800;text-decoration:none;box-shadow:0 16px 34px rgba(0,0,0,.35);transition:.25s}
+.sticky a:hover{transform:translateY(-3px)}
+.sticky .call{background:var(--pri);color:#fff}.sticky .route{background:#fff;color:#222}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+.banner{position:relative;border-radius:36px;overflow:hidden;background:linear-gradient(120deg,var(--pri),var(--pri2));color:#fff;padding:64px 44px;text-align:center}
+.banner h2{color:#fff}.banner h2 em{color:var(--acc)}.banner p{max-width:38em;margin:auto;color:rgba(255,255,255,.88)}
+.banner .big{font-size:4.5rem;animation:float 6s ease-in-out infinite;display:block}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+@media(max-width:820px){.steps{grid-template-columns:1fr}}
+.step{background:var(--card);border-radius:22px;padding:30px;text-align:center;transition:.3s;border:1px solid color-mix(in srgb,var(--ink) 10%,transparent)}
+.step:hover{transform:translateY(-6px) scale(1.015);box-shadow:0 24px 44px color-mix(in srgb,var(--dark) 18%,transparent)}
+.step .n{width:56px;height:56px;margin:auto;border-radius:50%;background:var(--pri);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:1.5rem;font-weight:700;box-shadow:0 12px 24px color-mix(in srgb,var(--pri) 45%,transparent)}
+.step h3{margin:16px 0 7px}.step p{color:var(--mut);font-size:.96rem}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+@media(max-width:820px){.gal{grid-template-columns:repeat(2,1fr)}}
+.tile{border-radius:20px;min-height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#fff;text-align:center;padding:18px;transition:.35s;background:linear-gradient(150deg,var(--pri),var(--pri2))}
+.tile:nth-child(2){background:linear-gradient(150deg,var(--pri2),var(--dark))}
+.tile:nth-child(3){background:linear-gradient(150deg,var(--acc),var(--pri))}
+.tile:nth-child(4){background:linear-gradient(150deg,var(--dark),var(--pri))}
+.tile:hover{transform:translateY(-6px) rotate(-1deg) scale(1.02)}
+.tile .em{font-size:3rem}.tile span{font-size:.82rem;background:rgba(0,0,0,.45);padding:5px 13px;border-radius:99px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px;text-align:center}
+@media(max-width:820px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:var(--card);border-radius:20px;padding:26px 14px;border:1px solid color-mix(in srgb,var(--ink) 10%,transparent)}
+.stat b{font-family:var(--serif);font-size:2.1rem;color:var(--pri);display:block;line-height:1.1}
+.stat span{color:var(--mut);font-size:.9rem}
+.art{border-radius:26px 26px 120px 26px;transform:rotate(1deg)}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Schlawinerbar", "address": "Traunwalchener Str. 1, 83301 Traunreut", "telephone": "+4986693499914"}</script></head>
 <body>
-<div class="demo">⚠ Website-Entwurf (Demo) — unverbindlicher Vorschlag, noch keine offizielle Website der Schlawinerbar.</div>
+<div class="demo">Demo-Entwurf — <b>nicht die offizielle Website</b> von Schlawinerbar. Alle Angaben aus öffentlichen Einträgen; Platzhalter sind markiert.</div>
+<nav><div class="navin"><a class="logo" href="#top">Schlawinerbar <i>✦</i></a>
+<div class="navlinks"><a href="#speisekarte">Speisekarte</a><a href="#ueber-uns">Über uns</a><a href="#bewertungen">Bewertungen</a><a href="#ihre-website">Ihre Website</a><a href="#kontakt">Kontakt</a><a class="navcall" href="tel:+4986693499914">☎ 08669 3499914</a></div></div></nav>
+<header class="hero" id="top"><div class="wrap herogrid">
+<div><div class="eyebrow">Burger · Bar · gute Laune</div><h1>Burger, Bar<br>& <em>gute Laune.</em></h1><p class="lead">Saftige Burger, hausgemachte Bacon Jam, Cocktails und Craft Beer — mitten in Traunreut. Locker, lecker und bis spät in die Nacht: Mittwoch bis Samstag.</p>
+<div class="rating"><span class="stars">★★★★★</span><b>4,8</b><span>bei über 330 Google-Bewertungen auf Google</span></div>
+<div class="ctas"><a class="btn pri" href="tel:+4986693499914">☎ Tisch reservieren</a><a class="btn ghost" href="#speisekarte">Speisekarte entdecken</a></div>
+<div class="openbadge" id="openbadge"></div></div>
+<div class="art reveal"><div class="badge">★ 4,8 · über 330 Bewertungen</div><div class="motif" aria-hidden="true">🍔</div><div class="ph">[Foto: Ihr Boom Bacon Jam Burger]</div></div>
+</div></header>
+<div class="marquee" aria-hidden="true"><div class="mtrack"><span>Boom Bacon Jam</span><span>Candy Bacon</span><span>Fried Chicken Miso Style</span><span>Cocktails</span><span>Craft Beer</span><span>Biergarten</span><span>Boom Bacon Jam</span><span>Candy Bacon</span><span>Fried Chicken Miso Style</span><span>Cocktails</span><span>Craft Beer</span><span>Biergarten</span></div></div>
+<section><div class="wrap"><div class="eyebrow reveal">Warum Schlawinerbar</div><h2 class="reveal">Vier Gründe, <em>wiederzukommen.</em></h2>
+<div class="feats"><article class="feat reveal"><div class="num">01</div><h3>Burger mit Handschrift</h3><p>Beef Burger, Cheeseburger und der „Doppelt Käse – Boom Bacon Jam“.</p></article><article class="feat reveal"><div class="num">02</div><h3>Schlawiner-Spezialitäten</h3><p>Hausgemachte Bacon Jam, Candy Bacon, Fried Chicken Miso Style, Pinsa.</p></article><article class="feat reveal"><div class="num">03</div><h3>Bar bis spät</h3><p>Cocktails, Craft Beer und Milkshakes — freitags und samstags bis 02:00 Uhr.</p></article><article class="feat reveal"><div class="num">04</div><h3>Für alle was dabei</h3><p>Vegan, vegetarisch und koreanische Einflüsse auf der Karte.</p></article></div></div></section>
+<section id="ueber-uns" style="padding-top:10px"><div class="wrap aboutgrid">
+<div class="reveal"><div class="eyebrow">Über uns</div><h2>Hier wird's locker, <em>lecker und lang.</em></h2><div class="chips"><span class="chip">Biergarten</span><span class="chip">Private Feiern</span><span class="chip">Barrierefrei</span><span class="chip">Parkplätze</span><span class="chip">Zum Mitnehmen</span><span class="chip">Kostenloses WLAN</span><span class="chip">Hunde willkommen</span><span class="chip">Apple Pay &amp; Karten</span></div></div>
+<div class="reveal"><p>Willkommen in der Franz Robert Schlawinerbar: saftige Burger, hausgemachte Bacon Jam, Cocktails und Craft Beer — mitten in Traunreut.</p><p>Ob gemütlicher Abend mit Freunden, Geburtstag oder einfach ein richtig guter Burger: Auch vegan und vegetarisch kommen Sie nicht zu kurz, und koreanische Einflüsse sorgen für den besonderen Dreh. Über 330 Google-Bewertungen mit 4,8 Sternen — die Gäste wissen, warum.</p><p><b>Traunwalchener Str. 1, 83301 Traunreut</b> · <a href="tel:+4986693499914">08669 3499914</a></p></div>
+</div></section>
+<section id="speisekarte" style="padding-top:10px"><div class="wrap"><div class="menuwrap"><div class="wrap">
+<div class="eyebrow reveal" style="color:var(--acc)">Aus unserer Küche</div><h2 class="reveal">Was auf den <em>Teller</em> kommt.</h2>
+<p class="sub reveal">Eine Auswahl aus dem, wofür Gäste Schlawinerbar lieben. Die vollständige Speisekarte mit Preisen und Ihren eigenen Fotos ergänzen wir gemeinsam — Platzhalter sind ehrlich markiert.</p>
+<div class="mgrid"><article class="mcard reveal"><div class="tag">Burger</div><h3>Doppelt Käse „Boom Bacon Jam“</h3><p>Mit hausgemachter Bacon Jam.</p><span class="price">[Preis]</span></article><article class="mcard reveal"><div class="tag">Burger</div><h3>Beef Burger &amp; Cheeseburger</h3><p>Die Klassiker, saftig gegrillt.</p><span class="price">[Preis]</span></article><article class="mcard reveal"><div class="tag">Spezial</div><h3>Candy Bacon</h3><p>Süß, salzig, unwiderstehlich.</p><span class="price">[Preis]</span></article><article class="mcard reveal"><div class="tag">Spezial</div><h3>Fried Chicken Miso Style</h3><p>Koreanischer Dreh auf der Karte.</p><span class="price">[Preis]</span></article><article class="mcard reveal"><div class="tag">Küche</div><h3>Pinsa &amp; Weißwurst</h3><p>Von Italien bis Bayern.</p><span class="price">[Preis]</span></article><article class="mcard reveal"><div class="tag">Bar</div><h3>Cocktails, Craft Beer, Milkshakes</h3><p>Bis spät in die Nacht.</p><span class="price">[Preis]</span></article></div>
+<div class="phnote reveal">[Platzhalter: vollständige Speisekarte mit Preisen, Tageskarte und eigene Fotos Ihrer Gerichte — wird mit Ihnen gefüllt, nichts wird erfunden.]</div>
+<div class="ctas reveal"><a class="btn pri" href="tel:+4986693499914">☎ 08669 3499914 anrufen</a></div>
+</div></div></div></section>
+<section id="bewertungen"><div class="wrap revgrid">
+<div class="reveal"><div class="eyebrow">Gäste-Bewertungen</div><div class="bigscore">4,8</div>
+<div class="stars">★★★★★</div><p class="sub">über 330 Google-Bewertungen auf Google — verifiziert aus öffentlichen Einträgen, keine erfundenen Zitate.</p>
+<div class="ctas"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Schlawinerbar%20Traunwalchener%20Str.%201%2C%2083301%20Traunreut" target="_blank" rel="noopener">Bewertungen auf Google lesen</a></div></div>
+<div><div class="theme reveal">4,8 Sterne bei über 330 Google-Bewertungen.</div><div class="theme reveal">Hausgemachte Bacon Jam und der Boom-Burger sind die Markenzeichen des Hauses.</div><div class="theme reveal">Waren Sie schon bei uns? Wir freuen uns über Ihre ehrliche Google-Bewertung — sie hilft anderen Gästen und uns.</div></div>
+</div></section>
 
-<header>
-  <svg viewBox="0 0 100 100" aria-hidden="true">
-    <path d="M12 42 Q50 8 88 42 Z" fill="#f5b921"/>
-    <rect x="10" y="47" width="80" height="7" rx="3.5" fill="#7fb069"/>
-    <rect x="12" y="58" width="76" height="9" rx="4.5" fill="#a0522d"/>
-    <path d="M12 72 Q50 92 88 72 L88 76 Q50 96 12 76 Z" fill="#f5b921"/>
-    <circle cx="34" cy="30" r="2.4" fill="#14100c"/><circle cx="50" cy="24" r="2.4" fill="#14100c"/><circle cx="66" cy="30" r="2.4" fill="#14100c"/>
-  </svg>
-  <h1>Schlawinerbar</h1>
-  <p class="sub">Franz Robert Schlawinerbar — Burger, Bar &amp; gute Laune in Traunreut</p>
-  <p class="stars"><b>★★★★★ 4,8</b> bei über 330 Google-Bewertungen</p>
-  <a class="call" href="tel:+4986693499914">📞 Jetzt anrufen: 08669 3499914</a>
-</header>
-
-<main>
-  <section>
-    <h2>Willkommen in der Schlawinerbar</h2>
-    <p>Saftige Burger, hausgemachte Bacon Jam, Cocktails und Craft Beer — mitten in Traunreut.
-    Ob gemütlicher Abend mit Freunden, Geburtstag oder einfach ein richtig guter Burger:
-    Bei uns wird's locker, lecker und lang. Auch vegan und vegetarisch kommen bei uns nicht zu kurz,
-    und koreanische Einflüsse sorgen für den besonderen Dreh auf der Karte.</p>
-  </section>
-
-  <section>
-    <h2>Von der Karte</h2>
-    <div class="grid">
-      <div class="card"><h3>🍔 Burger</h3><p>Beef Burger, Cheeseburger und der „Doppelt Käse – Boom Bacon Jam" mit hausgemachter Bacon Jam.</p></div>
-      <div class="card"><h3>🥓 Schlawiner-Spezialitäten</h3><p>Candy Bacon, Fried Chicken Miso Style und frische Pinsa.</p></div>
-      <div class="card"><h3>🍹 Bar &amp; Getränke</h3><p>Cocktails, Craft Beer, Milkshakes, Wein und Kaffee — bis spät in die Nacht.</p></div>
-      <div class="card"><h3>🌱 Vegan &amp; vegetarisch</h3><p>Auch ohne Fleisch gibt's bei uns richtig was auf den Teller.</p></div>
-    </div>
-    <div class="placeholder" style="margin-top:1rem">Platzhalter: vollständige Speisekarte mit Preisen — wird gemeinsam mit dem Inhaber gefüllt.</div>
-  </section>
-
-  <section>
-    <h2>Öffnungszeiten</h2>
-    <table>
-      <tr><td>Montag – Dienstag</td><td class="closed">Ruhetag</td></tr>
-      <tr><td>Mittwoch</td><td>17:30 – 23:00 Uhr</td></tr>
-      <tr><td>Donnerstag</td><td>17:30 – 01:00 Uhr</td></tr>
-      <tr><td>Freitag</td><td>17:30 – 02:00 Uhr</td></tr>
-      <tr><td>Samstag</td><td>17:30 – 02:00 Uhr</td></tr>
-      <tr><td>Sonntag</td><td class="closed">Ruhetag</td></tr>
-    </table>
-  </section>
-
-  <section>
-    <h2>Gut zu wissen</h2>
-    <ul>
-      <li>🎉 Private Feiern &amp; Veranstaltungen möglich</li>
-      <li>🌿 Außenbereich / Biergarten</li>
-      <li>♿ Barrierefrei zugänglich</li>
-      <li>🅿️ Parkplätze vorhanden</li>
-      <li>🥡 Speisen auch zum Mitnehmen</li>
-      <li>📶 Kostenloses WLAN</li>
-      <li>🐶 Hunde willkommen</li>
-      <li>💳 Zahlung: bar, EC, MasterCard, VISA, Apple Pay u. v. m.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>So finden Sie uns</h2>
-    <p><strong>Schlawinerbar</strong><br>
-    Traunwalchener Str. 1<br>
-    83301 Traunreut</p>
-    <p style="margin-top:.6rem">Telefon: <a href="tel:+4986693499914" style="color:#f5b921">08669 3499914</a><br>
-    E-Mail: <a href="mailto:kontakt@franz-robert.de" style="color:#f5b921">kontakt@franz-robert.de</a></p>
-    <div class="placeholder" style="margin-top:1rem">Platzhalter: Karte &amp; Anfahrt — wird in der echten Website eingebunden.</div>
-  </section>
-</main>
-
-<footer>
-  <p>Schlawinerbar · Traunwalchener Str. 1 · 83301 Traunreut · <a href="tel:+4986693499914">08669 3499914</a></p>
-  <p style="margin-top:.5rem">Dies ist ein unverbindlicher Website-Entwurf (Demo). Alle Angaben stammen aus öffentlichen Einträgen; Speisekarte, Preise und Fotos sind Platzhalter. Impressum folgt in der echten Website.</p>
-</footer>
-
-<div class="sticky"><a href="tel:+4986693499914">📞 Anrufen: 08669 3499914</a></div>
-</body>
-</html>
+<section style="padding-top:10px"><div class="wrap">
+<div class="banner reveal"><span class="big">🍔</span><h2>Heute Abend <em>Schlawinerbar?</em></h2>
+<p>Ein Anruf genügt — wir halten Ihnen gern einen Tisch frei. Oder schreiben Sie uns Ihre Anfrage für Feiern und besondere Anlässe.</p>
+<div class="ctas" style="justify-content:center"><a class="btn pri" href="tel:+4986693499914" style="background:#fff;color:var(--pri);border-color:#fff">☎ Jetzt reservieren</a><a class="btn ghost" href="#kontakt" style="color:#fff;border-color:#fff">Anfrage schreiben</a></div></div>
+<div class="stats">
+<div class="stat reveal"><b>4,8 ★</b><span>Google-Bewertung</span></div>
+<div class="stat reveal"><b>330</b><span>und mehr Google-Bewertungen</span></div>
+<div class="stat reveal"><b>1 Tipp</b><span>zum Anrufen & Reservieren</span></div>
+<div class="stat reveal"><b>100 %</b><span>eigene Website statt Plattform</span></div></div>
+<div class="eyebrow reveal" style="margin-top:64px">So einfach geht's</div><h2 class="reveal">In drei Schritten <em>an Ihren Tisch.</em></h2>
+<div class="steps">
+<article class="step reveal"><div class="n">1</div><h3>Entdecken</h3><p>Speisekarte, Bewertungen und Öffnungszeiten — alles auf einen Blick, ohne Plattform-Umwege.</p></article>
+<article class="step reveal"><div class="n">2</div><h3>Reservieren</h3><p>Ein Tipp auf die Anruf-Taste oder das Anfrageformular — auch für Feiern und größere Gruppen.</p></article>
+<article class="step reveal"><div class="n">3</div><h3>Genießen</h3><p>Route in Google Maps öffnen, ankommen, zurücklehnen. Wir freuen uns auf Sie bei Schlawinerbar.</p></article></div>
+<div class="eyebrow reveal" style="margin-top:64px">Ein Blick ins Haus</div><h2 class="reveal">Ihre Fotos gehören <em>hierher.</em></h2>
+<p class="sub reveal">Diese Flächen sind für Ihre eigenen Bilder reserviert — Gerichte, Gastraum, Team. Ehrlich markiert statt mit fremden Stockfotos getäuscht.</p>
+<div class="gal"><div class="tile reveal"><div class="em">🍔</div><span>[Foto: Doppelt Käse „Boom Bacon Jam“]</span></div><div class="tile reveal"><div class="em">🍔</div><span>[Foto: Beef Burger &amp; Cheeseburger]</span></div><div class="tile reveal"><div class="em">🍔</div><span>[Foto: Candy Bacon]</span></div><div class="tile reveal"><div class="em">🍔</div><span>[Foto: Fried Chicken Miso Style]</span></div></div>
+</div></section>
+<section id="ihre-website" class="value" style="margin:0 14px"><div class="wrap">
+<div class="eyebrow reveal">Für den Inhaber</div><h2 class="reveal">Eine Website, die für <em>Schlawinerbar</em> arbeitet.</h2>
+<p class="sub reveal">Dieser Entwurf zeigt, wie Schlawinerbar online aussehen kann — schnell, mobil, mit Ihrer Bewertung als Vertrauensbeweis und einem Anruf-Button, der nie verschwindet. Sechs konkrete Gründe, warum sich die eigene Seite lohnt:</p>
+<div class="vgrid"><article class="vcard reveal"><div class="ic">⭐</div><h3>Die Nacht beginnt online</h3><p>Wer in Traunreut abends ausgehen will, schaut zuerst aufs Handy. Ihre Seite zeigt: Hier ist was los — bis 02:00 Uhr.</p></article><article class="vcard reveal"><div class="ic">📍</div><h3>Geburtstage &amp; Feiern</h3><p>Private Feiern lassen sich per Formular anfragen — mit Datum und Gästezahl, ohne Telefon-Pingpong.</p></article><article class="vcard reveal"><div class="ic">🍽️</div><h3>Boom Bacon Jam als Marke</h3><p>Ihr Signature-Burger gehört groß auf die Startseite. Das ist der Grund, warum Leute extra kommen.</p></article><article class="vcard reveal"><div class="ic">🎉</div><h3>Biergarten füllen</h3><p>Außenbereich, Craft Beer, Cocktails: Online erzählt, wird aus einem Sommerabend ein voller Biergarten.</p></article><article class="vcard reveal"><div class="ic">🏠</div><h3>Eigene Seite statt Plattform</h3><p>Ihre Gäste, Ihre Marke, Ihr Stil — kein fremdes Portal zwischen Ihnen und Traunreut.</p></article><article class="vcard reveal"><div class="ic">📞</div><h3>Ein Tipp zum Reservieren</h3><p>Die Anruf-Taste ist mobil immer sichtbar. Tisch sichern, bevor die Freunde da sind.</p></article></div>
+<p class="sub reveal" style="margin-top:28px">Alles in diesem Entwurf ist echt: Ihre Bewertung, Ihre Adresse, Ihre Leistungen. Was fehlt — Speisekarte, Preise, Fotos — füllen wir gemeinsam mit Ihren echten Inhalten.</p>
+</div></section>
+<section><div class="wrap"><div class="eyebrow reveal">Häufige Fragen</div><h2 class="reveal">Gut zu <em>wissen.</em></h2><details class="reveal"><summary>Wann haben Sie geöffnet?</summary><p>Mittwoch 17:30–23:00, Donnerstag 17:30–01:00, Freitag und Samstag 17:30–02:00 Uhr. Sonntag bis Dienstag Ruhetag.</p></details><details class="reveal"><summary>Gibt es vegane Gerichte?</summary><p>Ja, vegan und vegetarisch stehen auf der Karte.</p></details><details class="reveal"><summary>Kann man bei Ihnen feiern?</summary><p>Ja, private Feiern und Veranstaltungen sind möglich.</p></details><details class="reveal"><summary>Gibt es einen Außenbereich?</summary><p>Ja, Außenbereich / Biergarten. Hunde sind willkommen.</p></details><details class="reveal"><summary>Gibt es Parkplätze?</summary><p>Ja, Parkplätze vorhanden. Barrierefrei zugänglich.</p></details><details class="reveal"><summary>Wie kann ich zahlen?</summary><p>Bar, EC, MasterCard, VISA, Apple Pay und mehr.</p></details></div></section>
+<section id="kontakt" style="padding-top:10px"><div class="wrap contactgrid">
+<div class="reveal"><div class="eyebrow">Besuch & Kontakt</div><h2>Kommen Sie <em>vorbei.</em></h2>
+<p class="sub"><b>Schlawinerbar</b><br>Traunwalchener Str. 1, 83301 Traunreut<br>Telefon: <a href="tel:+4986693499914">08669 3499914</a><br>E-Mail: <a href="mailto:kontakt@franz-robert.de">kontakt@franz-robert.de</a></p>
+<ul class="hours"><li><span>Montag–Dienstag</span><b>Ruhetag</b></li><li><span>Mittwoch</span><b>17:30–23:00</b></li><li><span>Donnerstag</span><b>17:30–01:00</b></li><li><span>Freitag–Samstag</span><b>17:30–02:00</b></li><li><span>Sonntag</span><b>Ruhetag</b></li></ul>
+<div class="ctas"><a class="btn pri" href="tel:+4986693499914">☎ Jetzt anrufen</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Schlawinerbar%20Traunwalchener%20Str.%201%2C%2083301%20Traunreut" target="_blank" rel="noopener">📍 Route in Google Maps</a></div>
+<p class="sub" style="margin-top:16px;font-size:.9rem">[Platzhalter: Karte, Anfahrt und Parkhinweise werden in der echten Website eingebunden. Impressum & Datenschutz folgen mit dem Inhaber.]</p></div>
+<form id="enquiry" class="reveal"><h3 style="font-family:var(--serif);font-size:1.5rem">Anfrage senden</h3>
+<p class="sub" style="font-size:.94rem">Reservierung, Feier oder Catering — schreiben Sie uns. Das Formular öffnet Ihr E-Mail-Programm (Demo, kein versteckter Versand).</p>
+<label for="f-name">Ihr Name</label><input id="f-name" name="name" required autocomplete="name">
+<label for="f-contact">Telefon oder E-Mail</label><input id="f-contact" name="contact" required>
+<label for="f-occ">Anlass</label><select id="f-occ" name="occasion"><option>Tischreservierung</option><option>Private Feier / Hochzeit</option><option>Catering</option><option>Sonstige Anfrage</option></select>
+<label for="f-date">Wunschtermin</label><input id="f-date" name="date" type="date">
+<label for="f-guests">Personen</label><input id="f-guests" name="guests" type="number" min="1" placeholder="z. B. 4">
+<label for="f-msg">Nachricht</label><textarea id="f-msg" name="msg" rows="4" placeholder="Was dürfen wir für Sie tun?"></textarea>
+<button class="btn pri" type="submit">Anfrage per E-Mail senden</button></form>
+</div></section>
+<footer><div class="wrap"><div class="flogo">Schlawinerbar</div>
+<p>Traunwalchener Str. 1, 83301 Traunreut · <a href="tel:+4986693499914">08669 3499914</a> · <a href="mailto:kontakt@franz-robert.de">kontakt@franz-robert.de</a></p>
+<p>Demo-Entwurf — nicht die offizielle Website. Alle Angaben stammen aus öffentlichen Einträgen und werden vor einer Veröffentlichung gemeinsam mit dem Inhaber geprüft. [Impressum] · [Datenschutz]</p>
+<p>Entwurf erstellt von Iyanu David Digital Revenue System · <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/" target="_blank" rel="noopener">https://iyanudavidstandardteckhome.github.io/Revenue-System/</a></p>
+</div></footer>
+<div class="sticky"><a class="call" href="tel:+4986693499914">☎ Anrufen</a><a class="route" href="https://www.google.com/maps/search/?api=1&query=Schlawinerbar%20Traunwalchener%20Str.%201%2C%2083301%20Traunreut" target="_blank" rel="noopener">📍 Route</a><a class="route" href="#kontakt">✉️ Anfrage</a></div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const H=[[], [], [[17.5, 23]], [[17.5, 25]], [[17.5, 26]], [[17.5, 26]], []];
+(function(){const el=document.getElementById('openbadge');if(!el)return;
+ if(!H){el.innerHTML='🕐 Öffnungszeiten: bitte telefonisch erfragen';return}
+ const now=new Date();let day=(now.getDay()+6)%7;let t=now.getHours()+now.getMinutes()/60;
+ const check=(d,tt)=>{const s=H[d];if(!s)return null;return s.some(x=>tt>=x[0]&&tt<x[1])};
+ let open=check(day,t);
+ if(open===null){el.innerHTML='🕐 Öffnungszeiten heute: bitte telefonisch erfragen';return}
+ if(!open){const y=H[(day+6)%7];if(y&&y.some(x=>x[1]>24&&t+24<x[1]))open=true}
+ el.innerHTML=open?'<span class="dot"></span> Jetzt geöffnet — kommen Sie gern vorbei':'○ Aktuell geschlossen — wir freuen uns auf Ihren nächsten Besuch';
+})();
+document.getElementById('enquiry').addEventListener('submit',function(e){e.preventDefault();
+ const f=new FormData(this);const body=['Name: '+(f.get('name')||''),'Telefon/E-Mail: '+(f.get('contact')||''),'Anlass: '+(f.get('occasion')||''),'Wunschtermin: '+(f.get('date')||''),'Personen: '+(f.get('guests')||''),'','Nachricht:',(f.get('msg')||'')].join('\n');
+ location.href='mailto:kontakt@franz-robert.de?subject='+encodeURIComponent('Anfrage über die Website — Schlawinerbar')+'&body='+encodeURIComponent(body);});
+</script></body></html>

@@ -1,78 +1,240 @@
 <!DOCTYPE html>
+<!-- outstanding-v4 -->
 <html lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cafe Nostalgie Frankfurt — Frühstück, Torten &amp; Kaffee in Bockenheim</title>
-<meta name="description" content="Cafe Nostalgie in der Schloßstraße 87, Frankfurt-Bockenheim: Frühstückscafé mit Kaffeespezialitäten, selbstgebackenen Torten und griechischen Spezialitäten.">
+<title>Cafe Nostalgie Frankfurt — Frankfurt-Bockenheim | Frühstückscafé · Tortenkunst · Kaffeespezialitäten | Demo-Entwurf</title>
+<meta name="description" content="Cafe Nostalgie Frankfurt in Frankfurt-Bockenheim: Frühstückscafé · Tortenkunst · Kaffeespezialitäten. 4,9 Sterne bei über 370 Google-Bewertungen. Demo-Entwurf — nicht die offizielle Website.">
 <style>
-  :root{--sepia:#f6efe3;--brown:#5b4632;--olive:#6b7248;--gold:#b08a3c;--ink:#33291d}
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:Georgia,'Times New Roman',serif;background:var(--sepia);color:var(--ink);line-height:1.65}
-  .demo{background:var(--brown);color:#f1e4cb;text-align:center;padding:.55rem 1rem;font-family:Verdana,sans-serif;font-size:.8rem;letter-spacing:.04em}
-  header{text-align:center;padding:3rem 1.2rem 2.2rem;border-bottom:3px double var(--gold)}
-  header svg{width:90px;height:60px}
-  h1{font-size:2.6rem;font-weight:normal;color:var(--brown)}
-  .sub{font-style:italic;color:var(--olive);font-size:1.12rem;margin-top:.3rem}
-  .stars{margin-top:1rem;font-family:Verdana,sans-serif;font-size:.9rem}
-  .stars b{color:var(--gold)}
-  nav{display:flex;gap:1.4rem;justify-content:center;flex-wrap:wrap;padding:.9rem;font-family:Verdana,sans-serif;font-size:.85rem;text-transform:uppercase;letter-spacing:.12em}
-  nav a{color:var(--brown);text-decoration:none}
-  main{max-width:880px;margin:0 auto;padding:1.6rem 1.2rem 3rem}
-  section{margin-bottom:2.6rem}
-  h2{font-weight:normal;font-size:1.7rem;color:var(--brown);margin-bottom:.8rem}
-  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
-  .card{background:#fffdf7;border:1px solid #e3d5ba;border-radius:6px;padding:1.2rem}
-  .card h3{font-weight:normal;color:var(--olive);margin-bottom:.4rem}
-  table{width:100%;border-collapse:collapse;background:#fffdf7;border:1px solid #e3d5ba}
-  td{padding:.55rem 1rem;border-bottom:1px solid var(--sepia)}
-  td:last-child{text-align:right}
-  .call{display:inline-block;background:var(--olive);color:#fff;text-decoration:none;padding:.85rem 1.8rem;border-radius:999px;font-family:Verdana,sans-serif;font-size:1rem}
-  .ph{color:#97835f;font-style:italic}
-  footer{text-align:center;padding:2rem 1.2rem;border-top:3px double var(--gold);font-size:.9rem}
-  footer a{color:var(--olive)}
+:root{--bg:#f7efe0;--ink:#332619;--p:#6b5a2a;--a:#a33e2a;--soft:#efe0c3;--line:#e0cfa8;--rad:14px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Georgia,'Palatino Linotype',serif;background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:78px;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+#progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--a),var(--p));width:0;z-index:99}
+.demo-bar{background:var(--ink);color:var(--bg);text-align:center;font-family:Georgia,Arial,sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;padding:9px 14px}
+nav{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--bg) 92%,white);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 20px;max-width:1180px;margin:0 auto}
+.logo{font-size:clamp(19px,4vw,25px);font-weight:700;line-height:1.05}.logo small{display:block;font-family:Georgia,Arial,sans-serif;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--a);margin-top:3px}
+.nav-links{display:none;gap:24px;font-family:Georgia,Arial,sans-serif;font-size:12px;letter-spacing:.13em;text-transform:uppercase}
+.nav-links a{padding:5px 0;border-bottom:2px solid transparent;transition:.25s}.nav-links a:hover{border-color:var(--a);color:var(--p)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:Georgia,Arial,sans-serif;font-weight:700;font-size:14px;padding:14px 24px;border-radius:999px;border:2px solid var(--p);transition:.22s;cursor:pointer;background:transparent;color:var(--p)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.18)}.btn-dark{background:var(--p);color:#fff}.btn-dark:hover{background:var(--ink)}
+.btn-light{background:var(--bg);color:var(--p);border-color:var(--bg)}.btn-sm{padding:10px 18px;font-size:13px}
+.hero{padding:54px 0 48px;background:radial-gradient(900px 520px at 88% -10%,var(--soft),transparent 60%),radial-gradient(600px 400px at -10% 110%,var(--soft),transparent 55%),var(--bg)}
+.hero-grid{display:grid;gap:38px;align-items:center}
+.eyebrow{font-family:Georgia,Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--a);margin-bottom:18px}
+.eyebrow:before{content:"";display:inline-block;width:34px;height:2px;background:var(--a);vertical-align:middle;margin-right:12px}
+h1{font-size:clamp(42px,9vw,80px);line-height:1.0;font-weight:500;letter-spacing:-.015em}h1 em,h2 em{font-style:italic;color:var(--p)}
+.sub{font-size:19px;opacity:.82;max-width:34em;margin:22px 0 24px}
+.pill{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-family:Georgia,Arial,sans-serif;font-size:13px;font-weight:700;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.pill .stars{color:var(--a);letter-spacing:2px}
+.open-badge{display:inline-flex;align-items:center;gap:8px;margin:8px 0 0 8px;font-family:Georgia,Arial,sans-serif;font-size:13px;font-weight:700;padding:9px 14px;border-radius:999px;background:var(--soft);color:var(--p)}
+.open-badge i{width:9px;height:9px;border-radius:50%;background:#2e9e5b;box-shadow:0 0 0 4px rgba(46,158,91,.2);animation:pulse 1.8s infinite}
+.open-badge.closed i{background:#c0392b;box-shadow:0 0 0 4px rgba(192,57,43,.18);animation:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(46,158,91,.45)}70%{box-shadow:0 0 0 9px rgba(46,158,91,0)}100%{box-shadow:0 0 0 0 rgba(46,158,91,0)}}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero-art{position:relative;perspective:900px}
+.art-panel{position:relative;border-radius:var(--rad);overflow:hidden;min-height:430px;background:linear-gradient(150deg,var(--p),var(--ink));box-shadow:0 32px 64px rgba(0,0,0,.28);transition:transform .35s ease;transform-style:preserve-3d}
+.art-panel .big{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:190px;color:rgba(255,255,255,.92);text-shadow:0 24px 50px rgba(0,0,0,.4);animation:float 5s ease-in-out infinite}
+.art-panel:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 25% 20%,rgba(255,255,255,.28),transparent 45%),repeating-linear-gradient(45deg,rgba(255,255,255,.05) 0 14px,transparent 14px 28px)}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-14px) rotate(2deg)}}
+.art-cap{position:absolute;left:16px;bottom:14px;z-index:3;background:rgba(0,0,0,.55);color:#fff;font-family:Georgia,Arial,sans-serif;font-size:11px;letter-spacing:.06em;padding:7px 11px;border-radius:8px}
+.art-tag{position:absolute;right:16px;top:16px;z-index:3;background:var(--a);color:#fff;font-family:Georgia,Arial,sans-serif;font-weight:700;font-size:12px;padding:8px 13px;border-radius:999px;transform:rotate(3deg);box-shadow:0 10px 22px rgba(0,0,0,.3)}
+.badge-rot{position:absolute;right:-6px;top:-26px;width:124px;height:124px;z-index:4;filter:drop-shadow(0 12px 22px rgba(0,0,0,.3))}
+.badge-rot .spin{transform-origin:50% 50%;animation:spin 16s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.marquee{background:var(--p);color:var(--bg);overflow:hidden;padding:13px 0;transform:rotate(-.4deg) scale(1.02)}
+.marquee-track{display:flex;white-space:nowrap;width:max-content;animation:marq 28s linear infinite;font-family:Georgia,Arial,sans-serif;font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:13px}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track span{padding:0 26px}@keyframes marq{to{transform:translateX(-50%)}}
+section{padding:72px 0}.sec-head{max-width:740px;margin-bottom:38px}
+h2{font-size:clamp(33px,6vw,53px);line-height:1.06;font-weight:500}.lead{opacity:.8;font-size:17px;margin-top:14px}
+.features{display:grid;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feature{padding:28px 18px;border-bottom:1px solid var(--line);transition:.25s}.feature:last-child{border-bottom:0}
+.feature:hover{background:#fff;transform:translateX(6px)}
+.feature .num{font-size:38px;font-style:italic;color:var(--a);line-height:1}.feature h3{font-size:20px;margin:12px 0 7px}.feature p{opacity:.78;font-size:15px}
+.split{display:grid;gap:36px;align-items:center}
+.photo-ph{border:2px dashed var(--a);border-radius:var(--rad);min-height:340px;display:flex;flex-direction:column;gap:10px;align-items:center;justify-content:center;text-align:center;padding:28px;background:linear-gradient(150deg,#fff,var(--soft));font-family:Georgia,Arial,sans-serif}
+.photo-ph .ic{font-size:54px}.photo-ph b{font-size:16px}.photo-ph span{font-size:13px;opacity:.75;max-width:30em}
+.ticks{list-style:none;margin-top:20px;display:grid;gap:10px;font-family:Georgia,Arial,sans-serif;font-size:15px}
+.ticks li{padding-left:30px;position:relative}.ticks li:before{content:"✓";position:absolute;left:0;top:0;width:21px;height:21px;border-radius:50%;background:var(--p);color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center}
+.menu-grid{display:grid;gap:20px}
+.menu-card{background:#fff;border:1px solid var(--line);border-radius:var(--rad);overflow:hidden;transition:.3s}
+.menu-card:hover{transform:translateY(-7px) rotate(-.4deg);box-shadow:0 26px 46px rgba(0,0,0,.15)}
+.menu-art{height:150px;background:linear-gradient(140deg,var(--p),var(--a));position:relative;display:flex;align-items:center;justify-content:center;font-size:56px;color:rgba(255,255,255,.95)}
+.menu-art small{position:absolute;left:12px;bottom:10px;background:rgba(0,0,0,.5);color:#fff;font-family:Georgia,Arial,sans-serif;font-size:10px;letter-spacing:.06em;padding:5px 9px;border-radius:7px}
+.menu-body{padding:20px}.tag{font-family:Georgia,Arial,sans-serif;font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--a)}
+.menu-body h3{font-size:21px;margin:7px 0}.menu-body p{font-size:15px;opacity:.78}
+.price-row{display:flex;justify-content:space-between;align-items:center;margin-top:16px}
+.price{font-size:20px;font-weight:700;color:var(--p)}
+.dark{background:linear-gradient(150deg,var(--ink),var(--p));color:var(--bg);text-align:center;position:relative;overflow:hidden}
+.dark:before{content:"";position:absolute;inset:0;background:radial-gradient(700px 380px at 50% -10%,rgba(255,255,255,.16),transparent 60%)}
+.dark .wrap{position:relative}.dark h2 em{color:var(--a)}.dark p{opacity:.88;max-width:36em;margin:16px auto 26px;font-size:18px}
+.big-rating{font-size:clamp(64px,14vw,110px);line-height:1;font-weight:700}.big-stars{color:var(--a);font-size:30px;letter-spacing:8px;margin:8px 0}
+.steps{display:grid;gap:20px}.step{background:#fff;border:1px solid var(--line);border-radius:var(--rad);padding:28px;transition:.3s}
+.step:hover{transform:translateY(-6px);box-shadow:0 24px 44px rgba(0,0,0,.13)}
+.step .num{font-size:44px;font-style:italic;color:var(--a)}.step h3{font-size:21px;margin:10px 0 7px}.step p{opacity:.78;font-size:15px}
+.value-grid{display:grid;gap:20px}.value-card{background:linear-gradient(160deg,#fff,var(--soft));border:1px solid var(--line);border-radius:var(--rad);padding:26px;transition:.3s;position:relative;overflow:hidden}
+.value-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(var(--a),var(--p))}
+.value-card:hover{transform:translateY(-6px);box-shadow:0 24px 44px rgba(0,0,0,.14)}
+.value-card .num{font-family:Georgia,Arial,sans-serif;font-weight:700;color:var(--a);letter-spacing:.2em;font-size:12px}
+.value-card h3{font-size:20px;margin:9px 0 8px}.value-card p{font-size:15px;opacity:.8}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:12px;transition:.25s}
+details[open]{border-color:var(--a);box-shadow:0 14px 30px rgba(0,0,0,.09)}
+summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:14px}
+summary:after{content:"+";color:var(--a);font-size:22px;line-height:1}details[open] summary:after{content:"–"}
+details p{margin-top:10px;opacity:.82;font-size:15px}
+.contact-grid{display:grid;gap:26px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--rad);padding:28px}
+.card h3{font-size:23px;margin-bottom:16px}
+.hours{width:100%;border-collapse:collapse;font-family:Georgia,Arial,sans-serif;font-size:15px}
+.hours td{padding:10px 4px;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right;font-weight:700}
+.hours tr.today td{color:var(--p);background:var(--soft)}
+.note{font-family:Georgia,Arial,sans-serif;font-size:13px;opacity:.75;margin-top:12px}
+label{font-family:Georgia,Arial,sans-serif;font-size:13px;font-weight:700;display:block;margin:14px 0 6px}
+input,textarea,select{width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;font:inherit;font-size:15px;background:var(--bg);transition:.2s}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--a);box-shadow:0 0 0 4px var(--soft)}
+footer{background:var(--ink);color:var(--bg);padding:56px 0 34px}
+footer .logo{color:var(--bg)}footer a{text-decoration:underline;text-underline-offset:3px}
+.foot-grid{display:grid;gap:28px;margin-bottom:34px}.foot-grid p,.foot-grid li{opacity:.85;font-size:15px}
+.foot-grid ul{list-style:none;display:grid;gap:8px;font-family:Georgia,Arial,sans-serif;font-size:14px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.2);padding-top:20px;font-family:Georgia,Arial,sans-serif;font-size:13px;opacity:.85;display:grid;gap:8px}
+.sticky-cta{position:fixed;left:12px;right:12px;bottom:12px;z-index:70;display:flex;gap:10px;background:color-mix(in srgb,var(--ink) 94%,transparent);backdrop-filter:blur(10px);border-radius:999px;padding:8px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.sticky-cta a{flex:1;text-align:center;font-family:Georgia,Arial,sans-serif;font-weight:700;font-size:14px;padding:13px 10px;border-radius:999px;color:var(--bg);transition:.2s}
+.sticky-cta a:first-child{background:var(--p);color:#fff}.sticky-cta a:hover{transform:translateY(-2px)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(min-width:820px){.nav-links{display:flex}.hero-grid{grid-template-columns:1.08fr .92fr}.features{grid-template-columns:repeat(4,1fr)}.feature{border-bottom:0;border-right:1px solid var(--line)}.feature:last-child{border-right:0}.split{grid-template-columns:1fr 1fr}.menu-grid{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:repeat(3,1fr)}.value-grid{grid-template-columns:repeat(3,1fr)}.contact-grid{grid-template-columns:1fr 1fr}.foot-grid{grid-template-columns:1.4fr 1fr 1fr}.sticky-cta{left:auto;right:22px;bottom:22px;width:430px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
-<body>
-<div class="demo">Demo-Entwurf — unverbindliche Vorschau, noch keine offizielle Website des Cafe Nostalgie.</div>
-<header>
-  <svg viewBox="0 0 120 80" aria-hidden="true"><path d="M20 62h80l-6-26H26z" fill="none" stroke="#b08a3c" stroke-width="3"/><path d="M26 36c6-8 14 2 20-4s14 2 20-4 14 2 20-4c3-2 6 0 8 2" fill="none" stroke="#6b7248" stroke-width="3"/><circle cx="60" cy="16" r="6" fill="#a61c1c"/><path d="M60 10c2-5 7-6 10-5" fill="none" stroke="#6b7248" stroke-width="3"/></svg>
-  <h1>Cafe Nostalgie</h1>
-  <p class="sub">Frühstückscafé &amp; Tortenkunst in Frankfurt-Bockenheim</p>
-  <p class="stars"><b>★★★★★ 4,9</b> · über 370 Google-Bewertungen</p>
-</header>
-<nav>
-  <a href="#angebot">Angebot</a><a href="#zeiten">Öffnungszeiten</a><a href="#kontakt">Kontakt</a>
-</nav>
-<main>
-  <section id="angebot">
-    <h2>Gemütlich wie früher</h2>
-    <p>In einer ruhigen Wohnstraße in Bockenheim führt ein Ehepaar sein Café mit Herz: feine Kaffeespezialitäten, selbstgebackene Köstlichkeiten und ein Frühstück, das satt und glücklich macht — dazu griechische Spezialitäten wie Melomakarona und Kourabiedes.</p>
-    <div class="cards" style="margin-top:1.2rem">
-      <div class="card"><h3>Frühstück &amp; Brunch</h3><p>Gesund und sättigend frühstücken — traditionell deutsch, russisch und griechisch inspiriert. <span class="ph">[Frühstückskarte &amp; Preise als Platzhalter]</span></p></div>
-      <div class="card"><h3>Torten &amp; Kuchen</h3><p>Selbstgebackene Torten und Kuchen, auch auf Bestellung für Hochzeit, Geburtstag und andere Anlässe.</p></div>
-      <div class="card"><h3>Kaffee &amp; Tee</h3><p>Espressobar und Teehaus in einem — dazu Profiteroles, Cookies und saisonale Spezialitäten. <span class="ph">[Foto-Platzhalter]</span></p></div>
-      <div class="card"><h3>Mittagstisch</h3><p>Leichte Gerichte und Suppen zur Mittagszeit, auch vegetarisch und vegan. <span class="ph">[Tageskarte als Platzhalter]</span></p></div>
-    </div>
-    <p style="margin-top:1rem">Außenplätze · kostenloses WLAN · Parkplätze in der Nähe · Reservierung möglich · Mitnehmen möglich</p>
-  </section>
-  <section id="zeiten">
-    <h2>Öffnungszeiten</h2>
-    <table>
-      <tr><td>Montag</td><td>geschlossen</td></tr>
-      <tr><td>Dienstag – Sonntag</td><td>10:00 – 17:00</td></tr>
-    </table>
-  </section>
-  <section id="kontakt" style="text-align:center">
-    <h2>Besuchen Sie uns</h2>
-    <p>Cafe Nostalgie Frankfurt · Schloßstraße 87 · 60486 Frankfurt am Main (Bockenheim)</p>
-    <p style="margin:1.1rem 0"><a class="call" href="tel:+496958302295">Anrufen: 069 58302295</a></p>
-    <p class="ph">[E-Mail, Anfahrt &amp; Impressum werden vor Veröffentlichung ergänzt]</p>
-  </section>
-</main>
-<footer>
-  <p>Cafe Nostalgie Frankfurt · Schloßstraße 87 · 60486 Frankfurt am Main · <a href="tel:+496958302295">069 58302295</a></p>
-  <p class="ph">Demo-Entwurf — Angaben ohne Gewähr, Platzhalter werden mit den Inhabern gefüllt.</p>
-</footer>
+<body id="top">
+<div id="progress"></div>
+<div class="demo-bar">Demo-Entwurf — nicht die offizielle Website · Angaben mit [Platzhalter] werden gemeinsam ergänzt</div>
+<nav><div class="nav-in">
+<a class="logo" href="#top">Cafe Nostalgie Frankfurt<small>Frankfurt-Bockenheim</small></a>
+<div class="nav-links"><a href="#ueber-uns">Über uns</a><a href="#angebot">Angebot</a><a href="#bewertungen">Bewertungen</a><a href="#ihre-website">Ihre Website</a><a href="#kontakt">Kontakt</a></div>
+<a class="btn btn-dark btn-sm" href="tel:+496958302295">☎ 069 58302295</a>
+</div></nav>
+
+<header class="hero"><div class="wrap hero-grid">
+<div>
+<p class="eyebrow">Frühstückscafé · Tortenkunst · Kaffeespezialitäten</p>
+<h1>Gemütlich <em>wie früher.</em></h1>
+<p class="sub">In einer ruhigen Wohnstraße in Bockenheim führt ein Ehepaar sein Café mit Herz: feine Kaffeespezialitäten, selbstgebackene Torten und ein Frühstück, das satt und glücklich macht.</p>
+<div><span class="pill"><span class="stars">★★★★★</span> 4,9 · über 370 Google-Bewertungen</span><span class="open-badge" id="openBadge"><i></i><span id="openText">Öffnungszeiten prüfen …</span></span></div>
+<div class="cta-row">
+<a class="btn btn-dark" href="tel:+496958302295">☎ Torte anfragen: 069 58302295</a>
+<a class="btn" href="#angebot">Angebot ansehen</a>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Cafe%20Nostalgie%20Frankfurt%20Schlo%C3%9Fstra%C3%9Fe%2087%20%2060486%20Frankfurt%20am%20Main%20%28Bockenheim%29" target="_blank" rel="noopener">Route planen</a>
+</div>
+<p class="note">Schloßstraße 87 · 60486 Frankfurt am Main (Bockenheim)</p>
+</div>
+<div class="hero-art">
+<svg class="badge-rot" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="circ" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><circle cx="60" cy="60" r="58" fill="#a33e2a"/><g class="spin"><text font-size="11.5" font-family="Arial" font-weight="bold" fill="#fff" letter-spacing="2"><textPath href="#circ">CAFE NOSTALGIE FRANKFURT · FRANKFURT-BOCKENHEIM · CAFE NOSTALGIE FRANKFURT · FRANKFURT-BOCKENHEIM · </textPath></text></g><text x="60" y="68" text-anchor="middle" font-size="26" fill="#fff">★</text></svg>
+<div class="art-panel" id="tilt"><div class="big">🍰</div><span class="art-tag">Selbstgebackene Torten</span><span class="art-cap">[Foto-Platzhalter: Ihr echtes Foto vom Haus / Angebot]</span></div>
+</div>
+</div></header>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Selbstgebackene Torten ✦</span><span>Griechische Spezialitäten ✦</span><span>Deutsch · Russisch · Griechisch ✦</span><span>Torten auf Bestellung ✦</span><span>Außenplätze ✦</span><span>Selbstgebackene Torten ✦</span><span>Griechische Spezialitäten ✦</span><span>Deutsch · Russisch · Griechisch ✦</span><span>Torten auf Bestellung ✦</span><span>Außenplätze ✦</span></div></div>
+
+<section><div class="wrap">
+<div class="sec-head reveal"><p class="eyebrow">Warum Gäste kommen</p><h2>Vier Gründe, <em>hier</em> einzukehren</h2></div>
+<div class="features"><article class="feature reveal"><div class="num">01</div><h3>Frühstück &amp; Brunch</h3><p>Gesund und sättigend — traditionell deutsch, russisch und griechisch inspiriert.</p></article><article class="feature reveal"><div class="num">02</div><h3>Torten &amp; Kuchen</h3><p>Selbstgebacken, auch auf Bestellung für Hochzeit, Geburtstag und andere Anlässe.</p></article><article class="feature reveal"><div class="num">03</div><h3>Kaffee &amp; Tee</h3><p>Espressobar und Teehaus in einem — dazu Profiteroles, Cookies und saisonale Spezialitäten.</p></article><article class="feature reveal"><div class="num">04</div><h3>Griechische Klassiker</h3><p>Melomakarona, Kourabiedes und Profiteroles — wie aus dem Urlaub, mitten in Bockenheim.</p></article></div>
+</div></section>
+
+<section id="ueber-uns" style="padding-top:0"><div class="wrap split">
+<div class="reveal"><p class="eyebrow">Über uns</p><h2>Ein Ehepaar, ein Café, <em>viel Herz</em></h2><p class="lead">Das Cafe Nostalgie ist ein inhabergeführtes Frühstückscafé in Frankfurt-Bockenheim: Kaffeespezialitäten, hausgemachte Kuchen und Torten — auch auf Bestellung —, griechische Spezialitäten, Brunch und Suppen. Außenplätze, kostenloses WLAN, Parkplätze in der Nähe, Reservierung und Mitnehmen möglich.</p><ul class="ticks"><li>Inhabergeführt · ruhige Wohnstraße in Bockenheim</li><li>Vegetarisch &amp; vegan möglich</li><li>Außenplätze · kostenloses WLAN · Parken in der Nähe</li><li>Reservierung &amp; Mitnehmen möglich</li></ul>
+<div class="cta-row"><a class="btn btn-dark" href="tel:+496958302295">☎ Anrufen</a><a class="btn" href="#kontakt">Anfrage schreiben</a></div></div>
+<div class="photo-ph reveal"><div class="ic">🍰</div><b>[Foto-Platzhalter]</b><span>Hier kommen Ihre echten Fotos hin — Haus, Team und Angebot. Keine Stockfotos, keine fremden Bilder: nur Ihr Betrieb, wie Gäste ihn erleben.</span></div>
+</div></section>
+
+<section id="angebot" style="background:#fff8;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+<div class="sec-head reveal"><p class="eyebrow">Angebot</p><h2>Aus unserem <em>Angebot</em></h2><p class="lead">Auswahl aus dem verifizierten Angebot. [Speisekarte / vollständige Karte mit Preisen wird mit Ihren echten Daten ergänzt.]</p></div>
+<div class="menu-grid"><article class="menu-card reveal"><div class="menu-art">🍰<small>[Foto-Platzhalter: Ihr echtes Foto]</small></div><div class="menu-body"><span class="tag">Frühstück</span><h3>Frühstück &amp; Brunch</h3><p>Deutsch, russisch und griechisch inspiriert. [Frühstückskarte ergänzen]</p><div class="price-row"><span class="price">[Preis]</span><a class="btn btn-sm" href="tel:+496958302295">Anfragen</a></div></div></article><article class="menu-card reveal"><div class="menu-art">🍰<small>[Foto-Platzhalter: Ihr echtes Foto]</small></div><div class="menu-body"><span class="tag">Torten</span><h3>Selbstgebackene Torten</h3><p>Auch auf Bestellung für Hochzeit und Geburtstag.</p><div class="price-row"><span class="price">[Preis]</span><a class="btn btn-sm" href="tel:+496958302295">Anfragen</a></div></div></article><article class="menu-card reveal"><div class="menu-art">🍰<small>[Foto-Platzhalter: Ihr echtes Foto]</small></div><div class="menu-body"><span class="tag">Griechisch</span><h3>Melomakarona &amp; Kourabiedes</h3><p>Griechische Spezialitäten aus eigener Küche.</p><div class="price-row"><span class="price">[Preis]</span><a class="btn btn-sm" href="tel:+496958302295">Anfragen</a></div></div></article><article class="menu-card reveal"><div class="menu-art">🍰<small>[Foto-Platzhalter: Ihr echtes Foto]</small></div><div class="menu-body"><span class="tag">Süßes</span><h3>Profiteroles &amp; Cookies</h3><p>Dazu saisonale Spezialitäten.</p><div class="price-row"><span class="price">[Preis]</span><a class="btn btn-sm" href="tel:+496958302295">Anfragen</a></div></div></article><article class="menu-card reveal"><div class="menu-art">🍰<small>[Foto-Platzhalter: Ihr echtes Foto]</small></div><div class="menu-body"><span class="tag">Kaffee</span><h3>Kaffeespezialitäten &amp; Tee</h3><p>Espressobar und Teehaus in einem.</p><div class="price-row"><span class="price">[Preis]</span><a class="btn btn-sm" href="tel:+496958302295">Anfragen</a></div></div></article><article class="menu-card reveal"><div class="menu-art">🍰<small>[Foto-Platzhalter: Ihr echtes Foto]</small></div><div class="menu-body"><span class="tag">Mittag</span><h3>Leichte Gerichte &amp; Suppen</h3><p>Auch vegetarisch und vegan. [Tageskarte ergänzen]</p><div class="price-row"><span class="price">[Preis]</span><a class="btn btn-sm" href="tel:+496958302295">Anfragen</a></div></div></article></div>
+</div></section>
+
+<section class="dark" id="bewertungen"><div class="wrap reveal">
+<p class="eyebrow" style="color:var(--a)">Bewertungen</p>
+<div class="big-rating"><span data-count="4.9" data-dec="1">0,0</span></div>
+<div class="big-stars">★★★★★</div>
+<h2>4,9 Sterne. <em>Über 370-mal bestätigt.</em></h2><p>Ein kleines Café in Bockenheim, das Gäste seit Jahren weiterempfehlen. 4,9 Sterne bei über 370 Google-Bewertungen — verifiziert, nicht erfunden. [Echte Gästestimmen werden nur mit Ihrer Freigabe ergänzt.]</p>
+<a class="btn btn-light" href="tel:+496958302295">☎ Torte anfragen</a>
+</div></section>
+
+<section><div class="wrap">
+<div class="sec-head reveal"><p class="eyebrow">So einfach geht es</p><h2>In drei Schritten <em>genießen</em></h2></div>
+<div class="steps">
+<article class="step reveal"><div class="num">01</div><h3>Anrufen oder anfragen</h3><p>Ein Tipp auf die Nummer 069 58302295 — oder Anfrageformular unten, auch außerhalb der Öffnungszeiten.</p></article>
+<article class="step reveal"><div class="num">02</div><h3>Vorbeikommen</h3><p>Schloßstraße 87 · 60486 Frankfurt am Main (Bockenheim). Route per Google Maps mit einem Tipp — Parken und Zugang stehen bei den Infos unten.</p></article>
+<article class="step reveal"><div class="num">03</div><h3>Genießen & weiterempfehlen</h3><p>Und wenn es Ihnen gefallen hat: Eine Google-Bewertung hilft dem nächsten Gast — 4,9 Sterne sind schon da.</p></article>
+</div></div></section>
+
+<section id="ihre-website" style="background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+<div class="sec-head reveal"><p class="eyebrow">Für die Inhaber</p><h2>Eine Website, die für <em>Cafe Nostalgie Frankfurt</em> arbeitet</h2><p class="lead">Dieser Entwurf zeigt, was Ihre eigene Website leisten kann: gefunden werden, Vertrauen aufbauen und Anfragen sammeln — statt nur in Verzeichnissen und Portalen zu stehen, die auch Ihre Konkurrenz zeigen.</p></div>
+<div class="value-grid"><article class="value-card reveal"><div class="num">VORTEIL 01</div><h3>Tortenbestellungen einsammeln</h3><p>Hochzeits- und Geburtstagstorten sind Ihr wertvollstes Angebot — mit Galerie, Vorlaufzeit und Anfrageformular statt Zufallsanrufen.</p></article><article class="value-card reveal"><div class="num">VORTEIL 02</div><h3>In Bockenheim gefunden werden</h3><p>„Frühstück Bockenheim“, „Torte bestellen Frankfurt“ — eigene Seite statt nur Instagram und Verzeichnisse.</p></article><article class="value-card reveal"><div class="num">VORTEIL 03</div><h3>Ihre Geschichte erzählen</h3><p>Ein Ehepaar, griechische Spezialitäten, Nostalgie — das ist eine Marke. Eine Website gibt ihr Raum und Fotos.</p></article><article class="value-card reveal"><div class="num">VORTEIL 04</div><h3>Brunch sichtbar machen</h3><p>Deutscher, russischer und griechischer Brunch ist ein Alleinstellungsmerkmal — auf der Startseite, nicht versteckt.</p></article><article class="value-card reveal"><div class="num">VORTEIL 05</div><h3>4,9 Sterne als Türöffner</h3><p>Über 370 Bewertungen überzeugen neue Gäste, bevor sie die Schloßstraße betreten.</p></article><article class="value-card reveal"><div class="num">VORTEIL 06</div><h3>Reservierung ohne Umweg</h3><p>Anruf-Button, Route und Zeiten auf einer schnellen Seite — kein Portal, keine fremde Werbung.</p></article></div>
+<div class="cta-row reveal"><a class="btn btn-dark" href="https://iyanudavidstandardteckhome.github.io/Revenue-System/" target="_blank" rel="noopener">Mehr Entwürfe & Portfolio ansehen</a><a class="btn" href="#kontakt">Unverbindlich anfragen</a></div>
+</div></section>
+
+<section><div class="wrap">
+<div class="sec-head reveal"><p class="eyebrow">Gut zu wissen</p><h2>Häufige <em>Fragen</em></h2></div>
+<details class="reveal"><summary>Wann ist das Cafe Nostalgie geöffnet?</summary><p>Dienstag bis Sonntag 10:00–17:00 Uhr, Montag geschlossen. [Startzeit bestätigen]</p></details><details class="reveal"><summary>Kann ich eine Torte bestellen?</summary><p>Ja — selbstgebackene Torten und Kuchen auch auf Bestellung, z. B. für Hochzeit oder Geburtstag. Rufen Sie an: 069 58302295.</p></details><details class="reveal"><summary>Gibt es vegetarische und vegane Optionen?</summary><p>Ja, vegetarische und vegane Optionen gehören zum Angebot.</p></details><details class="reveal"><summary>Kann ich reservieren?</summary><p>Ja, Reservierungen sind möglich — am einfachsten telefonisch.</p></details><details class="reveal"><summary>Wo finde ich das Café?</summary><p>Schloßstraße 87, 60486 Frankfurt am Main (Bockenheim). Parkplätze in der Nähe, Außenplätze vorhanden.</p></details>
+</div></section>
+
+<section id="kontakt" style="padding-top:0"><div class="wrap">
+<div class="sec-head reveal"><p class="eyebrow">Kontakt & Anfahrt</p><h2>Kommen Sie <em>vorbei</em></h2></div>
+<div class="contact-grid">
+<div class="card reveal"><h3>Öffnungszeiten</h3><table class="hours"><tr><td>Montag</td><td>geschlossen</td></tr><tr><td>Dienstag – Sonntag</td><td>10:00 – 17:00 Uhr</td></tr></table>
+<p class="note">[Startzeit 10:00 / 10:30 Uhr vor Veröffentlichung bestätigen.]</p>
+<h3 style="margin-top:26px">Cafe Nostalgie Frankfurt</h3>
+<p>Schloßstraße 87 · 60486 Frankfurt am Main (Bockenheim)<br>Telefon: <a href="tel:+496958302295"><b>069 58302295</b></a><br>E-Mail: <a href="mailto:alexander-international.group@yahoo.de">alexander-international.group@yahoo.de</a></p>
+<div class="cta-row"><a class="btn btn-dark btn-sm" href="https://www.google.com/maps/search/?api=1&query=Cafe%20Nostalgie%20Frankfurt%20Schlo%C3%9Fstra%C3%9Fe%2087%20%2060486%20Frankfurt%20am%20Main%20%28Bockenheim%29" target="_blank" rel="noopener">In Google Maps öffnen</a><a class="btn btn-sm" href="tel:+496958302295">☎ Anrufen</a></div>
+<p class="note">[Karte / Anfahrt, Impressum & Datenschutz werden vor Veröffentlichung ergänzt.]</p></div>
+<div class="card reveal"><h3>Nachricht schreiben</h3>
+<p class="note">Demo-Formular: Ihre Nachricht öffnet Ihr E-Mail-Programm an alexander-international.group@yahoo.de — es werden keine Daten gespeichert.</p>
+<form id="enquiry">
+<label for="f-name">Ihr Name</label><input id="f-name" required autocomplete="name" placeholder="Name">
+<label for="f-phone">Telefon (für Rückruf)</label><input id="f-phone" autocomplete="tel" placeholder="Telefonnummer">
+<label for="f-topic">Anliegen</label><select id="f-topic"><option>Reservierung / Anfrage</option><option>Feier / Veranstaltung</option><option>Vorbestellung</option><option>Sonstiges</option></select>
+<label for="f-msg">Ihre Nachricht</label><textarea id="f-msg" rows="4" required placeholder="Wunschtermin, Personenzahl, Anlass …"></textarea>
+<div class="cta-row"><button class="btn btn-dark" type="submit">Per E-Mail senden</button></div>
+</form></div>
+</div></div></section>
+
+<footer><div class="wrap">
+<div class="foot-grid">
+<div><div class="logo">Cafe Nostalgie Frankfurt<small>Frankfurt-Bockenheim</small></div><p style="margin-top:14px">Frühstückscafé · Tortenkunst · Kaffeespezialitäten<br>Schloßstraße 87 · 60486 Frankfurt am Main (Bockenheim)<br><a href="tel:+496958302295">069 58302295</a> · <a href="mailto:alexander-international.group@yahoo.de">alexander-international.group@yahoo.de</a></p></div>
+<div><p><b>Entdecken</b></p><ul><li><a href="#ueber-uns">Über uns</a></li><li><a href="#angebot">Angebot</a></li><li><a href="#bewertungen">Bewertungen</a></li><li><a href="#ihre-website">Ihre Website</a></li><li><a href="#kontakt">Kontakt & Zeiten</a></li></ul></div>
+<div><p><b>Rechtliches</b></p><ul><li>[Platzhalter: Impressum]</li><li>[Platzhalter: Datenschutz]</li><li>Demo-Entwurf — nicht die offizielle Website</li></ul></div>
+</div>
+<div class="foot-bottom">
+<span>Demo-Entwurf — nicht die offizielle Website von Cafe Nostalgie Frankfurt. Alle Angaben ohne Gewähr; Platzhalter werden vor Veröffentlichung gemeinsam mit den Inhabern gefüllt.</span>
+<span>Entwurf erstellt von Iyanu David Digital Revenue System · <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/" target="_blank" rel="noopener">https://iyanudavidstandardteckhome.github.io/Revenue-System/</a></span>
+</div>
+</div></footer>
+
+<div class="sticky-cta"><a href="tel:+496958302295">☎ Anrufen</a><a href="https://www.google.com/maps/search/?api=1&query=Cafe%20Nostalgie%20Frankfurt%20Schlo%C3%9Fstra%C3%9Fe%2087%20%2060486%20Frankfurt%20am%20Main%20%28Bockenheim%29" target="_blank" rel="noopener">Route</a><a href="#kontakt">Anfrage</a></div>
+
+<script>
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el,i){el.style.transitionDelay=(i%3)*70+'ms';io.observe(el)});
+addEventListener('scroll',function(){var h=document.documentElement;document.getElementById('progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+var tilt=document.getElementById('tilt');
+if(tilt&&matchMedia('(hover:hover)').matches){tilt.addEventListener('mousemove',function(ev){var r=tilt.getBoundingClientRect(),x=(ev.clientX-r.left)/r.width-.5,y=(ev.clientY-r.top)/r.height-.5;tilt.style.transform='rotateY('+(x*8)+'deg) rotateX('+(-y*8)+'deg)'});tilt.addEventListener('mouseleave',function(){tilt.style.transform=''})}
+document.querySelectorAll('[data-count]').forEach(function(el){var target=parseFloat(el.dataset.count),dec=parseInt(el.dataset.dec||'0'),done=false;
+var o=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!done){done=true;var t0=performance.now();(function tick(t){var p=Math.min(1,(t-t0)/1400);el.textContent=(target*(1-Math.pow(1-p,3))).toFixed(dec).replace('.',',');if(p<1)requestAnimationFrame(tick)})(t0);o.disconnect()}});o.observe(el)});
+var SCHED=[[[600, 1020]], [], [[600, 1020]], [[600, 1020]], [[600, 1020]], [[600, 1020]], [[600, 1020]]];
+(function(){var badge=document.getElementById('openBadge');if(!badge||!SCHED)return;var now=new Date(),day=now.getDay(),mins=now.getHours()*60+now.getMinutes(),today=SCHED[day],txt=document.getElementById('openText');
+function fmt(m){return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0')}
+if(today===null){txt.textContent='[Zeiten heute bestätigen]';badge.classList.add('closed');return}
+for(var i=0;i<today.length;i++){if(mins>=today[i][0]&&mins<today[i][1]){txt.textContent='Jetzt geöffnet · bis '+fmt(today[i][1])+' Uhr';return}}
+badge.classList.add('closed');
+for(var j=0;j<today.length;j++){if(mins<today[j][0]){txt.textContent='Öffnet heute um '+fmt(today[j][0])+' Uhr';return}}
+txt.textContent='Zurzeit geschlossen · Zeiten unten';})();
+document.getElementById('enquiry').addEventListener('submit',function(ev){ev.preventDefault();
+var name=document.getElementById('f-name').value,phone=document.getElementById('f-phone').value,topic=document.getElementById('f-topic').value,msg=document.getElementById('f-msg').value;
+var body='Name: '+name+'\nTelefon: '+phone+'\nAnliegen: '+topic+'\n\n'+msg;
+location.href='mailto:alexander-international.group@yahoo.de?subject='+encodeURIComponent('Anfrage an Cafe Nostalgie Frankfurt: '+topic)+'&body='+encodeURIComponent(body);});
+</script>
 </body>
 </html>

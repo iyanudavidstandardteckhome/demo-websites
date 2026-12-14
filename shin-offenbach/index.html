@@ -1,109 +1,77 @@
 <!DOCTYPE html>
-<html lang="de">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SHIN Offenbach — Japanische Küche &amp; Sushi</title>
-<meta name="description" content="SHIN in Offenbach am Main: japanische Küche, Sushi und Sashimi. Bahnhofstraße 12, 63067 Offenbach.">
+<!-- outstanding-v4 -->
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SHIN — Japanische Küche & Sushi · Offenbach am Main | Demo-Entwurf</title>
+<meta name="description" content="SHIN in Offenbach am Main: Japanische Küche und Sushi mitten in Offenbach — Nigiri, Signature Rolls, Sashimi, Udon und Ramen, sorgfältig zubereitet und schön angerichtet.">
 <style>
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:'Helvetica Neue',Arial,Helvetica,sans-serif;background:#f4efe6;color:#1c1a17;line-height:1.65}
-  .demo{background:#1c1a17;color:#f4efe6;text-align:center;padding:.55rem 1rem;font-size:.85rem;font-weight:bold}
-  header{padding:3.4rem 1.2rem 2.6rem;text-align:center}
-  .sun{width:118px;height:118px;margin:0 auto}
-  h1{font-size:3.4rem;letter-spacing:.42em;margin:.7rem 0 0 .42em;font-weight:800}
-  .jp{letter-spacing:.55em;margin-left:.55em;color:#b3271e;font-weight:bold;font-size:.95rem}
-  .sub{margin-top:1rem;color:#5c554b;font-size:1.05rem}
-  .stars{margin-top:1rem;color:#b3271e;letter-spacing:.25em}
-  .stars span{color:#5c554b;letter-spacing:0;font-size:.92rem}
-  .call{display:inline-block;margin-top:1.6rem;background:#b3271e;color:#fff;text-decoration:none;font-weight:bold;padding:.85rem 2rem;border-radius:2px;font-size:1.02rem;letter-spacing:.04em}
-  .call:hover{background:#8f1f18}
-  main{max-width:860px;margin:0 auto;padding:1rem 1.2rem 3rem}
-  h2{font-size:1.3rem;letter-spacing:.3em;text-transform:uppercase;margin:2.6rem 0 1.1rem}
-  h2::after{content:"";display:block;width:52px;height:3px;background:#b3271e;margin-top:.5rem}
-  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:1rem}
-  .card{background:#fffdf8;border:1px solid #e2d9c8;padding:1.25rem}
-  .card svg{width:46px;height:46px;display:block;margin-bottom:.65rem}
-  .card h3{font-size:1.08rem;letter-spacing:.06em;margin-bottom:.35rem}
-  .card p{color:#5c554b;font-size:.96rem}
-  .price{font-size:.88rem;margin-top:.6rem;color:#1c1a17}
-  .ph{color:#b3271e;font-style:italic}
-  .note{background:#fffdf8;border-left:4px solid #b3271e;padding:1rem 1.2rem;color:#5c554b}
-  table{width:100%;border-collapse:collapse}
-  td{padding:.5rem .2rem;border-bottom:1px solid #e2d9c8;color:#5c554b}
-  td:last-child{text-align:right;color:#1c1a17}
-  .info p{margin-bottom:.6rem;color:#5c554b}
-  .info a{color:#b3271e}
-  footer{background:#1c1a17;color:#a99f8d;text-align:center;padding:2rem 1.2rem;font-size:.85rem}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:#f6f1e7;color:#1c1a17;line-height:1.65;padding-bottom:76px}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.08}h1{font-size:clamp(2.6rem,9vw,5.2rem);letter-spacing:-.02em}h2{font-size:clamp(2rem,6vw,3.4rem);margin:.4rem 0 1rem}h3{font-size:1.25rem;margin:.5rem 0}em{color:#b3231b;font-style:italic}
+.demo{background:#1c1a17;color:#f6f1e7;text-align:center;padding:.55rem 1rem;font-size:.85rem;font-weight:700}
+nav{position:sticky;top:0;z-index:50;display:flex;gap:1rem;align-items:center;justify-content:space-between;padding:.8rem 5vw;background:#f6f1e7f2;backdrop-filter:blur(10px);border-bottom:2px solid #1c1a17}
+.logo{font-family:Georgia,'Times New Roman',serif;font-weight:900;font-size:1.15rem;color:#1c1a17;text-decoration:none}.links{display:none;gap:1.1rem}.links a{color:#1c1a17;font-weight:700;text-decoration:none}.links a:hover{color:#b3231b}
+.btn{display:inline-block;background:#b3231b;color:#fff;padding:.9rem 1.4rem;border-radius:999px;font-weight:800;text-decoration:none;box-shadow:0 8px 20px #0003;transition:.25s}.btn:hover{transform:translateY(-3px)}.btn.alt{background:transparent;color:#1c1a17;border:2px solid #1c1a17;box-shadow:none}nav .btn{padding:.55rem 1rem}
+.hero{padding:3.2rem 5vw 2.5rem;display:grid;gap:2rem;align-items:center}.eye{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:900;color:#b3231b}
+.lead{font-size:1.15rem;max-width:38em;margin:1rem 0}.rating{background:#fff8;border:1.5px solid #1c1a17;border-radius:14px;padding:.8rem 1rem;display:inline-block;margin:.6rem 0 1.2rem}.rating span{font-size:.85rem}
+.ctas{display:flex;flex-wrap:wrap;gap:.8rem}.panel{background:linear-gradient(150deg,#b3231b,#1c1a17);border-radius:28px;min-height:340px;display:grid;place-items:center;color:#fff;text-align:center;padding:2rem;position:relative;overflow:hidden;animation:float 6s ease-in-out infinite}
+.panel .motif{font-size:6rem;line-height:1}.panel small{background:#0006;padding:.4rem .8rem;border-radius:999px}.badge{position:absolute;top:18px;right:18px;background:#f6f1e7;color:#1c1a17;font-weight:900;padding:.6rem .9rem;border-radius:50%;transform:rotate(8deg);box-shadow:0 8px 18px #0004}
+@keyframes float{50%{transform:translateY(-8px)}}@keyframes mar{to{transform:translateX(-50%)}}
+.marquee{background:#1c1a17;color:#f6f1e7;overflow:hidden;white-space:nowrap;padding:.7rem 0;font-weight:900;letter-spacing:.12em}.marquee div{display:inline-block;animation:mar 22s linear infinite}
+section{padding:3.4rem 5vw}.grid{display:grid;gap:1rem}.card,.dish{background:#fff9;border:1.5px solid #1c1a1722;border-radius:20px;padding:1.4rem;transition:.25s}.card:hover,.dish:hover{transform:translateY(-6px);box-shadow:0 16px 32px #0002}
+.num{font-family:Georgia,'Times New Roman',serif;font-size:2rem;color:#b3231b;font-weight:900}.dark{background:#1c1a17;color:#f6f1e7;border-radius:32px;margin:0 3vw}.dark em{color:#1c1a17}.dark p{max-width:46em;font-size:1.1rem}
+.ph{background:linear-gradient(140deg,#ece2d0,#1c1a1766);border-radius:14px;min-height:130px;display:grid;place-items:center;text-align:center;padding:1rem;margin-bottom:1rem}.ph span{font-size:3rem}.ph small{font-size:.75rem}
+.tag{text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;font-weight:900;color:#b3231b}.price{font-weight:900;color:#b3231b;margin:.6rem 0}.mini{font-weight:800;color:#1c1a17}
+.reviews{background:#ece2d0;border-radius:32px;margin:0 3vw;text-align:center}.big{font-family:Georgia,'Times New Roman',serif;font-size:clamp(2.4rem,8vw,4.5rem);color:#b3231b;font-weight:900}
+details{background:#fff9;border:1.5px solid #1c1a1722;border-radius:14px;padding:1rem 1.2rem;margin:.6rem 0}summary{font-weight:800;cursor:pointer}
+form{display:grid;gap:.8rem;background:#fff9;padding:1.4rem;border-radius:20px;border:1.5px solid #1c1a1722}input,textarea,select{width:100%;padding:.85rem;border:1.5px solid #1c1a1744;border-radius:12px;font:inherit;background:#fff}button{border:0;cursor:pointer;font:inherit}
+table{width:100%;border-collapse:collapse}td{padding:.65rem .4rem;border-bottom:1px solid #1c1a1722}td:last-child{text-align:right;font-weight:700}
+.value{background:#b3231b;color:#fff;border-radius:32px;margin:0 3vw}.value em{color:#f6f1e7}.value .card{background:#ffffff18;color:#fff;border-color:#ffffff44}.value .num{color:#f6f1e7}
+footer{background:#1c1a17;color:#f6f1e7;padding:2.6rem 5vw;margin-top:3rem}footer a{color:#1c1a17;font-weight:800}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1.4fr 1fr 1fr;background:#1c1a17;padding:.55rem;gap:.55rem}.sticky a{text-align:center;color:#fff;text-decoration:none;font-weight:900;padding:.8rem .3rem;border-radius:12px;background:#ffffff22}.sticky a:first-child{background:#b3231b}
+.reveal{opacity:0;transform:translateY(22px);transition:.7s}.reveal.on{opacity:1;transform:none}
+@media(min-width:760px){.links{display:flex}.hero{grid-template-columns:1.15fr .85fr}.grid{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<!-- outstanding-v4-plus -->
+<style>
+#progress{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,#b3231b,#f59e0b);z-index:99}
+.panel{will-change:transform;transition:transform .35s ease}.badge{animation:sway 5s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(-4deg) translateY(4px)}}
+.marquee:hover div{animation-play-state:paused}
+.journey{margin:0 3vw;border-radius:32px;background:#fff8;border:2px dashed #0003}
+.step{position:relative;overflow:hidden}.step:before{content:attr(data-n);position:absolute;right:.4rem;top:-.6rem;font-size:5rem;font-weight:900;opacity:.10;font-family:Georgia,serif}
+.proof{display:grid;gap:1rem;margin:1.4rem 0}.proof div{background:#ffffff20;border:1px solid #ffffff55;border-radius:16px;padding:1rem}
+:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
+@media(min-width:760px){.proof{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
-</head>
-<body>
-<div class="demo">Website-Entwurf (Demo) — noch nicht die offizielle Website. Inhalte mit [Platzhalter] werden vor Veröffentlichung gemeinsam gefüllt.</div>
+<div id="progress" aria-hidden="true"></div>
 
-<header>
-  <svg class="sun" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#b3271e"/><text x="60" y="76" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="40" font-weight="bold" fill="#f4efe6">信</text></svg>
-  <h1>SHIN</h1>
-  <p class="jp">JAPANESE CUISINE</p>
-  <p class="sub">Japanische Küche und Sushi — mitten in Offenbach, wenige Schritte vom Bahnhof.</p>
-  <p class="stars">★★★★★ <span>4,8 Sterne bei über 600 Google-Bewertungen</span></p>
-  <a class="call" href="tel:+496937401581">Reservieren: 069 37401581</a>
-</header>
-
-<main>
-  <h2>Aus unserer Küche</h2>
-  <div class="cards">
-    <div class="card">
-      <svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="30" rx="19" ry="8" fill="#1c1a17"/><rect x="13" y="17" width="9" height="11" rx="2" fill="#f4efe6" stroke="#e2d9c8"/><rect x="13" y="14" width="9" height="5" rx="2" fill="#e2725b"/><rect x="26" y="17" width="9" height="11" rx="2" fill="#f4efe6" stroke="#e2d9c8"/><rect x="26" y="14" width="9" height="5" rx="2" fill="#b3271e"/></svg>
-      <h3>Sushi &amp; Sashimi</h3>
-      <p>Nigiri, Maki, Signature Rolls und frisches Sashimi — sorgfältig zubereitet, schön angerichtet.</p>
-      <p class="price">Preise: <span class="ph">[Platzhalter]</span></p>
-    </div>
-    <div class="card">
-      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 22 h36 a18 13 0 0 1 -36 0 Z" fill="#1c1a17"/><path d="M14 16 q3 -5 0 -9 M24 16 q3 -5 0 -9 M34 16 q3 -5 0 -9" stroke="#b3271e" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
-      <h3>Udon &amp; Ramen</h3>
-      <p>Heiße Nudelsuppen — von klassischem Udon bis zu würzigen Kimchi-Varianten.</p>
-      <p class="price">Preise: <span class="ph">[Platzhalter]</span></p>
-    </div>
-    <div class="card">
-      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 30 q4 -13 16 -13 q12 0 16 13 q-8 5 -16 5 q-8 0 -16 -5 Z" fill="#e8cf9a"/><path d="M14 24 q2 -3 5 0 M21 22 q2 -3 5 0 M28 24 q2 -3 5 0" stroke="#b98a3e" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
-      <h3>Gyoza &amp; Vorspeisen</h3>
-      <p>Knusprige Dumplings und kleine Vorspeisen zum Teilen — oder ganz für sich allein.</p>
-      <p class="price">Preise: <span class="ph">[Platzhalter]</span></p>
-    </div>
-    <div class="card">
-      <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="14" width="32" height="22" fill="#1c1a17"/><path d="M14 20 q4 -6 10 -2 M24 28 q6 4 10 -2" stroke="#e2725b" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M12 40 h24" stroke="#b3271e" stroke-width="3" stroke-linecap="round"/></svg>
-      <h3>Teppan &amp; Teriyaki</h3>
-      <p>Vom heißen Grill: Teriyaki-Hähnchen und weitere Teppan-Gerichte, dazu Reisgerichte.</p>
-      <p class="price">Preise: <span class="ph">[Platzhalter]</span></p>
-    </div>
-  </div>
-
-  <h2>Mittags &amp; Mittwoch</h2>
-  <p class="note">Unser Mittagsangebot: kleine Gerichte mit saisonalen, frischen Zutaten — zur Wahl als <strong>Reis</strong>-, <strong>Udon</strong>- oder <strong>Sushi-Menü</strong>. Und mittwochs ist bei uns <strong>Sushi-Abend</strong>. <span class="ph">[Details &amp; Preise — Platzhalter]</span><br>
-  Auch vegetarische und vegane Optionen gibt es bei uns — sprechen Sie uns einfach an. Lieferservice &amp; Partyservice: <span class="ph">[Details — Platzhalter]</span></p>
-
-  <h2>Öffnungszeiten</h2>
-  <table>
-    <tr><td>Montag</td><td>Ruhetag</td></tr>
-    <tr><td>Dienstag – Freitag</td><td>11:30 – 15:00 &amp; 17:30 – 22:30 Uhr</td></tr>
-    <tr><td>Samstag</td><td>17:30 – 22:00 Uhr</td></tr>
-    <tr><td>Sonntag</td><td>13:30 – 22:30 Uhr</td></tr>
-  </table>
-  <p style="margin-top:.6rem;color:#5c554b"><span class="ph">[Zeiten vor Veröffentlichung gemeinsam bestätigen — Platzhalter]</span></p>
-
-  <h2>So finden Sie uns</h2>
-  <div class="info">
-    <p><strong style="color:#1c1a17">SHIN — Japanische Küche und Sushi</strong><br>Bahnhofstraße 12<br>63067 Offenbach am Main</p>
-    <p>Telefon: <a href="tel:+496937401581">069 37401581</a><br>
-    E-Mail: <a href="mailto:adammaj.vietnamese@gmail.com">adammaj.vietnamese@gmail.com</a></p>
-    <p><span class="ph">[Foto vom Restaurant — Platzhalter]</span> &nbsp; <span class="ph">[Anfahrt / Parken — Platzhalter]</span></p>
-    <a class="call" href="tel:+496937401581">Tisch reservieren: 069 37401581</a>
-  </div>
-</main>
-
-<footer>
-  <p>Demo-Entwurf, erstellt von Iyanu David — keine offizielle Website des SHIN.<br>
-  Impressum: <span class="ph">[Platzhalter — Inhaber, Anschrift, USt-IdNr. vor Veröffentlichung eintragen]</span></p>
-</footer>
-</body>
-</html>
+<div class="demo">Demo-Entwurf — nicht die offizielle Website · Platzhalter werden vor Veröffentlichung gemeinsam gefüllt</div>
+<nav><a class="logo" href="#top">SHIN</a><div class="links"><a href="#ueber-uns">Über uns</a><a href="#speisekarte">Speisekarte</a><a href="#bewertungen">Bewertungen</a><a href="#faq">FAQ</a><a href="#kontakt">Kontakt</a></div><a class="btn" href="tel:+496937401581">Anrufen</a></nav>
+<header class="hero" id="top"><div><p class="eye">Bahnhofstraße 12 · Wenige Schritte vom Bahnhof</p><h1>Stille Präzision.<br><em>Frischer</em> Sushi-Genuss.</h1><p class="lead">Japanische Küche und Sushi mitten in Offenbach — Nigiri, Signature Rolls, Sashimi, Udon und Ramen, sorgfältig zubereitet und schön angerichtet.</p><p class="rating">★★★★★ <b>4,8 Sterne</b> bei über 600 Google-Bewertungen</p><div class="ctas"><a class="btn" href="tel:+496937401581">📞 069 37401581</a><a class="btn alt" href="#speisekarte">Speisekarte ansehen</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=SHIN+Bahnhofstraße+12+63067+Offenbach+am+Main" target="_blank" rel="noopener">Route</a></div></div>
+<div class="panel"><span class="badge">★<br>Top<br>bewertet</span><div><div class="motif" aria-hidden="true">信</div><p><b>SHIN</b><br>Japanische Küche & Sushi · Offenbach am Main</p><small>[Foto-Platzhalter: Ihr echtes Foto kommt hierher]</small></div></div></header>
+<div class="marquee" aria-hidden="true"><div>SUSHI ✦ SASHIMI ✦ UDON ✦ RAMEN ✦ GYOZA ✦ TEPPAN ✦ SUSHI ✦ SASHIMI ✦ UDON ✦ RAMEN ✦ GYOZA ✦ TEPPAN ✦ SUSHI ✦ SASHIMI ✦ UDON ✦ RAMEN ✦ GYOZA ✦ TEPPAN ✦ SUSHI ✦ SASHIMI ✦ UDON ✦ RAMEN ✦ GYOZA ✦ TEPPAN ✦ </div></div>
+<section><p class="eye">Warum Gäste kommen</p><h2>Vier Gründe für <em>SHIN</em></h2><div class="grid"><article class="card reveal"><span class="num">01</span><h3>Sushi & Sashimi</h3><p>Nigiri, Maki, Signature Rolls und frisches Sashimi.</p></article><article class="card reveal"><span class="num">02</span><h3>Mittagsangebot</h3><p>Kleine Gerichte mit saisonalen Zutaten — Reis, Udon oder Sushi.</p></article><article class="card reveal"><span class="num">03</span><h3>Mittwoch: Sushi-Abend</h3><p>Der wöchentliche Abend für Sushi-Liebhaber. [Details bestätigen]</p></article><article class="card reveal"><span class="num">04</span><h3>Auch vegetarisch & vegan</h3><p>Optionen vorhanden — sprechen Sie uns einfach an.</p></article></div></section>
+<section class="dark" id="ueber-uns"><p class="eye">Über uns</p><h2>Ein ruhiger Ort für <em>echte</em> japanische Küche</h2><p>SHIN serviert in der Bahnhofstraße japanische Klassiker vom heißen Teppan-Grill bis zur dampfenden Nudelsuppe. Dazu kommen Lieferservice und Partyservice — Details werden vor Veröffentlichung gemeinsam bestätigt.</p><p style="margin-top:1rem">[Foto-Platzhalter: Gastraum / Team / Küche — echte Fotos des Hauses]</p></section>
+<section class="journey"><p class="eye">Ihr Erlebnis</p><h2>Der SHIN-Abend, in drei Akten</h2><div class="grid grid3">
+<article class="card step reveal" data-n="1"><span class="num">01</span><h3>Ankommen & durchatmen</h3><p>Wenige Schritte vom Bahnhof, runter vom Tempo: ein ruhiger Tisch in der Bahnhofstraße.</p></article>
+<article class="card step reveal" data-n="2"><span class="num">02</span><h3>Wählen & teilen</h3><p>Gyoza zum Anfang, Signature Rolls und Sashimi in der Mitte des Tisches.</p></article>
+<article class="card step reveal" data-n="3"><span class="num">03</span><h3>Warm abschließen</h3><p>Udon oder Ramen als letzter, dampfender Gang — mittwochs ist Sushi-Abend.</p></article></div></section>
+<section id="speisekarte"><p class="eye">Speisekarte</p><h2>Aus unserer <em>Küche</em></h2><p>[Platzhalter: vollständige Speisekarte mit Preisen und Allergenen wird gemeinsam ergänzt.]</p><div class="grid grid3" style="margin-top:1.2rem"><article class="dish reveal"><div class="ph" aria-hidden="true"><span>信</span><small>[Foto: Sushi & Sashimi — Platzhalter]</small></div><span class="tag">Sushi</span><h3>Sushi & Sashimi</h3><p>Nigiri, Maki, Signature Rolls, frisches Sashimi</p><p class="price">[Preis]</p><a class="mini" href="tel:+496937401581">Bestellen / reservieren</a></article><article class="dish reveal"><div class="ph" aria-hidden="true"><span>信</span><small>[Foto: Udon & Ramen — Platzhalter]</small></div><span class="tag">Suppe</span><h3>Udon & Ramen</h3><p>Heiße Nudelsuppen, auch würzige Kimchi-Varianten</p><p class="price">[Preis]</p><a class="mini" href="tel:+496937401581">Bestellen / reservieren</a></article><article class="dish reveal"><div class="ph" aria-hidden="true"><span>信</span><small>[Foto: Gyoza & Dumplings — Platzhalter]</small></div><span class="tag">Vorspeise</span><h3>Gyoza & Dumplings</h3><p>Knusprige Dumplings zum Teilen — oder allein</p><p class="price">[Preis]</p><a class="mini" href="tel:+496937401581">Bestellen / reservieren</a></article><article class="dish reveal"><div class="ph" aria-hidden="true"><span>信</span><small>[Foto: Teppan & Teriyaki — Platzhalter]</small></div><span class="tag">Grill</span><h3>Teppan & Teriyaki</h3><p>Teriyaki-Hähnchen und Teppan-Gerichte mit Reis</p><p class="price">[Preis]</p><a class="mini" href="tel:+496937401581">Bestellen / reservieren</a></article><article class="dish reveal"><div class="ph" aria-hidden="true"><span>信</span><small>[Foto: Business Lunch — Platzhalter]</small></div><span class="tag">Mittags</span><h3>Business Lunch</h3><p>Reis-, Udon- oder Sushi-Menüs, saisonal frisch</p><p class="price">[Preis]</p><a class="mini" href="tel:+496937401581">Bestellen / reservieren</a></article><article class="dish reveal"><div class="ph" aria-hidden="true"><span>信</span><small>[Foto: Desserts — Platzhalter]</small></div><span class="tag">Süß</span><h3>Desserts</h3><p>Der ruhige Abschluss. [Auswahl bestätigen]</p><p class="price">[Preis]</p><a class="mini" href="tel:+496937401581">Bestellen / reservieren</a></article></div></section>
+<section class="reviews" id="bewertungen"><p class="eye">Bewertungen</p><div class="big"><b>4,8 Sterne</b> bei über 600 Google-Bewertungen</div><p>★★★★★ <b>4,8 Sterne</b> bei über 600 Google-Bewertungen</p><p style="margin-top:.8rem">Echte Gästestimmen erscheinen hier nur mit Einverständnis — [Platzhalter für ausgewählte Google-Bewertungen, keine erfundenen Zitate].</p><a class="btn" href="tel:+496937401581" style="margin-top:1rem">Selbst erleben — Tisch sichern</a></section>
+<section id="faq"><p class="eye">Häufige Fragen</p><h2>Gut zu <em>wissen</em></h2><details><summary>Gibt es vegetarische und vegane Optionen?</summary><p>Ja, vegetarische und vegane Optionen gibt es. [Auswahl in der Karte markieren.]</p></details><details><summary>Was ist der Mittwoch-Sushi-Abend?</summary><p>Mittwochs ist Sushi-Abend. [Angebot und Zeiten bestätigen.]</p></details><details><summary>Gibt es Liefer- und Partyservice?</summary><p>Beides wurde beworben. [Gebiet, Mindestbestellwert und Ablauf bestätigen.]</p></details><details><summary>Wo finde ich SHIN?</summary><p>Bahnhofstraße 12, 63067 Offenbach am Main — Route über den Button unten. [Parkhinweise ergänzen.]</p></details><details><summary>Wie reserviere ich einen Tisch?</summary><p>Am schnellsten telefonisch unter 069 37401581 oder über das Anfrageformular auf dieser Seite.</p></details></section>
+<section id="kontakt"><p class="eye">Anfrage & Besuch</p><h2>Reservieren oder <em>vorbeikommen</em></h2><div class="grid two">
+<form action="mailto:adammaj.vietnamese@gmail.com" method="post" enctype="text/plain"><h3>Anfrage senden</h3><label>Name<input name="Name" required placeholder="Ihr Name"></label><label>Telefon oder E-Mail<input name="Kontakt" required placeholder="Wie erreichen wir Sie?"></label><label>Anliegen<select name="Anliegen"><option>Tischreservierung</option><option>Feier / Gruppe</option><option>Catering / Sonstiges</option></select></label><label>Nachricht<textarea name="Nachricht" rows="4" placeholder="Datum, Uhrzeit, Personenzahl …"></textarea></label><button class="btn" type="submit">Anfrage per E-Mail senden</button><small>Demo-Formular: öffnet Ihr E-Mail-Programm. [Vor Veröffentlichung mit echtem Versand verbinden.]</small></form>
+<div class="card"><h3>Öffnungszeiten</h3><table><tr><td>Montag</td><td>Ruhetag</td></tr><tr><td>Dienstag–Freitag</td><td>11:30–15:00 & 17:30–22:30 Uhr</td></tr><tr><td>Samstag</td><td>17:30–22:00 Uhr</td></tr><tr><td>Sonntag</td><td>13:30–22:30 Uhr</td></tr></table><p style="margin:.8rem 0">[Zeiten vor Veröffentlichung gemeinsam bestätigen — Quellen weichen leicht ab.]</p><h3>Adresse & Kontakt</h3><p><b>SHIN</b><br>Bahnhofstraße 12<br>63067 Offenbach am Main<br>Telefon: <a href="tel:+496937401581">069 37401581</a><br>E-Mail: <a href="mailto:adammaj.vietnamese@gmail.com">adammaj.vietnamese@gmail.com</a></p><p style="margin-top:1rem"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=SHIN+Bahnhofstraße+12+63067+Offenbach+am+Main" target="_blank" rel="noopener">Route planen</a></p><p style="margin-top:.8rem">[Karten- und Park-Platzhalter]</p></div></div></section>
+<section class="value" id="ihre-website"><p class="eye" style="color:inherit">Für den Inhaber</p><h2>Eine Website, die für <em>SHIN</em> arbeitet</h2><p style="max-width:44em;margin-bottom:1.4rem">Dieser Entwurf zeigt, wie Ihre eigene Website aussehen kann — statt nur auf Plattformen gefunden zu werden.</p><div class="grid grid3"><article class="card reveal"><span class="num">01</span><h3>Gefunden werden</h3><p>Eigene Website statt nur Plattform-Eintrag — mit Name, Ort und Küche, damit Gäste Sie bei Google finden.</p></article><article class="card reveal"><span class="num">02</span><h3>Vertrauen aufbauen</h3><p>Ihre echte Google-Bewertung prominent auf der Seite — der stärkste Beweis für neue Gäste.</p></article><article class="card reveal"><span class="num">03</span><h3>Speisekarte, die verkauft</h3><p>Gerichte mit Fotos und Preisen, die Appetit machen — jederzeit selbst aktualisierbar.</p></article><article class="card reveal"><span class="num">04</span><h3>Reservieren leicht gemacht</h3><p>Anrufen, Route und Anfrage mit einem Fingertipp — besonders auf dem Handy.</p></article><article class="card reveal"><span class="num">05</span><h3>Feiern & Catering anfragen</h3><p>Ein Formular für Gruppen, Feiern und Catering statt verpasster Anrufe.</p></article><article class="card reveal"><span class="num">06</span><h3>Alles an einem Ort</h3><p>Öffnungszeiten, Adresse, Anfahrt und Antworten auf die häufigsten Fragen — immer aktuell.</p></article></div><div class="proof"><div><b>Bereits bewiesen</b><p>Ihre verifizierte Google-Bewertung steht oben auf dieser Seite — kein erfundenes Lob, sondern Ihr echter Ruf als Verkaufsargument.</p></div>
+<div><b>Bereit in drei Schritten</b><p>1. Echte Fotos &amp; Preise einsetzen. 2. Zeiten und Karte bestätigen. 3. Eigene Domain, Impressum und Google-Profil verknüpfen.</p></div>
+<div><b>Danach gehört sie Ihnen</b><p>Keine Plattform-Abhängigkeit: Gäste finden, reservieren und fragen direkt bei Ihnen an — auf dem Handy in Sekunden.</p></div></div></section>
+<footer><h2 style="font-size:1.8rem">SHIN</h2><p>Bahnhofstraße 12 · 63067 Offenbach am Main · <a href="tel:+496937401581">069 37401581</a></p>
+<p style="margin-top:1rem"><b>Demo-Entwurf — nicht die offizielle Website.</b> Alle Angaben aus öffentlichen Einträgen, Platzhalter sind markiert. [Impressum-Platzhalter] · [Datenschutz-Platzhalter]</p>
+<p style="margin-top:1rem">Entwurf erstellt von Iyanu David Digital Revenue System · <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/" target="_blank" rel="noopener">Portfolio ansehen</a></p></footer>
+<div class="sticky"><a href="tel:+496937401581">📞 Anrufen</a><a href="https://www.google.com/maps/search/?api=1&query=SHIN+Bahnhofstraße+12+63067+Offenbach+am+Main" target="_blank" rel="noopener">Route</a><a href="#kontakt">Anfrage</a></div>
+<script>const o=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('on')),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>o.observe(el));</script>
+<script>
+const bar=document.getElementById('progress');addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+document.querySelectorAll('.reveal').forEach((el,i)=>el.style.transitionDelay=(i%3*90)+'ms');
+const panel=document.querySelector('.panel');if(panel&&matchMedia('(hover:hover)').matches){panel.addEventListener('pointermove',e=>{const r=panel.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;panel.style.transform=`perspective(900px) rotateY(${x*7}deg) rotateX(${-y*7}deg) translateY(-4px)`});panel.addEventListener('pointerleave',()=>panel.style.transform='');}
+</script></body></html>

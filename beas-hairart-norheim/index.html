@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<!-- outstanding-v4 -->
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bea's Hairart Norheim — Friseurmeisterin · Brautfrisuren & Haarverlängerungen</title>
+<meta name="description" content="Bea's Hairart in Norheim: Friseursalon von Beate Özcan seit 1997. 5,0 Sterne aus 32 Google-Bewertungen. Brautfrisuren, Haarverlängerungen, Schnitt & Farbe. Rotenfelser Str. 5, 55585 Norheim. Telefon 0671 32324.">
+<style>
+:root{--deep:#4a2430;--acc:#b96a4b;--gold:#d9a05b;--cream:#faf3ea;--paper:#fffaf3;--line:#ecdcc8;--serif:Georgia,'Palatino Linotype','Times New Roman',serif}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--cream);color:#2c2226;line-height:1.65;padding-bottom:64px}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;font-weight:600}h1{font-size:clamp(2.3rem,6vw,4.1rem)}h2{font-size:clamp(1.8rem,4.5vw,2.8rem)}em{color:var(--acc);font-style:italic}
+.eyebrow{text-transform:uppercase;letter-spacing:.24em;font-size:.7rem;font-weight:700;color:var(--acc)}
+.demo{background:var(--deep);color:#f3e2d3;text-align:center;font-size:.8rem;padding:.45rem 1rem;letter-spacing:.04em}
+nav{position:sticky;top:0;z-index:50;background:rgba(250,243,234,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:.8rem 5vw;gap:1rem}
+nav .logo{font-family:var(--serif);font-size:1.3rem;color:var(--deep)}nav .logo b{color:var(--acc)}nav a{color:var(--deep);text-decoration:none;font-size:.9rem;margin-left:1.1rem}
+nav .call{background:var(--acc);color:#fff;padding:.55rem 1.1rem;border-radius:999px;font-weight:700}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;padding:4.2rem 5vw 3.2rem;align-items:center;max-width:1200px;margin:auto}
+.hero p{font-size:1.13rem;margin:1.1rem 0 1.5rem;max-width:34rem}
+.rating{display:inline-flex;gap:.55rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem 1.05rem;font-weight:700;margin-bottom:1.2rem;box-shadow:0 4px 14px rgba(74,36,48,.08)}
+.stars{color:var(--gold);letter-spacing:.12em}
+.btn{display:inline-block;background:var(--deep);color:#fff;text-decoration:none;padding:.92rem 1.8rem;border-radius:999px;font-weight:700;transition:.25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(74,36,48,.25)}.btn.alt{background:transparent;color:var(--deep);border:2px solid var(--deep);margin-left:.6rem}
+.art{position:relative;min-height:400px;border-radius:180px 180px 28px 28px;background:radial-gradient(circle at 80% 14%,var(--gold) 0 13%,transparent 14%),radial-gradient(circle at 14% 88%,var(--acc) 0 10%,transparent 11%),linear-gradient(160deg,#6b3444,var(--deep) 70%);color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:2.2rem;overflow:hidden}
+.art:before{content:"";position:absolute;inset:16px;border:1px solid #ffffff55;border-radius:165px 165px 20px 20px}
+.art .big{font-family:var(--serif);font-size:clamp(2.3rem,5vw,3.5rem);line-height:1.05}.art .tag{opacity:.92}
+.badge{position:absolute;top:34px;right:30px;background:var(--gold);color:var(--deep);font-weight:800;border-radius:50%;width:92px;height:92px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:.78rem;line-height:1.25;transform:rotate(8deg);box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.marquee{background:var(--deep);color:#f3e2d3;overflow:hidden;white-space:nowrap;padding:.65rem 0;font-family:var(--serif);font-style:italic}
+.marquee span{display:inline-block;padding-right:2.5rem;animation:slide 26s linear infinite}
+@keyframes slide{to{transform:translateX(-50%)}}
+section{max-width:1200px;margin:auto;padding:3.6rem 5vw}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.strip div{border-top:2px solid var(--acc);padding-top:.9rem}.strip b{font-family:var(--serif);font-size:1.6rem;color:var(--acc);display:block}
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.path{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:2rem;transition:.25s}
+.path:hover{transform:translateY(-5px);box-shadow:0 16px 32px rgba(74,36,48,.13)}
+.path h3{font-size:1.55rem;margin:.5rem 0}.path a{color:var(--acc);font-weight:700;text-decoration:none}
+.dark{background:var(--deep);color:#f7ead9;border-radius:32px;padding:3rem 5vw;max-width:1200px;margin:1rem auto}
+.dark h2{color:#fff}.dark .eyebrow{color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;margin-top:2rem}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:1.6rem;transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 30px rgba(74,36,48,.13)}
+.card .tag{font-size:.68rem;text-transform:uppercase;letter-spacing:.18em;color:var(--acc);font-weight:800}
+.card h3{font-size:1.3rem;margin:.45rem 0}.card .price{font-family:var(--serif);color:var(--deep);font-weight:700;margin-top:.8rem}
+.card .cta{display:inline-block;margin-top:.9rem;background:var(--deep);color:#fff;text-decoration:none;padding:.55rem 1.2rem;border-radius:999px;font-size:.88rem;font-weight:700}
+.banner{position:relative;border-radius:32px;overflow:hidden;background:linear-gradient(120deg,#6b3444,var(--acc));color:#fff;padding:4rem 5vw;text-align:center}
+.banner h2{color:#fff}.banner p{max-width:38rem;margin:1rem auto 1.6rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;margin-top:2rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:22px;padding:1.7rem}.step b{font-family:var(--serif);font-size:2rem;color:var(--gold)}
+.value{background:#fff;border:1px solid var(--line);border-radius:32px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.hours{width:100%;border-collapse:collapse}.hours td{padding:.45rem 0;border-bottom:1px dashed var(--line)}.hours td:last-child{text-align:right;font-weight:600}
+.note{font-size:.85rem;opacity:.75;margin-top:.6rem}
+footer{background:var(--deep);color:#e9d5c3;padding:3.2rem 5vw 2rem}
+footer .wrap{max-width:1200px;margin:auto}footer h2{color:#fff;font-size:1.7rem;margin-bottom:1.2rem}
+details{border-bottom:1px solid #ffffff2e;padding:.9rem 0}summary{cursor:pointer;font-weight:700;color:#fff}
+.credit{margin-top:2.2rem;font-size:.88rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.credit a{color:var(--gold)}
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:.6rem;padding:.6rem;background:rgba(250,243,234,.96);border-top:1px solid var(--line)}
+.stickybar a{flex:1;text-align:center;text-decoration:none;font-weight:800;padding:.85rem;border-radius:14px}
+.stickybar .a{background:var(--acc);color:#fff}.stickybar .b{background:var(--deep);color:#fff}
+.reveal{opacity:0;transform:translateY(22px);transition:.7s ease}.reveal.in{opacity:1;transform:none}
+@media(max-width:820px){.hero,.paths,.contact{grid-template-columns:1fr}.strip{grid-template-columns:1fr 1fr}.grid,.steps{grid-template-columns:1fr}nav .links{display:none}.art{min-height:320px}}
+</style></head><body>
+<div class="demo">Demo-Entwurf — nicht die offizielle Website</div>
+<nav><div class="logo">Bea's <b>Hairart</b></div><div class="links"><a href="#leistungen">Leistungen</a><a href="#ueber">Über uns</a><a href="#ihre-website">Ihre Website</a><a href="#kontakt">Kontakt</a></div><a class="call" href="tel:+4967132324">0671 32324</a></nav>
+
+<header class="hero">
+<div>
+<div class="rating"><span class="stars">★★★★★</span> 5,0 · 32 Google-Bewertungen</div>
+<p class="eyebrow">Friseursalon in Norheim · seit 1997</p>
+<h1>Haarkunst mit <em>Meisterhand</em> — mitten in Norheim.</h1>
+<p>Beate Özcan, Friseurmeisterin, führt ihren Salon seit 1997. Ob Brautfrisur für den großen Tag, Haarverlängerung für mehr Fülle oder der Schnitt, der einfach sitzt — hier zählt Handwerk, Beratung und Ruhe.</p>
+<a class="btn" href="tel:+4967132324">Termin anrufen</a><a class="btn alt" href="#leistungen">Leistungen ansehen</a>
+</div>
+<div class="art"><div class="badge">5,0 ★<br>Google</div><div class="big">Bea's<br><em>Hairart</em></div><div class="tag">Rotenfelser Str. 5 · 55585 Norheim<br>[Foto des Salons folgt]</div></div>
+</header>
+
+<div class="marquee"><span>Brautfrisuren ✦ Haarverlängerungen ✦ Schnitt &amp; Farbe ✦ Meisterbetrieb seit 1997 ✦ Norheim an der Nahe ✦&nbsp;</span><span>Brautfrisuren ✦ Haarverlängerungen ✦ Schnitt &amp; Farbe ✦ Meisterbetrieb seit 1997 ✦ Norheim an der Nahe ✦&nbsp;</span></div>
+
+<section class="reveal"><div class="strip">
+<div><b>01</b>Meisterbetrieb — Inhaberin Beate Özcan, Friseurmeisterin.</div>
+<div><b>02</b>Seit 1997 in Norheim — über 25 Jahre Erfahrung an der Nahe.</div>
+<div><b>03</b>5,0 Sterne aus 32 Google-Bewertungen, Platz 1 in Norheim.</div>
+<div><b>04</b>Spezialisiert auf Brautfrisuren &amp; Haarverlängerungen.</div>
+</div></section>
+
+<section class="reveal"><p class="eyebrow">Zwei Wege zu Ihrem Termin</p><h2>Alltag oder <em>großer Auftritt?</em></h2>
+<div class="paths" style="margin-top:1.8rem">
+<div class="path"><p class="eyebrow">Jeden Tag schön</p><h3>Schnitt, Farbe &amp; Pflege</h3><p>Der Schnitt, der zu Ihrem Haar und Ihrem Alltag passt — ehrlich beraten, sauber gearbeitet, ohne Hektik.</p><p style="margin-top:1rem"><a href="tel:+4967132324">Termin sichern →</a></p></div>
+<div class="path"><p class="eyebrow">Für besondere Tage</p><h3>Brautfrisuren &amp; Verlängerungen</h3><p>Hochzeit, Feier oder einfach mehr Länge und Fülle: Wir planen Ihre Frisur in Ruhe — inklusive Beratung vorab.</p><p style="margin-top:1rem"><a href="tel:+4967132324">Beratung anfragen →</a></p></div>
+</div></section>
+
+<div class="dark reveal" id="ueber"><p class="eyebrow">Über Bea's Hairart</p><h2>Ein Salon, eine Meisterin, <em>ein Anspruch.</em></h2>
+<p style="max-width:44rem;margin-top:1rem">1997 eröffnete Beate Özcan ihren eigenen Salon in Norheim — und führt ihn bis heute persönlich. Keine Kette, kein Fließband: Sie sitzen bei der Inhaberin selbst, die Ihr Haar kennt und sich Zeit nimmt. Das Ergebnis sehen auch die Bewertungen: 5,0 Sterne auf Google.</p></div>
+
+<section id="leistungen" class="reveal"><p class="eyebrow">Leistungen</p><h2>Was wir für Ihr Haar <em>tun können</em></h2>
+<div class="grid">
+<div class="card"><span class="tag">Spezialität</span><h3>Brautfrisuren</h3><p>Ihre Frisur für den schönsten Tag — abgestimmt auf Kleid, Stil und Ihren Typ, mit Probetermin nach Absprache.</p><div class="price">[Preis]</div><a class="cta" href="tel:+4967132324">Anfragen</a></div>
+<div class="card"><span class="tag">Spezialität</span><h3>Haarverlängerungen</h3><p>Mehr Länge, mehr Fülle, natürlich im Ergebnis. Beratung zu Methode und Pflege inklusive.</p><div class="price">[Preis]</div><a class="cta" href="tel:+4967132324">Anfragen</a></div>
+<div class="card"><span class="tag">Klassik</span><h3>Damenhaarschnitt</h3><p>Vom gepflegten Bob bis zur langen Mähne — Schnitt nach Beratung, inklusive Styling.</p><div class="price">[Preis]</div><a class="cta" href="tel:+4967132324">Anfragen</a></div>
+<div class="card"><span class="tag">Klassik</span><h3>Herren- &amp; Kinderschnitt</h3><p>Präzise, unkompliziert, termintreu — für die ganze Familie aus Norheim und Umgebung.</p><div class="price">[Preis]</div><a class="cta" href="tel:+4967132324">Anfragen</a></div>
+<div class="card"><span class="tag">Farbe</span><h3>Coloration &amp; Strähnen</h3><p>Farbe, die zu Hautton und Haarstruktur passt — von natürlicher Veredelung bis zum frischen Ton.</p><div class="price">[Preis]</div><a class="cta" href="tel:+4967132324">Anfragen</a></div>
+<div class="card"><span class="tag">Pflege</span><h3>Pflege &amp; Styling</h3><p>Kuren, Föhnen, Hochstecken — der Feinschliff für jeden Anlass.</p><div class="price">[Preis]</div><a class="cta" href="tel:+4967132324">Anfragen</a></div>
+</div><p class="note">Preise sind Platzhalter und werden durch die echten Angaben der Inhaberin ersetzt.</p></section>
+
+<section class="reveal"><div class="banner"><p class="eyebrow" style="color:#f3d9b8">Norheim an der Nahe</p><h2>5,0 Sterne sprechen für sich.</h2><p>32 Google-Bewertungen, Platz 1 unter den Friseuren in Norheim — überzeugen Sie sich selbst und sichern Sie Ihren Termin.</p><a class="btn" style="background:#fff;color:var(--deep)" href="tel:+4967132324">0671 32324 anrufen</a></div></section>
+
+<section class="reveal"><p class="eyebrow">So einfach geht's</p><h2>In drei Schritten zum <em>neuen Look</em></h2>
+<div class="steps">
+<div class="step"><b>1</b><h3>Anrufen</h3><p>Ein Anruf genügt: 0671 32324. Wir finden einen Termin, der in Ihren Alltag passt.</p></div>
+<div class="step"><b>2</b><h3>Beratung</h3><p>Wir besprechen Wunsch, Haarstruktur und Pflege — ehrlich und ohne Verkaufsdruck.</p></div>
+<div class="step"><b>3</b><h3>Strahlen</h3><p>Sie verlassen den Salon mit einer Frisur, die sitzt — und die Sie zu Hause nachstylen können.</p></div>
+</div></section>
+
+<section class="value reveal" id="ihre-website"><p class="eyebrow">Für die Inhaberin</p><h2>Eine Website, die für Bea's Hairart <em>arbeitet</em></h2>
+<div class="grid">
+<div class="card"><h3>Gefunden werden in Norheim</h3><p>Wer „Friseur Norheim“ googelt, landet direkt bei Ihnen — nicht auf Verzeichnissen mit fremder Werbung.</p></div>
+<div class="card"><h3>Leistungen &amp; Zeiten immer aktuell</h3><p>Brautfrisuren, Verlängerungen, Öffnungszeiten — einmal gepflegt, für alle sichtbar, auch an Feiertagen.</p></div>
+<div class="card"><h3>Ein-Tipp-Anruf &amp; Route</h3><p>Kundinnen rufen mit einem Fingertipp an oder starten die Navigation zur Rotenfelser Straße.</p></div>
+<div class="card"><h3>Terminanfragen ohne Telefonkette</h3><p>Anfragen kommen strukturiert per E-Mail — auch abends, wenn der Salon geschlossen ist.</p></div>
+<div class="card"><h3>Vertrauen durch 5,0 Sterne</h3><p>Ihre Google-Bewertung steht direkt neben den Kontakt-Buttons — der stärkste Beweis für neue Kundinnen.</p></div>
+<div class="card"><h3>Schnell auf jedem Handy</h3><p>Mobile-first gebaut, lädt in Sekunden — so, wie Ihre Kundinnen heute suchen und buchen.</p></div>
+</div></section>
+
+<section id="kontakt" class="reveal"><p class="eyebrow">Kontakt &amp; Öffnungszeiten</p><h2>Wir freuen uns <em>auf Sie</em></h2>
+<div class="contact" style="margin-top:1.8rem">
+<div><h3>Bea's Hairart</h3><p>Beate Özcan<br>Rotenfelser Str. 5<br>55585 Norheim</p>
+<p style="margin-top:1rem"><a class="btn" href="tel:+4967132324">0671 32324</a> <a class="btn alt" href="mailto:beashairart22@gmail.com">E-Mail schreiben</a></p>
+<p style="margin-top:1rem"><a href="https://www.google.com/maps/search/?api=1&query=Bea%27s+Hairart+Rotenfelser+Str.+5+55585+Norheim" style="color:var(--acc);font-weight:700">Route in Google Maps öffnen →</a></p></div>
+<div><table class="hours">
+<tr><td>Montag – Mittwoch</td><td>09:00 – 18:00</td></tr>
+<tr><td>Donnerstag</td><td>09:00 – 13:00</td></tr>
+<tr><td>Freitag</td><td>09:00 – 18:00</td></tr>
+<tr><td>Samstag</td><td>09:00 – 13:00</td></tr>
+<tr><td>Sonntag</td><td>geschlossen</td></tr></table>
+<p class="note">[Öffnungszeiten bitte bestätigen — Angaben aus Verzeichnissen]</p></div>
+</div></section>
+
+<footer><div class="wrap"><h2>Häufige Fragen</h2>
+<details><summary>Brauche ich einen Termin?</summary><p>Ein Termin ist empfehlenswert, damit wir uns Zeit für Sie nehmen können. Rufen Sie einfach an: 0671 32324.</p></details>
+<details><summary>Bieten Sie Brautfrisuren mit Probetermin an?</summary><p>Ja, Brautfrisuren sind eine Spezialität des Salons. Details und Probetermin besprechen wir persönlich. [Details bestätigen]</p></details>
+<details><summary>Wo finde ich den Salon?</summary><p>Rotenfelser Str. 5, 55585 Norheim — über den Routen-Link oben kommen Sie direkt zur Navigation.</p></details>
+<details><summary>Wie kann ich bezahlen?</summary><p>[Zahlungsarten bitte ergänzen]</p></details>
+<div class="credit"><span>Entwurf erstellt von Iyanu David Digital Revenue System</span><a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/">Portfolio ansehen →</a></div>
+<p class="note" style="color:#cbb39e">Demo-Entwurf — nicht die offizielle Website. Alle Angaben ohne Gewähr; Fotos und Preise sind Platzhalter.</p>
+</div></footer>
+
+<div class="stickybar"><a class="a" href="tel:+4967132324">📞 Anrufen</a><a class="b" href="https://www.google.com/maps/search/?api=1&query=Bea%27s+Hairart+Rotenfelser+Str.+5+55585+Norheim">Route</a></div>
+<script>const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));</script>
+</body></html>

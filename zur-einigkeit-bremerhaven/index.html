@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<!-- outstanding-v4 -->
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zur Einigkeit Bremerhaven — Die gemütliche Kneipe in Lehe</title>
+<meta name="description" content="Kneipe Zur Einigkeit in Bremerhaven-Lehe: familiengeführt, Fassbier, Longdrinks, Skat und Dart. 4,8 Sterne bei Google. Auguststraße 1.">
+<style>
+:root{--cream:#f7f1e3;--green:#1e4634;--green2:#2c6349;--brass:#c49a3f;--wood:#6b4a2b;--ink:#2b2b26;--muted:#6d6a5e;--card:#fffdf7;--line:#e3d5b8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--ink);line-height:1.65;padding-bottom:74px}
+a{color:var(--green2)}
+.demo{background:#12291e;color:#d9e8dd;text-align:center;font-family:Verdana,sans-serif;font-size:.78rem;letter-spacing:.06em;padding:.5rem 1rem}
+nav{position:sticky;top:0;z-index:20;background:rgba(247,241,227,.97);border-bottom:3px double var(--brass);display:flex;justify-content:space-between;align-items:center;padding:.8rem 5vw}
+.logo{font-size:1.45rem;color:var(--green);font-weight:bold;letter-spacing:.04em}
+.logo span{color:var(--brass)}
+nav .links a{margin-left:1.2rem;text-decoration:none;font-family:Verdana,sans-serif;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+.hero{display:grid;grid-template-columns:.95fr 1.05fr;gap:2.5rem;align-items:center;padding:4rem 5vw 3rem;max-width:1200px;margin:auto}
+.heroart{position:relative;background:linear-gradient(160deg,var(--green2),var(--green) 65%,#12291e);border-radius:18px;min-height:400px;display:flex;align-items:center;justify-content:center;color:#eef4e9;text-align:center;padding:2rem;overflow:hidden;box-shadow:0 20px 44px rgba(30,70,52,.3)}
+.heroart .big{font-size:5rem}
+.heroart p{font-family:Verdana,sans-serif;font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;opacity:.9}
+.badge{position:absolute;bottom:20px;right:-8px;background:var(--brass);color:#3a2a05;font-family:Verdana,sans-serif;font-weight:bold;font-size:.78rem;padding:.5rem 1rem;transform:rotate(-5deg);border-radius:6px;box-shadow:0 6px 16px rgba(0,0,0,.3)}
+.eyebrow{font-family:Verdana,sans-serif;font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--brass);font-weight:bold}
+h1{font-size:clamp(2.4rem,5.5vw,4rem);line-height:1.08;color:var(--green);margin:.6rem 0}
+h1 em{color:var(--wood)}
+.lead{font-size:1.12rem;color:var(--muted);max-width:34rem}
+.rating{display:inline-flex;gap:.6rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.55rem 1.1rem;margin:1.4rem 0;font-family:Verdana,sans-serif;font-size:.9rem;box-shadow:0 8px 24px rgba(30,70,52,.12)}
+.stars{color:var(--brass);letter-spacing:.1em}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;padding:.9rem 1.6rem;border-radius:8px;font-family:Verdana,sans-serif;font-size:.9rem;transition:.25s}
+.btn:hover{background:#12291e;transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--green);border:2px solid var(--green)}
+.marquee{background:var(--green);color:#e8d9ae;overflow:hidden;white-space:nowrap;padding:.65rem 0;font-family:Verdana,sans-serif;font-size:.82rem;letter-spacing:.25em;text-transform:uppercase}
+.marquee span{display:inline-block;animation:scroll 26s linear infinite}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{max-width:1200px;margin:auto;padding:3.5rem 5vw}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);color:var(--green);margin:.4rem 0 1rem}
+h2 em{color:var(--wood)}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.strip div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.4rem;transition:.25s}
+.strip div:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(30,70,52,.15)}
+.num{font-size:2rem;color:var(--brass);font-style:italic}
+.strip h3{margin:.4rem 0;color:var(--green)}
+.strip p,.card p{color:var(--muted);font-size:.97rem}
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.path{border-radius:16px;padding:2.2rem;color:#fff}
+.path.a{background:linear-gradient(140deg,var(--green2),var(--green))}
+.path.b{background:linear-gradient(140deg,var(--wood),#4a3018)}
+.path h3{font-size:1.6rem;margin-bottom:.6rem}
+.path a{display:inline-block;margin-top:1rem;background:#fff;color:var(--green);padding:.7rem 1.3rem;border-radius:8px;text-decoration:none;font-family:Verdana,sans-serif;font-size:.85rem;font-weight:bold}
+.dark{background:#12291e;color:#d9e8dd;border-radius:18px;padding:3rem 5vw}
+.dark h2{color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1.6rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.5rem;transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(30,70,52,.15)}
+.card .icon{font-size:2rem}
+.card h3{color:var(--green);margin:.5rem 0 .3rem}
+.ph{font-family:Verdana,sans-serif;font-size:.75rem;color:var(--brass);letter-spacing:.08em;text-transform:uppercase}
+.banner{background:linear-gradient(120deg,var(--brass),var(--wood));border-radius:18px;padding:3rem 5vw;text-align:center;color:#fff}
+.banner h2{color:#fff}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.step{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.6rem}
+.step .num{font-size:2.4rem}
+.value{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:3rem 5vw}
+footer{background:#12291e;color:#c4d8c9;padding:3rem 5vw 2rem}
+footer .wrap{max-width:1200px;margin:auto}
+footer a{color:var(--brass)}
+details{border-bottom:1px solid rgba(255,255,255,.2);padding:.9rem 0}
+summary{cursor:pointer;font-size:1.05rem;color:#fff}
+.credit{margin-top:2rem;font-family:Verdana,sans-serif;font-size:.8rem;opacity:.85}
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);display:flex}
+.stickybar a{flex:1;text-align:center;padding:1rem .4rem;text-decoration:none;font-family:Verdana,sans-serif;font-size:.88rem;font-weight:bold;color:var(--green)}
+.stickybar a:first-child{background:var(--green);color:#fff}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:820px){.hero,.paths{grid-template-columns:1fr}.strip,.grid,.steps{grid-template-columns:1fr 1fr}nav .links{display:none}}
+@media(max-width:520px){.strip,.grid,.steps{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="demo">Demo-Entwurf — nicht die offizielle Website</div>
+<nav><div class="logo">Zur <span>Einigkeit</span></div><div class="links"><a href="#angebot">Die Kneipe</a><a href="#clubzimmer">Clubzimmer</a><a href="#ihre-website">Ihre Website</a><a href="#kontakt">Kontakt</a></div></nav>
+
+<header class="hero">
+<div class="heroart"><div><div class="big">🍺</div><p>[Foto-Platzhalter — Ihr Tresen, Ihre Gäste, Ihr Clubzimmer]</p></div><div class="badge">Familiengeführt in Lehe</div></div>
+<div>
+<p class="eyebrow">Kneipe · Auguststraße 1 · Bremerhaven-Lehe</p>
+<h1>Die kleine Kneipe, in der man sich <em>wohlfühlt</em></h1>
+<p class="lead">Familiengeführt, gemütlich, ehrlich: Fassbier, Longdrinks und eiskalter Kümmerling — dazu Skat, Dart und ein Clubzimmer für Ihre Runde. Bei Susi ist man einfach gern.</p>
+<div class="rating"><span class="stars">★★★★★</span><strong>4,8</strong> Sterne bei Google</div>
+<div class="cta"><a class="btn" href="tel:+4947156184">Jetzt anrufen</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Zur+Einigkeit+Auguststra%C3%9Fe+1+27576+Bremerhaven">Route planen</a></div>
+</div>
+</header>
+
+<div class="marquee"><span>Fassbier · Longdrinks · Beck's · Kümmerling · Skat · Dart · Clubzimmer ·&nbsp;Fassbier · Longdrinks · Beck's · Kümmerling · Skat · Dart · Clubzimmer ·&nbsp;</span></div>
+
+<section class="reveal" id="angebot">
+<p class="eyebrow">Warum Zur Einigkeit</p><h2>Vier Gründe, <em>reinzuschauen</em></h2>
+<div class="strip">
+<div><div class="num">01</div><h3>Ehrliche Preise</h3><p>Angenehme Preise, freundlicher Service — wie es sich für eine Leher Kneipe gehört.</p></div>
+<div><div class="num">02</div><h3>Fassbier &amp; Longdrinks</h3><p>Frisch gezapft, dazu Beck's und eiskalter Kümmerling.</p></div>
+<div><div class="num">03</div><h3>Skat &amp; Dart</h3><p>Vereinslokal des Skat Vereins SC Waterkant, zwei Dartautomaten.</p></div>
+<div><div class="num">04</div><h3>Für alle Generationen</h3><p>Gemischtes Publikum von 20 bis 70 — hier kennt man sich.</p></div>
+</div>
+</section>
+
+<section class="reveal">
+<div class="paths">
+<div class="path a"><h3>Feierabend bei uns</h3><p>Auguststraße 1 in Lehe — einfach reinkommen, Platz nehmen, wohlfühlen. Barzahlung, kein Schnickschnack.</p><a href="tel:+4947156184">Anrufen</a></div>
+<div class="path b" id="clubzimmer"><h3>Clubzimmer für Ihre Runde</h3><p>Geburtstag, Vereinsabend oder Skatrunde: Unser Clubzimmer steht für Ihre Feier bereit.</p><a href="mailto:susiramic@googlemail.com?subject=Clubzimmer-Anfrage">Clubzimmer anfragen</a></div>
+</div>
+</section>
+
+<section class="reveal"><div class="dark">
+<p class="eyebrow">Seit Jahren in Lehe</p><h2>Eine Kneipe wie <em>früher</em> — im besten Sinne</h2>
+<p>Kleine, alte Leher Kneipe mit Herz: Kein Ausschank an Betrunkene, dafür ehrliche Gespräche, nette Wirtin und Gäste, die wiederkommen. Genau das schätzen unsere Besucher — 4,8 Sterne sprechen für sich.</p>
+</div></section>
+
+<section class="reveal">
+<p class="eyebrow">An der Theke</p><h2>Beliebt bei <em>unseren Gästen</em></h2>
+<div class="grid">
+<div class="card"><div class="icon">🍺</div><h3>Fassbier</h3><p>Frisch gezapft und ehrlich eingeschenkt.</p><p class="ph">[Preise — Platzhalter]</p></div>
+<div class="card"><div class="icon">🍹</div><h3>Longdrinks</h3><p>Für den langen Abend mit Freunden.</p><p class="ph">[Preise — Platzhalter]</p></div>
+<div class="card"><div class="icon">🧊</div><h3>Eiskalter Kümmerling</h3><p>So, wie er sein muss.</p><p class="ph">[Preise — Platzhalter]</p></div>
+<div class="card"><div class="icon">🃏</div><h3>Skat</h3><p>Heimat des SC Waterkant.</p><p class="ph">[Termine — Platzhalter]</p></div>
+<div class="card"><div class="icon">🎯</div><h3>Dart</h3><p>Zwei Automaten warten auf Ihre Runde.</p><p class="ph">[Termine — Platzhalter]</p></div>
+<div class="card"><div class="icon">🍰</div><h3>Kaffee &amp; Kuchen</h3><p>Auch tagsüber eine gute Adresse.</p><p class="ph">[Angebot — Platzhalter]</p></div>
+</div>
+</section>
+
+<section class="reveal"><div class="banner">
+<h2>4,8 Sterne. <em>Eine Wirtin mit Herz.</em></h2>
+<p>Das sagen Ihre Gäste schon heute — diese Website sorgt dafür, dass es auch alle anderen erfahren.</p>
+</div></section>
+
+<section class="reveal">
+<p class="eyebrow">So einfach geht's</p><h2>In drei Schritten <em>an die Theke</em></h2>
+<div class="steps">
+<div class="step"><div class="num">1</div><h3>Vorbeikommen oder anrufen</h3><p>Für den Feierabend oder das Clubzimmer.</p></div>
+<div class="step"><div class="num">2</div><h3>Termin sichern</h3><p>Wir bestätigen Ihre Runde persönlich.</p></div>
+<div class="step"><div class="num">3</div><h3>Wohlfühlen</h3><p>Sie genießen den Abend — wir kümmern uns um den Rest.</p></div>
+</div>
+</section>
+
+<section class="reveal" id="kontakt">
+<p class="eyebrow">Kontakt &amp; Anfahrt</p><h2>Wir freuen uns <em>auf Sie</em></h2>
+<p><strong>Zur Einigkeit</strong><br>Auguststraße 1, 27576 Bremerhaven (Lehe)<br>
+Telefon: <a href="tel:+4947156184">0471 56184</a><br>
+E-Mail: <a href="mailto:susiramic@googlemail.com">susiramic@googlemail.com</a></p>
+<p class="ph" style="margin-top:1rem">[Öffnungszeiten — Platzhalter, werden mit Ihnen abgestimmt]</p>
+<p style="margin-top:1rem"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Zur+Einigkeit+Auguststra%C3%9Fe+1+27576+Bremerhaven">Route in Google Maps öffnen</a></p>
+</section>
+
+<section class="reveal"><div class="value" id="ihre-website">
+<p class="eyebrow">Für die Wirtin</p><h2>Eine Website, die für <em>Zur Einigkeit</em> arbeitet</h2>
+<div class="grid">
+<div class="card"><h3>Gefunden werden in Bremerhaven</h3><p>Wer „Kneipe Lehe“ googelt, landet bei Ihnen — nicht auf Verzeichnissen.</p></div>
+<div class="card"><h3>Zeiten immer aktuell</h3><p>Öffnungszeiten und Skat-/Dart-Termine pflegen wir an einem Ort.</p></div>
+<div class="card"><h3>Ein Tipp: Anruf &amp; Route</h3><p>Gäste rufen an oder navigieren direkt zu Ihnen — ohne Umwege.</p></div>
+<div class="card"><h3>Clubzimmer-Anfragen</h3><p>Anfragen für Feiern und Vereinsabende kommen direkt in Ihr Postfach.</p></div>
+<div class="card"><h3>Vertrauen durch 4,8 Sterne</h3><p>Ihre Google-Bewertung steht prominent neben jedem Kontakt-Button.</p></div>
+<div class="card"><h3>Schnell auf jedem Handy</h3><p>Mobile-first gebaut — die meisten Gäste suchen unterwegs.</p></div>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<h2 style="color:#fff">Häufige Fragen</h2>
+<details><summary>Kann ich das Clubzimmer für eine Feier mieten?</summary><p>Ja — schreiben Sie uns einfach eine E-Mail oder rufen Sie an, wir besprechen alles persönlich.</p></details>
+<details><summary>Kann ich mit Karte zahlen?</summary><p>Bei uns gilt Barzahlung — ehrlich und unkompliziert.</p></details>
+<details><summary>Wo finde ich Zur Einigkeit?</summary><p>Auguststraße 1 in Bremerhaven-Lehe, gleich um die Ecke.</p></details>
+<p class="credit">Entwurf erstellt von Iyanu David Digital Revenue System · <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/">Portfolio ansehen</a></p>
+</div></footer>
+
+<div class="stickybar"><a href="tel:+4947156184">📞 Anrufen</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Zur+Einigkeit+Auguststra%C3%9Fe+1+27576+Bremerhaven">Route</a><a href="mailto:susiramic@googlemail.com">E-Mail</a></div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

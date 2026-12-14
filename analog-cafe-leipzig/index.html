@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<!-- outstanding-v4 -->
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANALOG Café &amp; Bar Leipzig — Kaffee, Kuchen &amp; Live-Musik in Neustadt-Neuschönefeld</title>
+<meta name="description" content="ANALOG Café und Bar, Hedwigstraße 20, 04315 Leipzig. 4,9 Sterne aus 258 Google-Bewertungen. Iced Latte, hausgemachter Käsekuchen, vegane Kuchen, Vintage-Atmosphäre im Pöge-Haus.">
+<style>
+:root{--paper:#f4ead8;--ink:#26201a;--teal:#1f5c57;--rust:#c05a2e;--mustard:#d9a441;--card:#fbf5e8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Courier New',monospace;background:var(--paper);color:var(--ink);line-height:1.65}
+.demo{background:var(--ink);color:var(--mustard);text-align:center;padding:.5rem 1rem;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+nav{position:sticky;top:0;background:rgba(244,234,216,.97);display:flex;justify-content:space-between;align-items:center;padding:.9rem 5%;border-bottom:3px double var(--ink);z-index:10}
+.logo{font-size:1.5rem;font-weight:bold;letter-spacing:.2em}.logo em{color:var(--rust);font-style:normal}
+nav a{color:var(--ink);text-decoration:none;margin-left:1.2rem;font-size:.9rem;text-transform:uppercase}
+.hero{display:grid;grid-template-columns:.95fr 1.05fr;gap:2rem;padding:4rem 5%;align-items:center}
+.eyebrow{text-transform:uppercase;letter-spacing:.3em;font-size:.72rem;color:var(--teal);font-weight:bold}
+h1{font-family:Georgia,serif;font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.12;margin:.6rem 0}h1 em{color:var(--rust)}
+.rating{display:inline-block;background:var(--teal);color:#fff;padding:.5rem 1rem;font-weight:bold;margin:1rem 0;transform:rotate(-1.5deg)}
+.btn{display:inline-block;background:var(--rust);color:#fff;padding:.9rem 1.7rem;text-decoration:none;font-weight:bold;margin:.4rem .4rem .4rem 0;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);transition:all .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn.alt{background:var(--card);color:var(--teal)}
+.panel{background:repeating-linear-gradient(45deg,#1f5c57,#1f5c57 14px,#256862 14px,#256862 28px);border:3px solid var(--ink);min-height:380px;display:flex;align-items:center;justify-content:center;color:#fff;text-align:center;padding:2rem;position:relative;box-shadow:8px 8px 0 var(--mustard)}
+.panel .big{font-size:5rem}.badge{position:absolute;top:16px;left:16px;background:var(--mustard);color:var(--ink);border:2px solid var(--ink);padding:.6rem .9rem;font-weight:bold;transform:rotate(-6deg)}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:2rem 5%}
+.strip div{background:var(--card);border:2px solid var(--ink);padding:1.2rem}
+.strip b{color:var(--rust);font-size:1.3rem}
+section{padding:3.5rem 5%}h2{font-family:Georgia,serif;font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:1rem}h2 em{color:var(--teal)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.card{background:var(--card);border:2px solid var(--ink);padding:1.4rem;transition:transform .2s}
+.card:hover{transform:translateY(-5px) rotate(-.5deg)}
+.tag{font-size:.72rem;text-transform:uppercase;letter-spacing:.18em;color:var(--rust);font-weight:bold}
+.price{font-weight:bold;color:var(--teal);margin-top:.6rem}
+.dark{background:var(--ink);color:#efe3cb}.dark h2 em{color:var(--mustard)}
+.dark .card{background:#332a20;color:#efe3cb;border-color:var(--mustard)}
+.marquee{background:var(--mustard);color:var(--ink);overflow:hidden;white-space:nowrap;padding:.7rem 0;font-weight:bold;text-transform:uppercase;letter-spacing:.1em}
+.marquee span{display:inline-block;animation:scroll 24s linear infinite}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.reveal{opacity:0;transform:translateY(24px);transition:all .7s}.reveal.on{opacity:1;transform:none}
+footer{background:var(--teal);color:#e9f0e4;padding:3rem 5% 6rem}footer a{color:var(--mustard)}
+details{margin:.6rem 0;background:#1a4c48;padding:.9rem 1.1rem;border:1px solid var(--mustard)}
+.bar{position:fixed;bottom:0;left:0;right:0;background:var(--ink);display:flex;z-index:20}
+.bar a{flex:1;text-align:center;color:#fff;text-decoration:none;padding:1rem;font-weight:bold;text-transform:uppercase}
+.bar a:first-child{background:var(--rust)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.strip{grid-template-columns:1fr 1fr}nav .links{display:none}}
+</style>
+</head>
+<body>
+<div class="demo">Demo-Entwurf — nicht die offizielle Website</div>
+<nav><div class="logo">ANA<em>LOG</em></div><div class="links"><a href="#karte">Karte</a><a href="#ueber-uns">Über uns</a><a href="#ihre-website">Ihre Website</a><a href="#kontakt">Kontakt</a></div></nav>
+
+<header class="hero">
+<div class="panel"><div class="badge">★ 4,9 · 258 Bewertungen</div><div><div class="big">☕</div><p>[Foto: Iced Latte im sonnigen Hinterhof]</p></div></div>
+<div>
+<p class="eyebrow">Leipzig · Neustadt-Neuschönefeld · Pöge-Haus</p>
+<h1>Kaffee wie früher. <em>Genuss wie heute.</em></h1>
+<p>Mitten im Pöge-Haus: Vintage-Atmosphäre, hausgemachter Käsekuchen mit Erdbeersauce, vegane Kuchen und ein sonniger Hinterhof. Das ANALOG ist Leipzigs Wohnzimmer für alle, die es echt mögen — inklusive Live-Musik und Hunden an der Leine.</p>
+<div class="rating">★ 4,9 · 258 Google-Bewertungen</div><br>
+<a class="btn" href="tel:+4917647198280">Anrufen</a>
+<a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=ANALOG+Caf%C3%A9+Hedwigstra%C3%9Fe+20+04315+Leipzig">Route planen</a>
+<p style="font-size:.9rem">Hedwigstraße 20 · 04315 Leipzig · WLAN · Hunde willkommen</p>
+</div>
+</header>
+
+<div class="marquee"><span>Iced Latte · Käsekuchen · Vegane Kuchen · Live-Musik · Hinterhof · Vintage ·&nbsp;</span><span>Iced Latte · Käsekuchen · Vegane Kuchen · Live-Musik · Hinterhof · Vintage ·&nbsp;</span></div>
+
+<div class="strip">
+<div><b>01</b><h3>Vintage-Charme</h3><p>Ein kleines Café mit großer Seele im Pöge-Haus.</p></div>
+<div><b>02</b><h3>Vom Inhaber</h3><p>Thomas begrüßt und serviert persönlich — seit 2018.</p></div>
+<div><b>03</b><h3>Sonniger Hof</h3><p>Draußen sitzen, Kaffee trinken, Zeit vergessen.</p></div>
+<div><b>04</b><h3>★ 4,9 auf Google</h3><p>258 Bewertungen von Gästen, die wiederkommen.</p></div>
+</div>
+
+<section id="karte" class="reveal">
+<p class="eyebrow">Karte</p><h2>Was Gäste <em>lieben</em></h2>
+<div class="grid">
+<div class="card"><p class="tag">Kaffee</p><h3>Iced Latte &amp; Iced Caramel Macchiato</h3><p>Die Sommer-Lieblinge unserer Gäste.</p><p class="price">[Preis]</p></div>
+<div class="card"><p class="tag">Kuchen</p><h3>Käsekuchen mit Erdbeersauce</h3><p>Hausgemacht und legendär — [Beschreibung eintragen].</p><p class="price">[Preis]</p></div>
+<div class="card"><p class="tag">Vegan</p><h3>Vegane Kuchen</h3><p>Wechselnde vegane Kuchen aus eigener Küche.</p><p class="price">[Preis]</p></div>
+<div class="card"><p class="tag">Bar</p><h3>Café &amp; Bar</h3><p>Tagsüber Kaffee, abends Bar — [Getränke eintragen].</p><p class="price">[Preis]</p></div>
+<div class="card"><p class="tag">Kultur</p><h3>Live-Musik</h3><p>Kleine Konzerte in intimer Atmosphäre — [Termine eintragen].</p><p class="price">[Eintritt]</p></div>
+<div class="card"><p class="tag">Foto-Platzhalter</p><h3>[Ihr Foto hier]</h3><p>Echte Fotos aus dem Café ersetzen diese Platzhalter.</p><p class="price">[Preis]</p></div>
+</div>
+<p style="margin-top:1rem;font-size:.9rem">[Vollständige Karte &amp; Preise werden mit Ihren echten Angaben ergänzt.]</p>
+</section>
+
+<section id="ueber-uns" class="dark reveal">
+<p class="eyebrow" style="color:var(--mustard)">Über uns</p><h2>Analog ist das <em>neue Zuhause</em></h2>
+<p>2018 von Thomas eröffnet, ist das ANALOG Café und Bar ein Treffpunkt in Neustadt-Neuschönefeld: kleiner Raum, große Herzlichkeit. Freundlicher Service vom Inhaber selbst, dazu WLAN zum Arbeiten und ein Hof zum Durchatmen.</p>
+<div class="grid" style="margin-top:1.5rem">
+<div class="card"><b>Schritt 1</b><h3>Vorbeikommen</h3><p>Hedwigstraße 20 — Route mit einem Tipp.</p></div>
+<div class="card"><b>Schritt 2</b><h3>Platz nehmen</h3><p>Drinnen vintage, draußen sonnig. Hund darf mit.</p></div>
+<div class="card"><b>Schritt 3</b><h3>Bleiben</h3><p>Kuchen, Kaffee, Musik — einfach analog genießen.</p></div>
+</div>
+</section>
+
+<section id="ihre-website" class="reveal">
+<p class="eyebrow">Für den Inhaber</p><h2>Eine Website, die für <em>ANALOG Café</em> arbeitet</h2>
+<div class="grid">
+<div class="card"><h3>In Leipzig gefunden werden</h3><p>Wer „Café Neustadt-Neuschönefeld“ googelt, landet bei Ihnen — nicht nur auf Instagram.</p></div>
+<div class="card"><h3>Karte &amp; Zeiten aktuell</h3><p>Öffnungszeiten, Kuchen und Live-Termine an einem Ort pflegen.</p></div>
+<div class="card"><h3>Ein Tipp: Anruf &amp; Route</h3><p>Gäste finden Sie vom Handy aus — ohne Umwege über Verzeichnisse.</p></div>
+<div class="card"><h3>Anfragen &amp; Auftritte</h3><p>Musiker und Gäste fragen direkt bei Ihnen an.</p></div>
+<div class="card"><h3>Vertrauen durch ★ 4,9</h3><p>Ihre 258 Google-Bewertungen stehen direkt neben jedem Kontakt-Button.</p></div>
+<div class="card"><h3>Schnell auf jedem Handy</h3><p>Mobil zuerst gebaut, lädt in Sekunden.</p></div>
+</div>
+</section>
+
+<section id="kontakt" class="reveal">
+<p class="eyebrow">Kontakt</p><h2>Kommen Sie <em>vorbei</em></h2>
+<p><strong>ANALOG Café und Bar</strong><br>Hedwigstraße 20, 04315 Leipzig (Pöge-Haus)<br>Telefon: <a href="tel:+4917647198280">+49 176 47198280</a><br>E-Mail: <a href="mailto:analog.cafe.bar@gmail.com">analog.cafe.bar@gmail.com</a><br>Instagram: @analog.cafe.leipzig</p>
+<p style="margin-top:1rem">[Öffnungszeiten — bitte bestätigen]</p>
+<a class="btn" href="tel:+4917647198280">Anrufen</a>
+<a class="btn alt" href="mailto:analog.cafe.bar@gmail.com?subject=Anfrage">E-Mail schreiben</a>
+</section>
+
+<footer>
+<h2 style="color:#fff">Häufige Fragen</h2>
+<details><summary>Darf mein Hund mit?</summary><p>Ja — Hunde sind bei uns willkommen.</p></details>
+<details><summary>Gibt es WLAN?</summary><p>Ja, WLAN ist verfügbar. [Details ergänzen]</p></details>
+<details><summary>Wo finde ich Sie?</summary><p>Hedwigstraße 20, 04315 Leipzig, im Pöge-Haus in Neustadt-Neuschönefeld. [Parken: Angabe ergänzen]</p></details>
+<p style="margin-top:2rem">ANALOG Café und Bar · Hedwigstraße 20 · 04315 Leipzig · ★ 4,9 (258 Google-Bewertungen)</p>
+<p>Entwurf erstellt von Iyanu David Digital Revenue System · <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/">Portfolio ansehen</a></p>
+<p>Demo-Entwurf — nicht die offizielle Website</p>
+</footer>
+
+<div class="bar"><a href="tel:+4917647198280">Anrufen</a><a href="https://www.google.com/maps/search/?api=1&query=ANALOG+Caf%C3%A9+Hedwigstra%C3%9Fe+20+04315+Leipzig">Route</a><a href="#karte">Karte</a></div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

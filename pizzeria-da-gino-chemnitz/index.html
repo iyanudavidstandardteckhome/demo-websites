@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<!-- outstanding-v4 -->
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pizzeria Da Gino Chemnitz-Adelsberg — Pizza, Pasta & Antipasti im Wirtshaus zum Fuchs</title>
+<meta name="description" content="Pizzeria Da Gino im Wirtshaus zum Fuchs, Adelsbergstraße 276, 09127 Chemnitz. 4,9 Sterne aus 193 Google-Bewertungen. Pizza Adelsberg, hausgemachte Pasta, Antipasti. Jetzt anrufen und reservieren.">
+<style>
+:root{--cream:#faf3e7;--ink:#2b1d16;--tomato:#b23a2a;--basil:#2f5d3a;--gold:#c9973f;--card:#fffaf1}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--ink);line-height:1.6}
+.demo{background:var(--ink);color:#f5e6cf;text-align:center;padding:.5rem 1rem;font-family:Arial,sans-serif;font-size:.85rem;letter-spacing:.04em}
+nav{position:sticky;top:0;background:rgba(250,243,231,.96);display:flex;justify-content:space-between;align-items:center;padding:.9rem 5%;border-bottom:2px solid var(--gold);z-index:10}
+.logo{font-size:1.4rem;font-weight:bold}.logo em{color:var(--tomato)}
+nav a{color:var(--ink);text-decoration:none;margin-left:1.2rem;font-family:Arial,sans-serif;font-size:.9rem}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;padding:4rem 5%;align-items:center}
+.eyebrow{text-transform:uppercase;letter-spacing:.25em;font-family:Arial,sans-serif;font-size:.75rem;color:var(--basil);font-weight:bold}
+h1{font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.1;margin:.6rem 0}h1 em{color:var(--tomato)}
+.rating{display:inline-block;background:var(--basil);color:#fff;padding:.5rem 1rem;border-radius:999px;font-family:Arial,sans-serif;font-weight:bold;margin:1rem 0}
+.btn{display:inline-block;background:var(--tomato);color:#fff;padding:.9rem 1.8rem;border-radius:999px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;margin:.4rem .4rem .4rem 0;transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}.btn.alt{background:transparent;color:var(--basil);border:2px solid var(--basil)}
+.panel{background:linear-gradient(150deg,#7a2a1e,#b23a2a 55%,#c9973f);border-radius:24px;min-height:380px;display:flex;align-items:center;justify-content:center;color:#fff;text-align:center;padding:2rem;position:relative}
+.panel .big{font-size:5rem}.badge{position:absolute;top:18px;right:18px;background:#fff;color:var(--tomato);border-radius:50%;width:104px;height:104px;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;font-weight:bold;font-size:.8rem;transform:rotate(10deg);padding:.6rem}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:2rem 5%}
+.strip div{background:var(--card);border-top:4px solid var(--gold);padding:1.2rem;border-radius:12px}
+.strip b{color:var(--tomato);font-size:1.3rem}
+section{padding:3.5rem 5%}h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:1rem}h2 em{color:var(--basil)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.card{background:var(--card);border-radius:16px;padding:1.4rem;box-shadow:0 4px 18px rgba(43,29,22,.08);transition:transform .2s}
+.card:hover{transform:translateY(-5px)}.tag{font-family:Arial,sans-serif;font-size:.72rem;text-transform:uppercase;letter-spacing:.15em;color:var(--gold);font-weight:bold}
+.price{font-weight:bold;color:var(--tomato);margin-top:.6rem}
+.dark{background:var(--basil);color:#f3ecd9}.dark h2 em{color:var(--gold)}
+.dark .card{background:#28502f;color:#f3ecd9}
+.marquee{background:var(--tomato);color:#fff;overflow:hidden;white-space:nowrap;padding:.7rem 0;font-family:Arial,sans-serif;font-weight:bold}
+.marquee span{display:inline-block;animation:scroll 22s linear infinite}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.reveal{opacity:0;transform:translateY(24px);transition:all .7s}.reveal.on{opacity:1;transform:none}
+footer{background:var(--ink);color:#e8dcc4;padding:3rem 5% 6rem}footer a{color:var(--gold)}
+details{margin:.6rem 0;background:#3a2a20;padding:.9rem 1.1rem;border-radius:10px}
+.bar{position:fixed;bottom:0;left:0;right:0;background:var(--ink);display:flex;z-index:20}
+.bar a{flex:1;text-align:center;color:#fff;text-decoration:none;padding:1rem;font-family:Arial,sans-serif;font-weight:bold}
+.bar a:first-child{background:var(--tomato)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.strip{grid-template-columns:1fr 1fr}nav .links{display:none}}
+</style>
+</head>
+<body>
+<div class="demo">Demo-Entwurf — nicht die offizielle Website</div>
+<nav><div class="logo">Da <em>Gino</em></div><div class="links"><a href="#speisekarte">Speisekarte</a><a href="#ueber-uns">Über uns</a><a href="#ihre-website">Ihre Website</a><a href="#kontakt">Kontakt</a></div></nav>
+
+<header class="hero">
+<div>
+<p class="eyebrow">Chemnitz-Adelsberg · Im Wirtshaus zum Fuchs</p>
+<h1>Italienischer Genuss, <em>wie in Italien.</em></h1>
+<p>Knuspriger, luftiger Pizzaboden, frische Zutaten und ein Inhaberpaar, das selbst in der Küche steht — die Pizzeria Da Gino in der Adelsbergstraße ist Chemnitz' kleiner Geheimtipp für echte italienische Küche.</p>
+<div class="rating">★ 4,9 · 193 Google-Bewertungen</div><br>
+<a class="btn" href="tel:+4937127262159">Jetzt anrufen &amp; reservieren</a>
+<a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=Pizzeria+Da+Gino+Adelsbergstra%C3%9Fe+276+09127+Chemnitz">Route planen</a>
+<p style="font-family:Arial,sans-serif;font-size:.9rem">Adelsbergstraße 276 · 09127 Chemnitz · Kleines Lokal — Reservierung empfohlen · Barzahlung</p>
+</div>
+<div class="panel"><div class="badge">★ 4,9<br>193 Bewertungen</div><div><div class="big">🍕</div><p>[Foto: Ihre Pizza Adelsberg]</p></div></div>
+</header>
+
+<div class="marquee"><span>Pizza Adelsberg · Hausgemachte Pasta · Antipasti · Meeresfrüchte · Calzone · Vegane Pizza ·&nbsp;</span><span>Pizza Adelsberg · Hausgemachte Pasta · Antipasti · Meeresfrüchte · Calzone · Vegane Pizza ·&nbsp;</span></div>
+
+<div class="strip">
+<div><b>01</b><h3>Frisch gemacht</h3><p>Alles hausgemacht — vom Teig bis zur Sauce.</p></div>
+<div><b>02</b><h3>Inhabergeführt</h3><p>Gino Sebha und seine Frau kochen und begrüßen Sie persönlich.</p></div>
+<div><b>03</b><h3>Seit 2022</h3><p>Im Dezember 2022 eröffnet — und schon ein Adelsberger Lieblingsort.</p></div>
+<div><b>04</b><h3>★ 4,9 auf Google</h3><p>193 Bewertungen sprechen für sich.</p></div>
+</div>
+
+<section id="speisekarte" class="reveal">
+<p class="eyebrow">Speisekarte</p><h2>Unsere <em>Lieblinge</em></h2>
+<div class="grid">
+<div class="card"><p class="tag">Spezialität des Hauses</p><h3>Pizza Adelsberg</h3><p>Unsere Kreation für den Stadtteil — [Beschreibung &amp; Zutaten eintragen].</p><p class="price">[Preis]</p></div>
+<div class="card"><p class="tag">Pizza</p><h3>Calzone &amp; Klassiker</h3><p>Von Margherita bis Calzone, auch vegan — knusprig und luftig zugleich.</p><p class="price">[Preis]</p></div>
+<div class="card"><p class="tag">Pasta</p><h3>Spaghetti alla Gino</h3><p>Hausgemachte Pasta nach Art des Chefs — [Beschreibung eintragen].</p><p class="price">[Preis]</p></div>
+<div class="card"><p class="tag">Antipasti</p><h3>Antipasti-Teller</h3><p>Bruschetta, Meeresfrüchtesalat, Käse und eingelegte Spezialitäten.</p><p class="price">[Preis]</p></div>
+<div class="card"><p class="tag">Fisch</p><h3>Fisch &amp; Meeresfrüchte</h3><p>Frisch zubereitet — [Gerichte eintragen].</p><p class="price">[Preis]</p></div>
+<div class="card"><p class="tag">Foto-Platzhalter</p><h3>[Ihr Foto hier]</h3><p>Echte Fotos Ihrer Gerichte ersetzen diese Platzhalter.</p><p class="price">[Preis]</p></div>
+</div>
+<p style="margin-top:1rem;font-family:Arial,sans-serif;font-size:.9rem">[Vollständige Speisekarte &amp; Preise werden mit Ihren echten Angaben ergänzt.]</p>
+</section>
+
+<section id="ueber-uns" class="dark reveal">
+<p class="eyebrow" style="color:var(--gold)">Über uns</p><h2>Italien trifft <em>Wirtshaus-Gemütlichkeit</em></h2>
+<p>Im ehemaligen Wirtshaus zum Fuchs serviert Gino Sebha seit Dezember 2022 italienische Küche mit Herz. Gäste loben den Teig, die frische Zubereitung und die freundlichen Inhaber — „Man fühlt sich wie in Italien.“</p>
+<div class="grid" style="margin-top:1.5rem">
+<div class="card"><b>Schritt 1</b><h3>Anrufen</h3><p>Reservieren Sie telefonisch — unser Lokal ist klein und beliebt.</p></div>
+<div class="card"><b>Schritt 2</b><h3>Ankommen</h3><p>Adelsbergstraße 276 — Route mit einem Tipp.</p></div>
+<div class="card"><b>Schritt 3</b><h3>Genießen</h3><p>Frisch aus dem Ofen, bar bezahlen, glücklich gehen.</p></div>
+</div>
+</section>
+
+<section id="ihre-website" class="reveal">
+<p class="eyebrow">Für die Inhaber</p><h2>Eine Website, die für <em>Pizzeria Da Gino</em> arbeitet</h2>
+<div class="grid">
+<div class="card"><h3>In Chemnitz gefunden werden</h3><p>Wer „Pizzeria Chemnitz Adelsberg“ googelt, landet bei Ihnen — nicht auf Verzeichnissen.</p></div>
+<div class="card"><h3>Speisekarte immer aktuell</h3><p>Gerichte, Preise und Öffnungszeiten pflegen Sie an einem Ort.</p></div>
+<div class="card"><h3>Ein Tipp: Anruf &amp; Route</h3><p>Reservierung und Anfahrt direkt vom Handy — ohne Suchen.</p></div>
+<div class="card"><h3>Reservierungen &amp; Anfragen</h3><p>Gäste fragen direkt bei Ihnen an statt über Portale.</p></div>
+<div class="card"><h3>Vertrauen durch ★ 4,9</h3><p>Ihre 193 Google-Bewertungen stehen direkt neben jedem Kontakt-Button.</p></div>
+<div class="card"><h3>Schnell auf jedem Handy</h3><p>Mobil zuerst gebaut, lädt in Sekunden — auch unterwegs.</p></div>
+</div>
+</section>
+
+<section id="kontakt" class="reveal">
+<p class="eyebrow">Kontakt</p><h2>Reservieren Sie <em>Ihren Tisch</em></h2>
+<p><strong>Pizzeria Da Gino im Wirtshaus zum Fuchs</strong><br>Adelsbergstraße 276, 09127 Chemnitz<br>Telefon: <a href="tel:+4937127262159">+49 371 27262159</a><br>E-Mail: <a href="mailto:daginopizzeria27@gmail.com">daginopizzeria27@gmail.com</a></p>
+<p style="margin-top:1rem">[Öffnungszeiten — bitte bestätigen: Di–Mi 16:30–21:00, Do–Sa 16:30–22:00, So 12:00–14:00 &amp; 16:30–21:00, Mo Ruhetag]</p>
+<a class="btn" href="tel:+4937127262159">Anrufen</a>
+<a class="btn alt" href="mailto:daginopizzeria27@gmail.com?subject=Reservierungsanfrage">E-Mail schreiben</a>
+</section>
+
+<footer>
+<h2 style="color:#fff">Häufige Fragen</h2>
+<details><summary>Sollte ich reservieren?</summary><p>Ja — unser Lokal ist klein. Ein kurzer Anruf genügt: +49 371 27262159.</p></details>
+<details><summary>Kann ich mit Karte zahlen?</summary><p>Bitte bringen Sie Bargeld mit. [Zahlungsarten bestätigen]</p></details>
+<details><summary>Wo finde ich Sie?</summary><p>Adelsbergstraße 276, 09127 Chemnitz — im Wirtshaus zum Fuchs. [Parken: Angabe ergänzen]</p></details>
+<p style="margin-top:2rem">Pizzeria Da Gino · Adelsbergstraße 276 · 09127 Chemnitz · ★ 4,9 (193 Google-Bewertungen)</p>
+<p>Entwurf erstellt von Iyanu David Digital Revenue System · <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/">Portfolio ansehen</a></p>
+<p>Demo-Entwurf — nicht die offizielle Website</p>
+</footer>
+
+<div class="bar"><a href="tel:+4937127262159">Anrufen</a><a href="https://www.google.com/maps/search/?api=1&query=Pizzeria+Da+Gino+Adelsbergstra%C3%9Fe+276+09127+Chemnitz">Route</a><a href="#speisekarte">Speisekarte</a></div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

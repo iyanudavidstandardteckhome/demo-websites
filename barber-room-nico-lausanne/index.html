@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<!-- outstanding-v4 -->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barber-Room Nico — Barbier à Lausanne | Rue du Flon 12, Rôtillon</title>
+<meta name="description" content="Barber-Room Nico, barbier au Quartier du Rôtillon à Lausanne depuis 2015. Coupe dès CHF 30, barbe, sourcils, coupe étudiant. Noté 5,0 sur Google (57 avis). Rue du Flon 12, 1003 Lausanne.">
+<style>
+:root{--ink:#241a12;--brown:#4a3220;--cream:#f7efe0;--paper:#fdf8ee;--amber:#c98a2d;--red:#a63d2a;--mut:#7a6a55}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:'Trebuchet MS',Verdana,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+.serif{font-family:Georgia,serif}
+.demo{background:var(--red);color:#fff;text-align:center;padding:.45rem 1rem;font-size:.82rem}
+nav{position:sticky;top:0;z-index:50;background:var(--ink);color:var(--cream);display:flex;justify-content:space-between;align-items:center;padding:.8rem 5vw;flex-wrap:wrap;gap:1rem}
+nav .logo{font-family:Georgia,serif;font-size:1.25rem;letter-spacing:.06em}nav .logo em{color:var(--amber)}
+nav a{color:var(--cream);text-decoration:none;margin-left:1.2rem;font-size:.92rem}nav a:hover{color:var(--amber)}
+.hero{background:linear-gradient(150deg,var(--cream) 55%,#efe0c2);padding:4.5rem 5vw;display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center;border-bottom:6px double var(--brown)}
+.eyebrow{letter-spacing:.3em;text-transform:uppercase;font-size:.72rem;color:var(--red);font-weight:700}
+h1{font-family:Georgia,serif;font-size:clamp(2.5rem,6vw,4.4rem);line-height:1.08;font-weight:400;margin:.6rem 0}h1 em{color:var(--amber)}
+.hero p{max-width:33rem;color:#57452f;font-size:1.07rem}
+.badge{display:inline-block;background:var(--ink);color:var(--cream);border-radius:999px;padding:.5rem 1.1rem;margin:1.4rem 0;font-weight:700}
+.cta{display:inline-block;background:var(--red);color:#fff;padding:.95rem 1.7rem;border-radius:999px;text-decoration:none;font-weight:700;margin-right:.7rem;transition:.25s}
+.cta:hover{transform:translateY(-2px)}.cta.ghost{background:transparent;border:2px solid var(--brown);color:var(--brown)}
+.ticket{background:#fff;border:2px dashed var(--amber);border-radius:18px;padding:2rem;transform:rotate(1.2deg);box-shadow:0 20px 40px rgba(36,26,18,.14)}
+.ticket h3{font-family:Georgia,serif;font-weight:400;font-size:1.5rem}.ticket ul{list-style:none;margin-top:.8rem}
+.ticket li{padding:.45rem 0;border-bottom:1px dotted #d9c49a;display:flex;justify-content:space-between;gap:1rem}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);background:var(--brown);color:var(--cream)}
+.strip div{padding:1.5rem 5vw;border-right:1px solid #64452c}.strip b{color:var(--amber);letter-spacing:.2em;font-size:.82rem}
+.strip h4{font-family:Georgia,serif;font-weight:400;font-size:1.15rem;margin:.3rem 0}.strip p{color:#e3d3b4;font-size:.92rem}
+section{padding:4.5rem 5vw}h2{font-family:Georgia,serif;font-size:clamp(2rem,4vw,3rem);font-weight:400;line-height:1.15;margin:.5rem 0 1rem}h2 em{color:var(--red)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;margin-top:2rem}
+.card{background:#fff;border:1px solid #ead9b8;border-top:5px solid var(--amber);border-radius:14px;padding:1.6rem;transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 34px rgba(36,26,18,.12)}
+.card .tag{font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:var(--red);font-weight:700}
+.card h3{font-family:Georgia,serif;font-weight:400;font-size:1.35rem;margin:.4rem 0}.card p{color:var(--mut);font-size:.96rem}
+.price{margin-top:1rem;font-weight:800;color:var(--brown)}
+.dark{background:var(--ink);color:var(--cream)}.dark p{color:#d8c7a6;max-width:44rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;margin-top:2rem}
+.step{border:1px solid #54402a;border-radius:16px;padding:1.6rem}.step b{font-family:Georgia,serif;font-size:2.2rem;color:var(--amber);font-weight:400}
+.banner{background:var(--amber);color:var(--ink);text-align:center;padding:3.5rem 5vw}.banner h2 em{color:#fff}
+.hours{display:grid;grid-template-columns:1fr 1fr;gap:3rem}.hours table{width:100%;border-collapse:collapse}
+.hours td{padding:.55rem 0;border-bottom:1px solid #ead9b8}.hours td:last-child{text-align:right;font-weight:700}
+form{display:grid;gap:.8rem;max-width:34rem}input,textarea,select{padding:.85rem 1rem;border:1px solid #dcc493;border-radius:10px;font:inherit;background:#fff}
+button{background:var(--brown);color:var(--cream);border:0;padding:1rem;border-radius:999px;font-weight:700;cursor:pointer}
+footer{background:var(--ink);color:#d8c7a6;padding:3.5rem 5vw 7rem}footer a{color:var(--amber)}
+details{border-bottom:1px solid #453423;padding:1rem 0}summary{cursor:pointer;color:var(--cream);font-size:1.05rem}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(36,26,18,.97);display:flex;gap:.6rem;padding:.7rem 4vw;z-index:60}
+.sticky a{flex:1;text-align:center;padding:.85rem;border-radius:999px;text-decoration:none;font-weight:700;background:var(--red);color:#fff}
+.sticky a:nth-child(2){background:var(--amber);color:var(--ink)}.sticky a:nth-child(3){background:transparent;border:1.5px solid var(--cream);color:var(--cream)}
+.reveal{opacity:0;transform:translateY(22px);transition:.7s}.reveal.on{opacity:1;transform:none}
+.marquee{overflow:hidden;white-space:nowrap;background:var(--ink);color:var(--amber);padding:.55rem 0;font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:.8rem}
+.marquee span{display:inline-block;animation:m 26s linear infinite}@keyframes m{to{transform:translateX(-50%)}}
+@media(max-width:820px){.hero,.hours{grid-template-columns:1fr}.strip{grid-template-columns:1fr 1fr}.ticket{transform:none}}
+</style>
+</head>
+<body>
+<div class="demo">Démo — maquette de démonstration, ce n'est pas le site officiel de Barber-Room.</div>
+<nav><div class="logo">Barber-Room <em>Nico</em></div><div><a href="#prestations">Prestations</a><a href="#salon">Le salon</a><a href="#rdv">Rendez-vous</a><a href="#ihre-website">Votre site</a><a href="tel:+41765466460">076 546 64 60</a></div></nav>
+
+<header class="hero">
+<div>
+<div class="eyebrow">Barbier · Quartier du Rôtillon · Depuis 2015</div>
+<h1>La coupe juste, <em>l'ambiance chill,</em> au Flon.</h1>
+<p>Depuis début 2015, Nico et Agron — deux copains dans leur vingtaine à l'époque — tiennent Barber-Room rue du Flon. Décor sobre, brut, un brin rétro ; les clients deviennent des amis, et il y a toujours de quoi trinquer ou grignoter.</p>
+<div class="badge">★★★★★ 5,0 sur Google · 57 avis</div><br>
+<a class="cta" href="https://barber-room.agenda.ch/fr">Réserver en ligne</a>
+<a class="cta ghost" href="tel:+41765466460">Appeler le salon</a>
+</div>
+<div class="ticket">
+<h3>Les formules de Nico</h3>
+<ul>
+<li><span>Coupe de cheveux · 35 min</span><b>CHF 30</b></li>
+<li><span>Coupe étudiant (-18 ans) · 30 min</span><b>[prix]</b></li>
+<li><span>Service Premium : coupe &amp; barbe · 45 min</span><b>[prix]</b></li>
+<li><span>Taillage de barbe · 15 min</span><b>[prix]</b></li>
+<li><span>Carte fidélité : 11 coupes + 1 gratuite</span><b>✓</b></li>
+<li><span>TWINT · carte · espèces</span><b>✓</b></li>
+</ul>
+<p style="margin-top:1rem;color:var(--mut);font-size:.9rem">[Photo du salon — à remplacer par vos vraies photos]</p>
+</div>
+</header>
+
+<div class="marquee"><span>Coupe ✦ Barbe ✦ Sourcils ✦ Teinte barbe ✦ Coupe étudiant ✦ Abonnement ✦ Rôtillon, Lausanne ✦&nbsp;Coupe ✦ Barbe ✦ Sourcils ✦ Teinte barbe ✦ Coupe étudiant ✦ Abonnement ✦ Rôtillon, Lausanne ✦&nbsp;</span></div>
+
+<div class="strip">
+<div><b>01</b><h4>Depuis 2015</h4><p>Une adresse du Rôtillon, tenue par ses fondateurs.</p></div>
+<div><b>02</b><h4>20 ans d'expérience</h4><p>Nico, co-fondateur, Certificat Fédéral de Coiffure Suisse.</p></div>
+<div><b>03</b><h4>Sur rendez-vous</h4><p>Le temps de bien faire, sans travail à la chaîne.</p></div>
+<div><b>04</b><h4>5,0 sur Google</h4><p>57 avis — et 1 082 notes sur la plateforme de réservation.</p></div>
+</div>
+
+<section id="prestations" class="reveal">
+<div class="eyebrow">Prestations</div>
+<h2>Du simple rafraîchissement <em>au service Gold</em></h2>
+<div class="grid">
+<div class="card"><div class="tag">35 min</div><h3>Coupe de cheveux</h3><p>La coupe signature de Nico, adaptée à votre tête et à vos habitudes.</p><div class="price">CHF 30</div></div>
+<div class="card"><div class="tag">30 min · -18 ans</div><h3>Coupe étudiant</h3><p>Pour les moins de 18 ans, avec les mêmes conseils que les grands.</p><div class="price">[Prix à confirmer]</div></div>
+<div class="card"><div class="tag">45 min</div><h3>Premium : coupe &amp; barbe</h3><p>Le duo complet — coupe nette, barbe taillée au cordeau.</p><div class="price">[Prix à confirmer]</div></div>
+<div class="card"><div class="tag">15–60 min</div><h3>Barbe</h3><p>Taillage 15 min, teinte barbe 25 min, ou barbe premium 1 h pour le rituel complet.</p><div class="price">[Prix à confirmer]</div></div>
+<div class="card"><div class="tag">5–15 min</div><h3>Sourcils &amp; soin visage</h3><p>Épilation des sourcils à la cire, black mask, et le service Gold capillaire &amp; soins visage (1 h 15).</p><div class="price">[Prix à confirmer]</div></div>
+<div class="card"><div class="tag">Couleur &amp; texture</div><h3>Coloration, mèches, défrisage</h3><p>Coloration ou mèches 45 min, défrisage 30 min, décoloration &amp; teinte 2 h.</p><div class="price">[Prix à confirmer]</div></div>
+</div>
+</section>
+
+<section class="dark reveal" id="salon">
+<div class="eyebrow" style="color:var(--amber)">Le salon</div>
+<h2>Deux copains, un quartier, <em>une clientèle fidèle</em></h2>
+<p>Barber-Room, c'est l'histoire de deux copains installés début 2015 dans le Quartier du Rôtillon : Nicolas, originaire de Neuchâtel, DJ à ses heures, et Agron, barbier-photographe lausannois. Chacun a sa clientèle, tous préfèrent les rendez-vous pris à l'avance pour garder le temps de bien faire. L'ambiance est amicale et accessible — on vient pour la coupe, on reste pour le moment.</p>
+<div class="steps">
+<div class="step"><b>1</b><h3>Réservez</h3><p>En ligne en quelques touches, ou par téléphone pendant les heures d'ouverture.</p></div>
+<div class="step"><b>2</b><h3>Installez-vous</h3><p>Un verre, quelque chose à grignoter, et Nico qui prend le temps de comprendre ce que vous voulez.</p></div>
+<div class="step"><b>3</b><h3>Ressortez net</h3><p>Coupe, barbe, sourcils — et la carte fidélité tamponnée : la 12<sup>e</sup> coupe est offerte.</p></div>
+</div>
+</section>
+
+<div class="banner reveal"><h2>★★★★★ 5,0 — <em>57 avis Google</em></h2><p>Et 4,9 / 5 sur 1 082 notes de réservation. La régularité, depuis 2015.</p></div>
+
+<section class="reveal">
+<div class="hours">
+<div>
+<div class="eyebrow">Horaires &amp; accès</div>
+<h2>Rue du Flon 12, <em>1003 Lausanne</em></h2>
+<table>
+<tr><td>Lundi</td><td>Fermé</td></tr>
+<tr><td>Mardi – Vendredi</td><td>10h30 – 19h00</td></tr>
+<tr><td>Samedi</td><td>10h30 – 16h00</td></tr>
+<tr><td>Dimanche</td><td>Fermé</td></tr>
+</table>
+<p style="color:var(--mut);margin-top:.8rem">Ruelle des Tanneurs, Quartier du Rôtillon. Paiement : TWINT, carte, espèces.</p>
+</div>
+<div id="rdv">
+<div class="eyebrow">Rendez-vous</div>
+<h2>Réservez <em>votre moment</em></h2>
+<p style="margin-bottom:1rem">Le plus simple : la réservation en ligne. Une question particulière ? Écrivez-nous.</p>
+<a class="cta" href="https://barber-room.agenda.ch/fr">Réserver en ligne</a>
+<form action="mailto:garzoli.nicola@gmail.com" method="get" enctype="text/plain" style="margin-top:1.4rem">
+<input name="subject" placeholder="Votre nom" required>
+<textarea name="body" rows="3" placeholder="Votre question…"></textarea>
+<button type="submit">Envoyer par e-mail</button>
+</form>
+<p style="margin-top:1rem">Ou : <a href="tel:+41765466460">076 546 64 60</a> · <a href="mailto:garzoli.nicola@gmail.com">garzoli.nicola@gmail.com</a> · <a href="https://www.instagram.com/barber_room_nico">@barber_room_nico</a></p>
+</div>
+</div>
+</section>
+
+<section id="ihre-website" class="dark reveal">
+<div class="eyebrow" style="color:var(--amber)">Pour Nico &amp; Agron</div>
+<h2>Un site web qui travaille pour <em>Barber-Room</em></h2>
+<p>Aujourd'hui, qui cherche « barbier Lausanne » tombe sur des plateformes et Instagram. Un site à vous change la donne :</p>
+<div class="steps">
+<div class="step"><h3>Trouvés sur Google au Flon</h3><p>« Barbier Flon », « coupe homme Lausanne » : votre page, vos mots, au lieu des annuaires.</p></div>
+<div class="step"><h3>Votre 5,0 ★ en vitrine</h3><p>57 avis Google et 1 082 notes de réservation affichés à côté du bouton « Réserver ».</p></div>
+<div class="step"><h3>Prestations et prix clairs</h3><p>Formules, durées et prix en un coup d'œil — moins d'appels pour demander « c'est combien ? ».</p></div>
+<div class="step"><h3>Réservation en un toucher</h3><p>Le bouton agenda.ch toujours visible, surtout sur mobile, là où vos clients réservent.</p></div>
+<div class="step"><h3>La carte fidélité mise en avant</h3><p>11 coupes + 1 gratuite et l'abonnement barbier, expliqués une bonne fois pour toutes.</p></div>
+<div class="step"><h3>Horaires toujours justes</h3><p>Une seule source à jour — fini les horaires contradictoires des plateformes.</p></div>
+</div>
+</section>
+
+<footer>
+<h2 style="color:var(--cream)">Questions fréquentes</h2>
+<details><summary>Faut-il réserver ?</summary><p>C'est recommandé : Nico et Agron préfèrent les rendez-vous pris à l'avance pour garder le temps de bien faire. Réservation en ligne ou par téléphone.</p></details>
+<details><summary>Combien coûte une coupe ?</summary><p>La coupe de cheveux est à CHF 30. [Autres prix à confirmer par le salon]</p></details>
+<details><summary>Comment payer ?</summary><p>TWINT, carte ou espèces. Carte fidélité : 11 coupes, la 12<sup>e</sup> gratuite.</p></details>
+<details><summary>Où êtes-vous ?</summary><p>Rue du Flon 12 (ruelle des Tanneurs), 1003 Lausanne, Quartier du Rôtillon.</p></details>
+<p style="margin-top:2.5rem">Barber-Room Nico · Rue du Flon 12, 1003 Lausanne · 076 546 64 60 · garzoli.nicola@gmail.com</p>
+<p>Maquette créée par Iyanu David Digital Revenue System — <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/">voir le portfolio</a>. Démo — ce n'est pas le site officiel.</p>
+</footer>
+
+<div class="sticky"><a href="tel:+41765466460">Appeler</a><a href="https://barber-room.agenda.ch/fr">Réserver</a><a href="#prestations">Prestations</a></div>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('on')),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

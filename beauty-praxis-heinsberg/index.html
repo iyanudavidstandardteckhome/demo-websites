@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<!-- outstanding-v4 -->
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beauty Praxis Heinsberg — Claudia Trimborn · Kosmetik & medizinische Fußpflege</title>
+<meta name="description" content="Beauty Praxis Heinsberg: Claudia Trimborn, ausgebildete Heilpraktikerin. 4,9 Sterne aus 51 Google-Bewertungen. Microneedling, Gesichtsbehandlungen, med. Fußpflege, dauerhafte Haarentfernung. Valkenburger Str. 17a, 52525 Heinsberg. Telefon 02452 9539217.">
+<style>
+:root{--deep:#2e4a3e;--sage:#7d9b8a;--acc:#c08a6d;--cream:#f6f1e7;--blush:#f3e4d8;--paper:#fffdf8;--line:#e3d8c6;--serif:'Palatino Linotype',Georgia,'Times New Roman',serif}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--cream);color:#26302a;line-height:1.65;padding-bottom:64px}
+h1,h2,h3{font-family:var(--serif);line-height:1.14;font-weight:600}h1{font-size:clamp(2.2rem,5.6vw,3.8rem)}h2{font-size:clamp(1.75rem,4.2vw,2.65rem)}em{color:var(--acc);font-style:italic}
+.eyebrow{text-transform:uppercase;letter-spacing:.26em;font-size:.68rem;font-weight:700;color:var(--sage)}
+.demo{background:var(--deep);color:#e6efe8;text-align:center;font-size:.8rem;padding:.45rem 1rem;letter-spacing:.04em}
+nav{position:sticky;top:0;z-index:50;background:rgba(246,241,231,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:.8rem 5vw;gap:1rem}
+nav .logo{font-family:var(--serif);font-size:1.28rem;color:var(--deep)}nav .logo b{color:var(--acc)}nav a{color:var(--deep);text-decoration:none;font-size:.9rem;margin-left:1.1rem}
+nav .call{background:var(--deep);color:#fff;padding:.55rem 1.1rem;border-radius:999px;font-weight:700}
+.hero{max-width:1200px;margin:auto;padding:4.4rem 5vw 3.2rem;text-align:center}
+.hero p.lead{font-size:1.14rem;margin:1.2rem auto 1.6rem;max-width:40rem}
+.rating{display:inline-flex;gap:.55rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem 1.05rem;font-weight:700;margin-bottom:1.3rem;box-shadow:0 4px 14px rgba(46,74,62,.09)}
+.stars{color:var(--acc);letter-spacing:.12em}
+.btn{display:inline-block;background:var(--deep);color:#fff;text-decoration:none;padding:.92rem 1.8rem;border-radius:999px;font-weight:700;transition:.25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(46,74,62,.28)}.btn.alt{background:transparent;color:var(--deep);border:2px solid var(--deep);margin-left:.6rem}
+.art{position:relative;max-width:980px;margin:2.6rem auto 0;min-height:340px;border-radius:32px;background:radial-gradient(circle at 16% 20%,#ffffff66 0 12%,transparent 13%),radial-gradient(circle at 86% 82%,var(--acc) 0 11%,transparent 12%),linear-gradient(135deg,var(--sage),var(--deep) 75%);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2.4rem;overflow:hidden}
+.art:before{content:"";position:absolute;inset:16px;border:1px solid #ffffff55;border-radius:24px}
+.art .big{font-family:var(--serif);font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.08}.art .tag{opacity:.94;margin-top:.6rem}
+.badge{position:absolute;top:26px;right:26px;background:#fff;color:var(--deep);font-weight:800;border-radius:999px;padding:.5rem 1rem;font-size:.85rem;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.marquee{background:var(--blush);color:var(--deep);overflow:hidden;white-space:nowrap;padding:.65rem 0;font-family:var(--serif);font-style:italic;border-block:1px solid var(--line)}
+.marquee span{display:inline-block;padding-right:2.5rem;animation:slide 28s linear infinite}
+@keyframes slide{to{transform:translateX(-50%)}}
+section{max-width:1200px;margin:auto;padding:3.6rem 5vw}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.strip div{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:1.2rem}.strip b{font-family:var(--serif);font-size:1.55rem;color:var(--sage);display:block}
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.path{border-radius:26px;padding:2.1rem;transition:.25s}.path:hover{transform:translateY(-5px);box-shadow:0 16px 32px rgba(46,74,62,.14)}
+.path.a{background:var(--deep);color:#eaf2ec}.path.b{background:var(--blush);color:#3a2c22}
+.path h3{font-size:1.55rem;margin:.5rem 0}.path a{font-weight:800;text-decoration:none}.path.a a{color:#f0c9a8}.path.b a{color:var(--acc)}
+.dark{background:linear-gradient(140deg,var(--deep),#1e352b);color:#e7f0e9;border-radius:32px;padding:3rem 5vw;max-width:1200px;margin:1rem auto}
+.dark h2{color:#fff}.dark .eyebrow{color:#b9d2c2}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;margin-top:2rem}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:1.6rem;transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 30px rgba(46,74,62,.13)}
+.card .tag{font-size:.68rem;text-transform:uppercase;letter-spacing:.18em;color:var(--sage);font-weight:800}
+.card h3{font-size:1.28rem;margin:.45rem 0}.card .price{font-family:var(--serif);color:var(--deep);font-weight:700;margin-top:.8rem}
+.card .cta{display:inline-block;margin-top:.9rem;background:var(--deep);color:#fff;text-decoration:none;padding:.55rem 1.2rem;border-radius:999px;font-size:.88rem;font-weight:700}
+.banner{border-radius:32px;background:radial-gradient(circle at 88% 12%,#ffffff55 0 10%,transparent 11%),linear-gradient(120deg,var(--sage),var(--deep));color:#fff;padding:4rem 5vw;text-align:center}
+.banner h2{color:#fff}.banner p{max-width:38rem;margin:1rem auto 1.6rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;margin-top:2rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:22px;padding:1.7rem}.step b{font-family:var(--serif);font-size:2rem;color:var(--acc)}
+.value{background:#fff;border:1px solid var(--line);border-radius:32px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.hours{width:100%;border-collapse:collapse}.hours td{padding:.45rem 0;border-bottom:1px dashed var(--line)}.hours td:last-child{text-align:right;font-weight:600}
+.note{font-size:.85rem;opacity:.75;margin-top:.6rem}
+footer{background:var(--deep);color:#d8e6dc;padding:3.2rem 5vw 2rem}
+footer .wrap{max-width:1200px;margin:auto}footer h2{color:#fff;font-size:1.7rem;margin-bottom:1.2rem}
+details{border-bottom:1px solid #ffffff2e;padding:.9rem 0}summary{cursor:pointer;font-weight:700;color:#fff}
+.credit{margin-top:2.2rem;font-size:.88rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.credit a{color:#f0c9a8}
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:.6rem;padding:.6rem;background:rgba(246,241,231,.97);border-top:1px solid var(--line)}
+.stickybar a{flex:1;text-align:center;text-decoration:none;font-weight:800;padding:.85rem;border-radius:14px}
+.stickybar .a{background:var(--deep);color:#fff}.stickybar .b{background:var(--acc);color:#fff}
+.reveal{opacity:0;transform:translateY(22px);transition:.7s ease}.reveal.in{opacity:1;transform:none}
+@media(max-width:820px){.paths,.contact{grid-template-columns:1fr}.strip{grid-template-columns:1fr 1fr}.grid,.steps{grid-template-columns:1fr}nav .links{display:none}}
+</style></head><body>
+<div class="demo">Demo-Entwurf — nicht die offizielle Website</div>
+<nav><div class="logo">Beauty <b>Praxis</b></div><div class="links"><a href="#leistungen">Leistungen</a><a href="#ueber">Über mich</a><a href="#ihre-website">Ihre Website</a><a href="#kontakt">Kontakt</a></div><a class="call" href="tel:+4924529539217">02452 9539217</a></nav>
+
+<header class="hero">
+<div class="rating"><span class="stars">★★★★★</span> 4,9 · 51 Google-Bewertungen</div>
+<p class="eyebrow">Kosmetik &amp; Fußpflege in Heinsberg</p>
+<h1>Ihr kleines <em>Beautyreich</em> in Heinsberg.</h1>
+<p class="lead">Claudia Trimborn, ausgebildete Heilpraktikerin, verbindet Kosmetik mit Fachwissen: von Microneedling und Gesichtsbehandlungen bis zur medizinischen Fußpflege — persönlich, ruhig, ehrlich beraten.</p>
+<a class="btn" href="tel:+4924529539217">Termin anrufen</a><a class="btn alt" href="#leistungen">Leistungen ansehen</a>
+<div class="art"><div class="badge">4,9 ★ Google</div><div class="big">Beauty <em style="color:#f0c9a8">Praxis</em></div><div class="tag">Valkenburger Str. 17a · 52525 Heinsberg<br>[Foto der Praxis folgt]</div></div>
+</header>
+
+<div class="marquee"><span>Microneedling ✦ Gesichtsbehandlungen ✦ Medizinische Fußpflege ✦ Dauerhafte Haarentfernung ✦ Waxing ✦ Wimpernwelle ✦&nbsp;</span><span>Microneedling ✦ Gesichtsbehandlungen ✦ Medizinische Fußpflege ✦ Dauerhafte Haarentfernung ✦ Waxing ✦ Wimpernwelle ✦&nbsp;</span></div>
+
+<section class="reveal"><div class="strip">
+<div><b>01</b>Ausgebildete Heilpraktikerin — Kosmetik mit Fachwissen.</div>
+<div><b>02</b>4,9 Sterne aus 51 Google-Bewertungen in Heinsberg.</div>
+<div><b>03</b>Persönliche Praxis statt Kette — Sie sind bei der Inhaberin.</div>
+<div><b>04</b>Von Gesicht bis Fuß: alles unter einem Dach.</div>
+</div></section>
+
+<section class="reveal"><p class="eyebrow">Zwei Wege zu Ihrem Termin</p><h2>Verwöhnen oder <em>gezielt behandeln?</em></h2>
+<div class="paths" style="margin-top:1.8rem">
+<div class="path a"><p class="eyebrow" style="color:#b9d2c2">Gesicht &amp; Haut</p><h3>Behandlungen für strahlende Haut</h3><p>Microneedling, Plasma Pen, Kryolipolyse und klassische Gesichtsbehandlungen — abgestimmt auf Ihr Hautbild, nach ehrlicher Beratung.</p><p style="margin-top:1rem"><a href="tel:+4924529539217">Beratung anfragen →</a></p></div>
+<div class="path b"><p class="eyebrow">Füße &amp; Pflege</p><h3>Medizinische Fußpflege &amp; mehr</h3><p>Pediküre und medizinische Fußpflege, dazu Waxing, dauerhafte Haarentfernung und Wimpernwelle — gepflegt von Kopf bis Fuß.</p><p style="margin-top:1rem"><a href="tel:+4924529539217">Termin sichern →</a></p></div>
+</div></section>
+
+<div class="dark reveal" id="ueber"><p class="eyebrow">Über die Beauty Praxis</p><h2>Kosmetik mit <em style="color:#f0c9a8">Heilpraktiker-Wissen.</em></h2>
+<p style="max-width:44rem;margin-top:1rem">Inhaberin Claudia Trimborn ist ausgebildete Heilpraktikerin und führt ihre Beauty Praxis in Heinsberg persönlich — ihr „kleines Beautyreich“, wie sie es selbst nennt. Keine anonyme Kette, sondern eine Ansprechpartnerin, die Ihre Haut kennt und Behandlungen sinnvoll aufeinander abstimmt. 4,9 Sterne auf Google zeigen: Ihre Kundinnen kommen wieder.</p></div>
+
+<section id="leistungen" class="reveal"><p class="eyebrow">Leistungen</p><h2>Behandlungen von <em>Kopf bis Fuß</em></h2>
+<div class="grid">
+<div class="card"><span class="tag">Gesicht</span><h3>Microneedling</h3><p>Gezielte Behandlung für ein verfeinertes Hautbild — Beratung und Nachsorge inklusive.</p><div class="price">[Preis]</div><a class="cta" href="tel:+4924529539217">Anfragen</a></div>
+<div class="card"><span class="tag">Gesicht</span><h3>Gesichtsbehandlungen</h3><p>Reinigung, Pflege und Entspannung — abgestimmt auf Ihren Hauttyp und Ihr Ziel.</p><div class="price">[Preis]</div><a class="cta" href="tel:+4924529539217">Anfragen</a></div>
+<div class="card"><span class="tag">Haut</span><h3>Plasma Pen &amp; Kryolipolyse</h3><p>Moderne Verfahren nach ausführlicher Beratung, ob sie für Sie geeignet sind.</p><div class="price">[Preis]</div><a class="cta" href="tel:+4924529539217">Anfragen</a></div>
+<div class="card"><span class="tag">Füße</span><h3>Pediküre &amp; med. Fußpflege</h3><p>Sorgfältige Fußpflege — auch für empfindliche Füße, mit Blick aufs Ganze.</p><div class="price">[Preis]</div><a class="cta" href="tel:+4924529539217">Anfragen</a></div>
+<div class="card"><span class="tag">Haarentfernung</span><h3>Dauerhafte Haarentfernung</h3><p>Elektroepilation und weitere Verfahren für glatte Haut — ehrlich erklärt, Schritt für Schritt.</p><div class="price">[Preis]</div><a class="cta" href="tel:+4924529539217">Anfragen</a></div>
+<div class="card"><span class="tag">Beauty</span><h3>Waxing &amp; Wimpernwelle</h3><p>Der gepflegte Feinschliff: glatte Haut und ein offener Blick, ganz ohne Mascara-Routine.</p><div class="price">[Preis]</div><a class="cta" href="tel:+4924529539217">Anfragen</a></div>
+</div><p class="note">Preise sind Platzhalter und werden durch die echten Angaben der Inhaberin ersetzt.</p></section>
+
+<section class="reveal"><div class="banner"><p class="eyebrow" style="color:#e9f2ec">Heinsberg · Valkenburger Straße</p><h2>4,9 Sterne aus 51 Bewertungen.</h2><p>Überzeugen Sie sich selbst — rufen Sie an und sichern Sie Ihren Termin in der Beauty Praxis.</p><a class="btn" style="background:#fff;color:var(--deep)" href="tel:+4924529539217">02452 9539217 anrufen</a></div></section>
+
+<section class="reveal"><p class="eyebrow">So einfach geht's</p><h2>In drei Schritten zu <em>Ihrem Termin</em></h2>
+<div class="steps">
+<div class="step"><b>1</b><h3>Anrufen oder schreiben</h3><p>Telefon 02452 9539217 — wir besprechen Ihr Anliegen und finden einen passenden Termin.</p></div>
+<div class="step"><b>2</b><h3>Beratung</h3><p>Vor jeder Behandlung schauen wir uns Haut bzw. Füße an und klären ehrlich, was sinnvoll ist.</p></div>
+<div class="step"><b>3</b><h3>Entspannen</h3><p>Sie genießen die Behandlung in ruhiger Atmosphäre — und gehen gepflegt nach Hause.</p></div>
+</div></section>
+
+<section class="value reveal" id="ihre-website"><p class="eyebrow">Für die Inhaberin</p><h2>Eine Website, die für die Beauty Praxis <em>arbeitet</em></h2>
+<div class="grid">
+<div class="card"><h3>Gefunden werden in Heinsberg</h3><p>Wer „Kosmetik Heinsberg“ oder „Fußpflege Heinsberg“ googelt, landet direkt bei Ihnen — statt auf Buchungsplattformen.</p></div>
+<div class="card"><h3>Leistungen &amp; Zeiten immer aktuell</h3><p>Behandlungen, Öffnungszeiten, Urlaubszeiten — einmal gepflegt, für alle sichtbar.</p></div>
+<div class="card"><h3>Ein-Tipp-Anruf &amp; Route</h3><p>Kundinnen rufen mit einem Fingertipp an oder starten die Navigation zur Valkenburger Straße.</p></div>
+<div class="card"><h3>Anfragen ohne Plattform-Gebühren</h3><p>Terminanfragen kommen direkt per E-Mail zu Ihnen — ohne Provision an Dritte.</p></div>
+<div class="card"><h3>Vertrauen durch 4,9 Sterne</h3><p>Ihre Google-Bewertung steht direkt neben den Kontakt-Buttons — der stärkste Beweis für neue Kundinnen.</p></div>
+<div class="card"><h3>Schnell auf jedem Handy</h3><p>Mobile-first gebaut, lädt in Sekunden — so, wie Ihre Kundinnen heute suchen und buchen.</p></div>
+</div></section>
+
+<section id="kontakt" class="reveal"><p class="eyebrow">Kontakt &amp; Öffnungszeiten</p><h2>Wir freuen uns <em>auf Sie</em></h2>
+<div class="contact" style="margin-top:1.8rem">
+<div><h3>Beauty Praxis</h3><p>Claudia Trimborn<br>Valkenburger Str. 17a<br>52525 Heinsberg</p>
+<p style="margin-top:1rem"><a class="btn" href="tel:+4924529539217">02452 9539217</a> <a class="btn alt" href="mailto:claudiatrimborn@icloud.com">E-Mail schreiben</a></p>
+<p style="margin-top:1rem"><a href="https://www.google.com/maps/search/?api=1&query=Beauty+Praxis+Valkenburger+Str.+17a+52525+Heinsberg" style="color:var(--acc);font-weight:700">Route in Google Maps öffnen →</a></p></div>
+<div><table class="hours">
+<tr><td>Montag, Dienstag</td><td>09:30 – 18:00</td></tr>
+<tr><td>Mittwoch</td><td>geschlossen</td></tr>
+<tr><td>Donnerstag, Freitag</td><td>09:30 – 18:00</td></tr>
+<tr><td>Samstag, Sonntag</td><td>geschlossen</td></tr></table>
+<p class="note">[Öffnungszeiten bitte bestätigen — Angaben aus Verzeichnissen]</p></div>
+</div></section>
+
+<footer><div class="wrap"><h2>Häufige Fragen</h2>
+<details><summary>Brauche ich einen Termin?</summary><p>Ja, Behandlungen finden nach Termin statt, damit wir uns Zeit für Sie nehmen können. Rufen Sie einfach an: 02452 9539217.</p></details>
+<details><summary>Welche Behandlung passt zu meiner Haut?</summary><p>Das klären wir in einer persönlichen Beratung vor der ersten Behandlung — ehrlich und ohne Verkaufsdruck.</p></details>
+<details><summary>Wo finde ich die Praxis?</summary><p>Valkenburger Str. 17a, 52525 Heinsberg — über den Routen-Link oben kommen Sie direkt zur Navigation.</p></details>
+<details><summary>Wie kann ich bezahlen?</summary><p>[Zahlungsarten bitte ergänzen]</p></details>
+<div class="credit"><span>Entwurf erstellt von Iyanu David Digital Revenue System</span><a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/">Portfolio ansehen →</a></div>
+<p class="note" style="color:#b7cabb">Demo-Entwurf — nicht die offizielle Website. Alle Angaben ohne Gewähr; Fotos und Preise sind Platzhalter.</p>
+</div></footer>
+
+<div class="stickybar"><a class="a" href="tel:+4924529539217">📞 Anrufen</a><a class="b" href="https://www.google.com/maps/search/?api=1&query=Beauty+Praxis+Valkenburger+Str.+17a+52525+Heinsberg">Route</a></div>
+<script>const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));</script>
+</body></html>

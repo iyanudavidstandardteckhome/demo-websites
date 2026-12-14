@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<!-- outstanding-v4 -->
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ristorante Mani in Pasta Lüchow — Italienisches Restaurant im Wendland</title>
+<meta name="description" content="Ristorante Mani in Pasta in Lüchow (Wendland): italienische & mediterrane Küche, 4,8 Sterne aus 318 Google-Bewertungen. Drawehner Str. 50, 29439 Lüchow. Reservierung: 05841 9766766.">
+<style>
+:root{--cream:#faf3e7;--paper:#fffaf1;--ink:#2b1a12;--tomato:#a62b1f;--tomato2:#7e1d14;--olive:#4c5b2f;--gold:#c98a2d;--line:#e8d9c3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--ink);line-height:1.55;padding-bottom:74px}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.demo-note{background:var(--ink);color:#f3e4c8;text-align:center;font-family:Arial,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px}
+nav{position:sticky;top:0;z-index:50;background:rgba(250,243,231,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px;max-width:1120px;margin:0 auto}
+.logo{font-size:22px;font-weight:bold;letter-spacing:.02em}
+.logo em{color:var(--tomato);font-style:italic}
+.nav-links{display:flex;gap:22px;font-family:Arial,sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.nav-links a{text-decoration:none}
+.nav-links a:hover{color:var(--tomato)}
+.btn{display:inline-block;background:var(--tomato);color:#fff7ea;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;font-size:15px;padding:14px 26px;border-radius:999px;transition:transform .2s,background .2s}
+.btn:hover{background:var(--tomato2);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--tomato);border:2px solid var(--tomato)}
+.btn.ghost:hover{background:var(--tomato);color:#fff7ea}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:64px 0 54px}
+.eyebrow{font-family:Arial,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--olive);font-weight:bold}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.04;margin:14px 0 18px}
+h1 em{color:var(--tomato)}
+.lead{font-size:19px;color:#5a4232;max-width:34em}
+.rating{display:flex;align-items:center;gap:12px;margin:24px 0;font-family:Arial,sans-serif}
+.stars{color:var(--gold);font-size:22px;letter-spacing:2px}
+.rating b{font-size:20px}
+.rating span{color:#7a5f4c;font-size:14px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero-art{position:relative}
+.panel{border-radius:28px;min-height:440px;background:radial-gradient(circle at 30% 25%,#e8a04c 0,#c4502e 42%,#7e1d14 100%);position:relative;overflow:hidden;box-shadow:0 30px 60px rgba(126,29,20,.28)}
+.panel svg{position:absolute;inset:0;width:100%;height:100%}
+.badge{position:absolute;right:-8px;bottom:34px;background:var(--paper);border:2px solid var(--gold);border-radius:18px;padding:14px 18px;transform:rotate(-3deg);box-shadow:0 16px 34px rgba(43,26,18,.25);font-family:Arial,sans-serif;text-align:center}
+.badge b{display:block;font-size:26px;color:var(--tomato)}
+.badge span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#7a5f4c}
+.open-pill{display:inline-block;margin-top:18px;background:#eef2df;color:var(--olive);font-family:Arial,sans-serif;font-size:13px;font-weight:bold;padding:7px 14px;border-radius:999px}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.strip div{padding:26px 20px;border-right:1px solid var(--line)}
+.strip div:last-child{border-right:0}
+.strip .num{font-family:Arial,sans-serif;color:var(--gold);font-weight:bold;letter-spacing:.2em;font-size:13px}
+.strip h3{font-size:20px;margin:8px 0 6px}
+.strip p{color:#6b5040;font-size:15px}
+section{padding:70px 0}
+h2{font-size:clamp(30px,4.4vw,46px);line-height:1.12;margin:12px 0 16px}
+h2 em{color:var(--tomato)}
+.sub{color:#5a4232;font-size:18px;max-width:38em}
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:38px}
+.path{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:34px;transition:transform .25s,box-shadow .25s}
+.path:hover{transform:translateY(-5px);box-shadow:0 22px 44px rgba(43,26,18,.14)}
+.path .tag{font-family:Arial,sans-serif;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--olive);font-weight:bold}
+.path h3{font-size:27px;margin:10px 0}
+.path p{color:#6b5040;margin-bottom:20px}
+.dark{background:var(--ink);color:#f7ead2}
+.dark .eyebrow{color:var(--gold)}
+.dark h2 em{color:#e8a04c}
+.dark .sub{color:#d8c3a5}
+.menu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:40px}
+.dish{background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.dish:hover{transform:translateY(-5px);box-shadow:0 22px 44px rgba(43,26,18,.16)}
+.dish .art{height:150px;display:flex;align-items:center;justify-content:center;font-size:56px}
+.dish .body{padding:20px}
+.dish .cat{font-family:Arial,sans-serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--olive);font-weight:bold}
+.dish h3{font-size:22px;margin:6px 0}
+.dish p{color:#6b5040;font-size:15px}
+.dish .price{margin-top:14px;font-family:Arial,sans-serif;font-weight:bold;color:var(--tomato)}
+.banner{border-radius:28px;padding:64px 44px;background:linear-gradient(120deg,#4c5b2f,#2f3a1c);color:#f4ecd8;text-align:center}
+.banner h2{color:#fff7ea}
+.banner h2 em{color:#e8a04c}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:32px}
+.step .num{width:46px;height:46px;border-radius:50%;background:var(--tomato);color:#fff7ea;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;font-weight:bold;font-size:19px}
+.step h3{font-size:23px;margin:16px 0 8px}
+.step p{color:#6b5040}
+.value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.value{background:rgba(255,250,241,.06);border:1px solid rgba(232,160,76,.35);border-radius:22px;padding:28px;transition:transform .25s,background .25s}
+.value:hover{transform:translateY(-4px);background:rgba(255,250,241,.1)}
+.value h3{font-size:21px;margin-bottom:8px;color:#fff7ea}
+.value p{color:#d8c3a5;font-size:15px}
+.enquiry{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.hours{width:100%;border-collapse:collapse;font-size:17px;margin-top:10px}
+.hours td{padding:11px 4px;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:bold}
+.contact-card{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:34px}
+.contact-card p{margin-bottom:12px;color:#5a4232}
+.contact-card .btn{width:100%;text-align:center;margin-top:10px}
+.marquee{overflow:hidden;background:var(--tomato);color:#ffe9d2;padding:12px 0;font-family:Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;font-size:13px;white-space:nowrap}
+.marquee span{display:inline-block;animation:scroll 26s linear infinite}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+footer{background:#1d110a;color:#d8c3a5;padding:60px 0 40px}
+footer h3{color:#fff7ea;font-size:24px;margin-bottom:14px}
+.faq details{border-bottom:1px solid rgba(216,195,165,.25);padding:16px 0}
+.faq summary{cursor:pointer;font-size:18px;color:#fff7ea}
+.faq p{margin-top:10px;font-size:15px}
+.foot-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:48px}
+.credit{margin-top:44px;padding-top:22px;border-top:1px solid rgba(216,195,165,.25);font-family:Arial,sans-serif;font-size:13px}
+.credit a{color:#e8a04c}
+.cta-bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:10px;padding:12px 16px;background:rgba(29,17,10,.97)}
+.cta-bar a{flex:1;text-align:center;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;padding:15px 8px;border-radius:999px;font-size:15px}
+.cta-bar .call{background:var(--tomato);color:#fff7ea}
+.cta-bar .route{background:#f7ead2;color:var(--ink)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:860px){.hero,.paths,.enquiry,.foot-grid{grid-template-columns:1fr}.strip{grid-template-columns:1fr 1fr}.strip div{border-bottom:1px solid var(--line)}.menu-grid,.value-grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.nav-links{display:none}.badge{right:12px}}
+@media(max-width:540px){.menu-grid,.value-grid,.strip{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="demo-note">Demo-Entwurf — nicht die offizielle Website</div>
+<nav><div class="nav-in">
+<a class="logo" href="#" style="text-decoration:none">Mani <em>in Pasta</em></a>
+<div class="nav-links"><a href="#speisen">Speisen</a><a href="#besuch">Besuch</a><a href="#ihre-website">Ihre Website</a><a href="#kontakt">Kontakt</a></div>
+<a class="btn" href="tel:+4958419766766">Reservieren</a>
+</div></nav>
+
+<header class="wrap hero">
+<div>
+<p class="eyebrow">Italienisch &amp; mediterran · Lüchow, Wendland</p>
+<h1>Handgemacht wie in <em>Italien</em> — mitten in Lüchow.</h1>
+<p class="lead">Das Ristorante Mani in Pasta serviert italienische und mediterrane Küche in der Drawehner Straße 50 — mit Tischservice, Reservierung und Gerichten, für die Gäste aus dem ganzen Wendland kommen.</p>
+<div class="rating"><span class="stars">★★★★★</span><b>4,8</b><span>aus 318 Google-Bewertungen</span></div>
+<div class="hero-ctas">
+<a class="btn" href="tel:+4958419766766">Tisch reservieren: 05841 9766766</a>
+<a class="btn ghost" href="#speisen">Speisen entdecken</a>
+</div>
+<span class="open-pill" id="openPill">Mi–Sa 17:00–22:00 Uhr [Öffnungszeiten prüfen]</span>
+</div>
+<div class="hero-art">
+<div class="panel" role="img" aria-label="Illustration: dampfender Pastateller">
+<svg viewBox="0 0 500 440" aria-hidden="true"><circle cx="250" cy="235" r="150" fill="#fff7ea"/><circle cx="250" cy="235" r="118" fill="#f3dfba"/><path d="M165 235 q30-55 85-50 q60 5 85 50 q-25 48-85 48 q-60 0-85-48Z" fill="#e8a04c"/><path d="M185 220 q65-38 130 0 M195 248 q55-30 110 0" stroke="#a62b1f" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="215" cy="205" r="13" fill="#a62b1f"/><circle cx="285" cy="200" r="13" fill="#a62b1f"/><circle cx="252" cy="262" r="13" fill="#a62b1f"/><path d="M205 140 q10-24 0-44 M250 132 q10-24 0-44 M295 140 q10-24 0-44" stroke="#ffe9d2" stroke-width="8" fill="none" stroke-linecap="round" opacity=".85"/><path d="M330 165 q26-20 44-6 q-14 24-44 6Z" fill="#4c5b2f"/></svg>
+</div>
+<div class="badge"><b>4,8 ★</b><span>318 Google-Bewertungen</span></div>
+</div>
+</header>
+
+<div class="marquee" aria-hidden="true"><span>Pasta · Dorade · Lasagne · Salmone · Reservierung · Lüchow Wendland · Pasta · Dorade · Lasagne · Salmone · Reservierung · Lüchow Wendland ·&nbsp;</span></div>
+
+<div class="wrap"><div class="strip">
+<div><p class="num">01</p><h3>Italienisch &amp; mediterran</h3><p>Küche mit Handschrift — von Pasta bis Fisch.</p></div>
+<div><p class="num">02</p><h3>4,8 Sterne</h3><p>318 Google-Bewertungen sprechen für sich.</p></div>
+<div><p class="num">03</p><h3>Reservierung</h3><p>Tischservice und Reservierung per Telefon.</p></div>
+<div><p class="num">04</p><h3>Mitten in Lüchow</h3><p>Drawehner Str. 50, 29439 Lüchow (Wendland).</p></div>
+</div></div>
+
+<section class="wrap reveal">
+<p class="eyebrow">Zwei Wege zu uns</p>
+<h2>Abends <em>genießen</em> — oder für Ihren Anlass reservieren.</h2>
+<div class="paths">
+<article class="path"><p class="tag">À la carte</p><h3>Ein Abend in Italien</h3><p>Von der Dorade bis zur Lasagne: ehrliche italienische Küche, serviert am Tisch — Mittwoch bis Samstag ab 17 Uhr [Öffnungszeiten prüfen].</p><a class="btn" href="tel:+4958419766766">Anrufen &amp; reservieren</a></article>
+<article class="path"><p class="tag">Gruppen &amp; Anlässe</p><h3>Ihre Feier bei uns</h3><p>Familienessen oder Firmenabend im Wendland? Rufen Sie an — wir besprechen Tisch, Menü und Ablauf persönlich mit Ihnen.</p><a class="btn ghost" href="mailto:maniinpasta50@gmail.com">Per E-Mail anfragen</a></article>
+</div>
+</section>
+
+<section class="wrap reveal" id="speisen">
+<p class="eyebrow">Aus unserer Küche</p>
+<h2>Gerichte, die unsere Gäste <em>lieben</em>.</h2>
+<p class="sub">Eine Auswahl aus unserem Angebot. Die vollständige Speisekarte mit Preisen folgt hier: [Speisekarte/Preise]</p>
+<div class="menu-grid">
+<article class="dish"><div class="art" style="background:#f7e3c2">🍝</div><div class="body"><p class="cat">Pasta</p><h3>Lasagne</h3><p>Der Klassiker aus dem Ofen — [Beschreibung &amp; Preis ergänzen]</p><p class="price">[Preis]</p></div></article>
+<article class="dish"><div class="art" style="background:#dce5c8">🐟</div><div class="body"><p class="cat">Fisch</p><h3>Dorade</h3><p>Mediterran zubereitet — [Beschreibung &amp; Preis ergänzen]</p><p class="price">[Preis]</p></div></article>
+<article class="dish"><div class="art" style="background:#f6d9c8">🍣</div><div class="body"><p class="cat">Fisch</p><h3>Salmone</h3><p>Lachs auf italienische Art — [Beschreibung &amp; Preis ergänzen]</p><p class="price">[Preis]</p></div></article>
+<article class="dish"><div class="art" style="background:#ead9b8">🍔</div><div class="body"><p class="cat">Auch bei uns</p><h3>Burger</h3><p>Für alle, die es herzhaft mögen — [Beschreibung &amp; Preis ergänzen]</p><p class="price">[Preis]</p></div></article>
+</div>
+</section>
+
+<section class="wrap reveal"><div class="banner">
+<p class="eyebrow" style="color:#e8a04c">Lüchow · Wendland</p>
+<h2>„Mani in Pasta" — <em>Hände im Teig.</em></h2>
+<p class="sub" style="margin:0 auto;color:#e6dcc2">Der Name ist Programm: Hier wird gekocht wie zu Hause in Italien. [Eigene Geschichte &amp; Fotos des Hauses hier ergänzen]</p>
+</div></section>
+
+<section class="wrap reveal">
+<p class="eyebrow">So einfach geht's</p>
+<h2>In drei Schritten an <em>Ihren Tisch</em>.</h2>
+<div class="steps">
+<article class="step"><div class="num">1</div><h3>Anrufen</h3><p>Reservieren Sie telefonisch unter 05841 9766766 — oder schreiben Sie an maniinpasta50@gmail.com.</p></article>
+<article class="step"><div class="num">2</div><h3>Ankommen</h3><p>Drawehner Str. 50 in 29439 Lüchow. Route mit einem Tipp unten in der Leiste öffnen.</p></article>
+<article class="step"><div class="num">3</div><h3>Genießen</h3><p>Italienische Küche mit Tischservice — und danach vielleicht eine Bewertung dalassen. 318 Gäste waren schon begeistert.</p></article>
+</div>
+</section>
+
+<section class="dark" id="ihre-website"><div class="wrap reveal">
+<p class="eyebrow">Für das Haus</p>
+<h2>Eine Website, die für <em>Mani in Pasta</em> arbeitet</h2>
+<p class="sub">Heute finden Gäste Sie nur über Facebook und Verzeichnisse. Diese Seite zeigt, was eine eigene Website jeden Tag für Sie tut:</p>
+<div class="value-grid">
+<article class="value"><h3>Gefunden in Lüchow</h3><p>Wer „italienisches Restaurant Lüchow" googelt, landet direkt bei Ihnen — nicht bei einem Portal.</p></article>
+<article class="value"><h3>Speisekarte immer aktuell</h3><p>Gerichte, Preise und Zeiten pflegen Sie an einem Ort — statt in fünf Verzeichnissen veraltet zu stehen.</p></article>
+<article class="value"><h3>Ein Tipp: Anruf &amp; Route</h3><p>Reservierung und Wegbeschreibung direkt vom Handy — ohne Suchen, ohne Umwege.</p></article>
+<article class="value"><h3>Reservierungen ohne Telefonstress</h3><p>Anfragen kommen strukturiert per E-Mail an — auch außerhalb der Öffnungszeiten.</p></article>
+<article class="value"><h3>Ihre 4,8 Sterne wirken</h3><p>318 Bewertungen stehen prominent neben jedem Button und überzeugen neue Gäste sofort.</p></article>
+<article class="value"><h3>Schnell auf jedem Handy</h3><p>Mobile-first und in unter zwei Sekunden geladen — so, wie Gäste heute suchen.</p></article>
+</div>
+</div></section>
+
+<section class="wrap reveal" id="besuch">
+<div class="enquiry">
+<div>
+<p class="eyebrow">Besuch &amp; Zeiten</p>
+<h2>Wann wir für Sie <em>kochen</em>.</h2>
+<table class="hours">
+<tr><td>Mittwoch – Samstag</td><td>17:00 – 22:00 Uhr</td></tr>
+<tr><td>Montag, Dienstag, Sonntag</td><td>geschlossen</td></tr>
+</table>
+<p style="margin-top:14px;color:#7a5f4c;font-family:Arial,sans-serif;font-size:14px">[Öffnungszeiten prüfen — Angaben aus aktuellen Verzeichnissen, bitte vor Veröffentlichung bestätigen.]</p>
+</div>
+<div class="contact-card" id="kontakt">
+<h3 style="font-size:25px;margin-bottom:12px">Kontakt &amp; Reservierung</h3>
+<p><strong>Ristorante Mani in Pasta</strong><br>Drawehner Str. 50<br>29439 Lüchow (Wendland)</p>
+<p>Telefon: <a href="tel:+4958419766766">05841 9766766</a><br>E-Mail: <a href="mailto:maniinpasta50@gmail.com">maniinpasta50@gmail.com</a></p>
+<a class="btn" href="tel:+4958419766766">Jetzt Tisch reservieren</a>
+<a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Ristorante+Mani+in+Pasta+Drawehner+Str.+50+29439+L%C3%BCchow" target="_blank" rel="noopener">Route öffnen</a>
+</div>
+</div>
+</section>
+
+<footer><div class="wrap">
+<div class="foot-grid">
+<div>
+<h3>Mani <em style="color:#e8a04c">in Pasta</em> · Lüchow</h3>
+<p>Italienisches &amp; mediterranes Restaurant in der Drawehner Str. 50, 29439 Lüchow (Wendland).<br>Reservierung: 05841 9766766 · maniinpasta50@gmail.com</p>
+<p style="margin-top:14px">★★★★★ 4,8 aus 318 Google-Bewertungen</p>
+</div>
+<div class="faq">
+<h3>Häufige Fragen</h3>
+<details><summary>Kann ich einen Tisch reservieren?</summary><p>Ja — rufen Sie einfach an: 05841 9766766. Reservierungen sind möglich.</p></details>
+<details><summary>Wann haben Sie geöffnet?</summary><p>Mittwoch bis Samstag 17:00–22:00 Uhr [Öffnungszeiten prüfen]. Montag, Dienstag und Sonntag geschlossen.</p></details>
+<details><summary>Wo finde ich die Speisekarte?</summary><p>[Speisekarte/Preise] — die vollständige Karte mit Preisen wird hier veröffentlicht. Fragen beantworten wir gern telefonisch.</p></details>
+<details><summary>Wie bezahle ich?</summary><p>[Zahlungsarten ergänzen]</p></details>
+</div>
+</div>
+<p class="credit">Demo-Entwurf — nicht die offizielle Website. Entwurf erstellt von Iyanu David Digital Revenue System · <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/">Portfolio ansehen</a></p>
+</div></footer>
+
+<div class="cta-bar">
+<a class="call" href="tel:+4958419766766">☎ Reservieren</a>
+<a class="route" href="https://www.google.com/maps/search/?api=1&query=Ristorante+Mani+in+Pasta+Drawehner+Str.+50+29439+L%C3%BCchow" target="_blank" rel="noopener">Route</a>
+</div>
+<script>
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+(function(){var d=new Date(),day=d.getDay(),h=d.getHours()+d.getMinutes()/60,p=document.getElementById('openPill');
+if(day>=3&&day<=6&&h>=17&&h<22){p.textContent='● Jetzt geöffnet · bis 22:00 Uhr [Zeiten prüfen]'}
+else if(day>=3&&day<=6&&h<17){p.textContent='Heute ab 17:00 Uhr geöffnet [Zeiten prüfen]'}})();
+</script>
+</body>
+</html>

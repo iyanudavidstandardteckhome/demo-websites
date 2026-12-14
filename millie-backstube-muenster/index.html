@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<!-- outstanding-v4 -->
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>millie.backstube Münster — Handgemachtes Sauerteigbrot & Viennoiserie</title>
+<meta name="description" content="millie.backstube in Münster: Offene Backstube am Hansaring: Sauerteigbrote, belegte Stullen, Kardamom- und Zimtschnecken. 4,9 Sterne aus 140 Google-Bewertungen. Hansaring 36, 48155 Münster.">
+<style>
+:root{--bg:#f7f3ea;--ink:#22301f;--primary:#5c7350;--accent:#d9a441;--soft:#e6ead9;--dark:#26331f;--radius:10px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:64px}
+h1,h2,h3{font-family:'Palatino Linotype',Palatino,Georgia,serif;line-height:1.12;font-weight:600}
+h1 em,h2 em{font-style:italic;color:var(--primary)}
+.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.72rem;font-weight:700;color:var(--primary)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.demo-notice{background:var(--dark);color:#fff;text-align:center;font-size:.8rem;padding:8px 16px;letter-spacing:.04em}
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid color-mix(in srgb,var(--ink) 12%,transparent)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px}
+.logo{font-family:'Palatino Linotype',Palatino,Georgia,serif;font-size:1.35rem;font-weight:700;color:var(--ink);text-decoration:none}
+.logo span{color:var(--primary)}
+.navlinks a{color:var(--ink);text-decoration:none;margin-left:22px;font-size:.92rem;font-weight:600}
+.navlinks a:hover{color:var(--primary)}
+.btn{display:inline-block;background:var(--primary);color:#fff;padding:14px 28px;border-radius:999px;text-decoration:none;font-weight:700;transition:transform .2s,box-shadow .2s;box-shadow:0 8px 20px color-mix(in srgb,var(--primary) 35%,transparent)}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--primary);border:2px solid var(--primary);box-shadow:none}
+.hero{padding:64px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,5.4vw,4rem);margin:14px 0 18px}
+.hero p.lead{font-size:1.13rem;max-width:34em;opacity:.88}
+.hero-ctas{margin:28px 0 20px;display:flex;gap:14px;flex-wrap:wrap}
+.rating-line{font-weight:700}
+.rating-line .stars{color:var(--accent);letter-spacing:.1em}
+.hero-panel{position:relative;background:linear-gradient(150deg,var(--primary),var(--dark));border-radius:calc(var(--radius)*1.6);min-height:420px;display:flex;align-items:flex-end;padding:32px;color:#fff;overflow:hidden}
+.hero-panel::before{content:"m";position:absolute;top:-30px;right:6px;font-size:15rem;opacity:.16;font-family:'Palatino Linotype',Palatino,Georgia,serif}
+.hero-panel .panel-text{position:relative}
+.hero-panel .panel-text p{opacity:.92;max-width:26em}
+.badge{position:absolute;top:22px;left:22px;background:#fff;color:var(--ink);border-radius:999px;padding:10px 18px;font-weight:800;box-shadow:0 10px 24px rgba(0,0,0,.25);transform:rotate(-3deg)}
+.badge .stars{color:var(--accent)}
+.marquee{background:var(--primary);color:#fff;overflow:hidden;white-space:nowrap;padding:12px 0;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.85rem}
+.marquee div{display:inline-block;animation:scroll 26s linear infinite}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.feats{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.feat{background:#fff;border-radius:var(--radius);padding:26px;box-shadow:0 4px 18px rgba(0,0,0,.05);transition:transform .25s}
+.feat:hover{transform:translateY(-5px)}
+.num{font-family:'Palatino Linotype',Palatino,Georgia,serif;font-size:2rem;color:var(--accent);font-weight:700}
+.feat h3,.step h3{margin:8px 0 6px;font-size:1.15rem}
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.path{border-radius:calc(var(--radius)*1.4);padding:40px;background:var(--soft)}
+.path.alt{background:var(--dark);color:#fff}
+.path h3{font-size:1.6rem;margin-bottom:10px}
+.path .btn{margin-top:20px}
+.darkband{background:var(--dark);color:#fff;text-align:center}
+.darkband h2{font-size:clamp(1.9rem,4vw,2.8rem);max-width:20em;margin:12px auto}
+.darkband p{max-width:38em;margin:0 auto;opacity:.9}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+.card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.06);transition:transform .25s}
+.card:hover{transform:translateY(-6px)}
+.card-img{height:150px;background:linear-gradient(140deg,var(--soft),var(--accent));display:flex;align-items:center;justify-content:center;font-size:3.4rem}
+.card h3{padding:18px 20px 4px;font-size:1.2rem}
+.card p{padding:0 20px;opacity:.85;font-size:.95rem}
+.price{display:block;padding:10px 20px 20px;font-weight:800;color:var(--primary)}
+.banner{background:linear-gradient(120deg,var(--accent),var(--primary));color:#fff;border-radius:calc(var(--radius)*1.6);padding:52px 44px;text-align:center}
+.banner h2{font-size:clamp(1.8rem,3.6vw,2.6rem);margin-bottom:10px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+.step{background:#fff;border-radius:var(--radius);padding:28px;box-shadow:0 4px 18px rgba(0,0,0,.05)}
+#ihre-website{background:var(--soft)}
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+.benefit{background:#fff;border-radius:var(--radius);padding:26px;box-shadow:0 4px 18px rgba(0,0,0,.05);transition:transform .25s}
+.benefit:hover{transform:translateY(-5px)}
+.benefit h3{font-size:1.12rem;margin-bottom:6px;color:var(--primary)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+table.hours{width:100%;border-collapse:collapse}
+table.hours td{padding:9px 4px;border-bottom:1px solid color-mix(in srgb,var(--ink) 12%,transparent)}
+table.hours td:last-child{text-align:right;font-weight:700}
+footer{background:var(--dark);color:#fff;padding:64px 0 40px}
+footer h2{margin-bottom:20px}
+details{border-bottom:1px solid rgba(255,255,255,.18);padding:14px 0}
+summary{cursor:pointer;font-weight:700}
+details p{opacity:.88;padding-top:8px;max-width:44em}
+.credit{margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18);font-size:.9rem;opacity:.9}
+.credit a{color:var(--accent)}
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;background:var(--dark)}
+.stickybar a{flex:1;text-align:center;color:#fff;text-decoration:none;font-weight:700;padding:16px 6px;font-size:.95rem}
+.stickybar a:first-child{background:var(--primary)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.visible{opacity:1;transform:none}
+@media(max-width:860px){.hero-grid,.paths,.contact-grid{grid-template-columns:1fr}.feats,.grid,.steps,.benefits{grid-template-columns:1fr 1fr}.navlinks{display:none}section{padding:52px 0}}
+@media(max-width:540px){.feats,.grid,.steps,.benefits{grid-template-columns:1fr}.hero-panel{min-height:320px}}
+</style>
+</head>
+<body>
+<div class="demo-notice">Demo-Entwurf — nicht die offizielle Website von millie.backstube. Alle Angaben ohne Gewähr; Fotos und Preise werden durch echte Inhalte ersetzt.</div>
+<nav><div class="wrap"><a class="logo" href="#top">millie<span>.</span>backstube</a><div class="navlinks"><a href="#angebot">Angebot</a><a href="#so-gehts">So geht’s</a><a href="#ihre-website">Ihre Website</a><a href="#kontakt">Kontakt</a></div></div></nav>
+<header class="hero" id="top"><div class="wrap hero-grid">
+<div>
+<p class="eyebrow">Offene Backstube · Hansaring, Münster</p>
+<h1>Alles von Hand. <em>Alles mit Zeit.</em></h1>
+<p class="lead">Seit Februar 2025 backen Verena Poppen und Jan Huneke — beide Bäckermeister — am Hansaring Sauerteigbrote, Viennoiserie und belegte Stullen. Durch große Fenster schauen Sie uns dabei zu.</p>
+<div class="hero-ctas"><a class="btn" href="tel:+4925137963473">Anrufen</a><a class="btn ghost" href="#angebot">Was wir backen</a></div>
+<p class="rating-line"><span class="stars">★★★★★</span> 4,9 aus 140 Google-Bewertungen</p>
+</div>
+<div class="hero-panel"><div class="badge"><span class="stars">★★★★★</span> 4,9 · 140 Bewertungen</div>
+<div class="panel-text"><p class="eyebrow" style="color:#fff">Offene Backstube</p><h2 style="font-size:1.9rem;margin:8px 0">Zuschauen, wie Brot entsteht.</h2><p>„Wir machen alles von Hand“ — und das sieht man: Unsere Backstube ist offen, der Ofen läuft vor Ihren Augen.</p><p style="margin-top:14px;font-size:.85rem;opacity:.75">[Foto: Ihr echtes Foto kommt hierher]</p></div></div>
+</div></header>
+<div class="marquee"><div>Sauerteigbrot &nbsp;✦&nbsp; Kardamomschnecken &nbsp;✦&nbsp; Belegte Stullen &nbsp;✦&nbsp; Viennoiserie &nbsp;✦&nbsp; Alles von Hand &nbsp;✦&nbsp; Hansaring 36 Münster &nbsp;✦&nbsp; Sauerteigbrot &nbsp;✦&nbsp; Kardamomschnecken &nbsp;✦&nbsp; Belegte Stullen &nbsp;✦&nbsp; Viennoiserie &nbsp;✦&nbsp; Alles von Hand &nbsp;✦&nbsp; Hansaring 36 Münster &nbsp;✦&nbsp;</div></div>
+<section><div class="wrap"><p class="eyebrow">Warum millie</p><h2 style="font-size:clamp(1.9rem,4vw,2.7rem);margin:10px 0 34px">Handwerk, das man <em>schmeckt</em></h2><div class="feats"><div class="feat reveal"><span class="num">01</span><h3>Zwei Bäckermeister</h3><p>Verena Poppen und Jan Huneke führen die Backstube selbst — kein Franchise, keine Zentrale.</p></div><div class="feat reveal"><span class="num">02</span><h3>Sauerteig mit Charakter</h3><p>Handgemachte Sauerteigbrote, vom Weizenbrot bis zum Miso-Saat-Brot.</p></div><div class="feat reveal"><span class="num">03</span><h3>Viennoiserie & Schnecken</h3><p>Croissants, Kardamom- und Zimtschnecken — buttrig, duftend, täglich frisch.</p></div><div class="feat reveal"><span class="num">04</span><h3>4,9 Sterne in Münster</h3><p>140 Google-Bewertungen in gut einem Jahr — der Hansaring hat uns angenommen.</p></div></div></div></section>
+<section style="padding-top:0"><div class="wrap paths">
+<div class="path reveal"><p class="eyebrow">Für zu Hause</p><h3>Brot mitnehmen</h3><p>Sauerteigbrot fürs Wochenende? Rufen Sie an, wir legen Ihr Lieblingsbrot zurück.</p><a class="btn" href="tel:+4925137963473">0251 37963473 anrufen</a></div>
+<div class="path alt reveal"><p class="eyebrow" style="color:var(--accent)">Für die Pause</p><h3>Stulle & Kaffee</h3><p>Belegte Stullen und frische Schnecken — die schönste Pause am Hansaring.</p><a class="btn" href="#kontakt">Öffnungszeiten ansehen</a></div>
+</div></section>
+<section class="darkband"><div class="wrap"><p class="eyebrow" style="color:var(--accent)">Unsere Überzeugung</p><h2>Gutes Brot braucht <em>Zeit, Hände</em> und Geduld.</h2><p>Kein Mix, keine Abkürzung: Teige ruhen, Sauerteig reift, und jedes Stück geht durch unsere Hände. Das ist langsamer — und genau richtig.</p></div></section>
+<section id="angebot"><div class="wrap"><p class="eyebrow">Aus der Backstube</p><h2 style="font-size:clamp(1.9rem,4vw,2.7rem);margin-top:10px">Was wir <em>backen</em></h2><div class="grid"><article class="card reveal"><div class="card-img" aria-hidden="true"><span>🍞</span></div><h3>Sauerteig-Weizenbrot</h3><p>Handgemacht, lange Teigführung, kräftige Kruste.</p><span class="price">[Preis]</span></article><article class="card reveal"><div class="card-img" aria-hidden="true"><span>🌾</span></div><h3>Miso-Saat-Brot</h3><p>Unser besonderes Sauerteigbrot mit Miso und Saaten — herzhaft und nussig.</p><span class="price">[Preis]</span></article><article class="card reveal"><div class="card-img" aria-hidden="true"><span>🥪</span></div><h3>Belegte Stullen</h3><p>Frisch belegt auf eigenem Brot — die Mittagspause am Hansaring.</p><span class="price">[Preis]</span></article><article class="card reveal"><div class="card-img" aria-hidden="true"><span>🌀</span></div><h3>Kardamomschnecken</h3><p>Skandinavisch inspiriert, warm und würzig.</p><span class="price">[Preis]</span></article><article class="card reveal"><div class="card-img" aria-hidden="true"><span>🧁</span></div><h3>Zimtschnecken</h3><p>Der Klassiker, wie er sein muss: weich, buttrig, zimtig.</p><span class="price">[Preis]</span></article><article class="card reveal"><div class="card-img" aria-hidden="true"><span>🥐</span></div><h3>Croissants & Viennoiserie</h3><p>Blättrig, golden, jeden Morgen frisch aus dem Ofen.</p><span class="price">[Preis]</span></article></div><p style="margin-top:18px;opacity:.75;font-size:.9rem">Sortiment wechselt mit der Saison. [Tageskarte und Preise werden ergänzt]</p></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="banner reveal"><h2>Ihr Brot liegt schon bereit?</h2><p>Ein Anruf genügt — wir reservieren Ihr Lieblingsbrot, bevor es ausverkauft ist.</p><a class="btn" style="background:#fff;color:var(--primary);margin-top:22px" href="tel:+4925137963473">Brot reservieren</a></div></div></section>
+<section id="so-gehts" style="padding-top:0"><div class="wrap"><p class="eyebrow">So einfach geht’s</p><h2 style="font-size:clamp(1.9rem,4vw,2.7rem);margin-top:10px">So kommen Sie <em>an Ihr Brot</em></h2><div class="steps"><div class="step reveal"><span class="num">01</span><h3>Vorbeikommen oder anrufen</h3><p>Hansaring 36 in Münster-Hafen — Di–Fr 10–17 Uhr, Sa–So 10–16 Uhr.</p></div><div class="step reveal"><span class="num">02</span><h3>In die Backstube schauen</h3><p>Durch die großen Fenster sehen Sie, was gerade entsteht.</p></div><div class="step reveal"><span class="num">03</span><h3>Mitnehmen & genießen</h3><p>Brot, Stulle oder Schnecke — alles von Hand, alles frisch.</p></div></div></div></section>
+<section id="ihre-website"><div class="wrap"><p class="eyebrow">Für millie.backstube</p><h2 style="font-size:clamp(1.9rem,4vw,2.7rem);margin-top:10px">Eine Website, die für <em>millie.backstube</em> arbeitet</h2><p style="max-width:42em;margin-top:12px">millie.backstube lebt bisher von Instagram und Mundpropaganda. Eine eigene Website fängt alle auf, die „Sauerteigbrot Münster“ oder „Bäckerei Hansaring“ googeln — und macht aus Laufkundschaft Stammgäste.</p><div class="benefits"><div class="benefit reveal"><h3>In Münster gefunden werden</h3><p>Wer nach Sauerteigbrot oder Bäckerei am Hansaring sucht, findet direkt millie.backstube.</p></div><div class="benefit reveal"><h3>Tageskarte immer aktuell</h3><p>Welche Brote und Schnecken es heute gibt, steht immer richtig auf der Seite.</p></div><div class="benefit reveal"><h3>Ein Tipp zum Anrufen</h3><p>Brot reservieren oder Route öffnen — ein Fingertipp, kein Suchen in Instagram-Stories.</p></div><div class="benefit reveal"><h3>Vorbestellungen & Anfragen</h3><p>Größere Bestellungen für Büros und Feiern einfach per E-Mail anfragen.</p></div><div class="benefit reveal"><h3>Vertrauen durch 4,9 Sterne</h3><p>140 Google-Bewertungen prominent auf der Seite — der beste Beweis fürs Handwerk.</p></div><div class="benefit reveal"><h3>Schnell auf jedem Handy</h3><p>Lädt in Sekunden, sieht auf dem Smartphone genauso ruhig und schön aus wie die Backstube.</p></div></div></div></section>
+<section id="kontakt"><div class="wrap contact-grid">
+<div><p class="eyebrow">Kontakt &amp; Anfahrt</p><h2 style="font-size:2rem;margin:10px 0 16px">Am Hansaring, <em>im Hafen von Münster</em></h2>
+<p><strong>millie.backstube</strong><br>Hansaring 36, 48155 Münster<br><br>Telefon: <a href="tel:+4925137963473" style="color:var(--primary);font-weight:700">0251 37963473</a><br>E-Mail: <a href="mailto:millie.backstube@gmail.com" style="color:var(--primary);font-weight:700">millie.backstube@gmail.com</a></p>
+<p style="margin-top:18px"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=millie.backstube+Hansaring+36+48155+M%C3%BCnster" target="_blank" rel="noopener">Route in Google Maps öffnen</a></p></div>
+<div><p class="eyebrow">Öffnungszeiten</p><h2 style="font-size:2rem;margin:10px 0 16px">Wann wir für Sie da sind</h2><table class="hours"><tr><td>Dienstag – Freitag</td><td>10:00 – 17:00 Uhr</td></tr><tr><td>Samstag – Sonntag</td><td>10:00 – 16:00 Uhr</td></tr><tr><td>Montag</td><td>geschlossen</td></tr></table><p style="margin-top:12px;font-size:.88rem;opacity:.75">[Öffnungszeiten vor Veröffentlichung final bestätigen]</p></div>
+</div></section>
+<footer><div class="wrap"><p class="eyebrow" style="color:var(--accent)">Häufige Fragen</p><h2>Gut zu wissen</h2><details><summary>Wer steckt hinter millie.backstube?</summary><p>Verena Poppen und Jan Huneke, beide Bäckermeister. Eröffnet haben wir im Februar 2025 am Hansaring 36.</p></details><details><summary>Kann ich Brot vorbestellen?</summary><p>Ja — rufen Sie unter 0251 37963473 an oder schreiben Sie an millie.backstube@gmail.com.</p></details><details><summary>Was bedeutet „offene Backstube“?</summary><p>Durch große Fenster können Sie uns beim Backen zuschauen — alles entsteht vor Ihren Augen, von Hand.</p></details><details><summary>Gibt es auch Herzhaftes?</summary><p>Ja, unsere belegten Stullen auf eigenem Sauerteigbrot — ideal für die Mittagspause.</p></details>
+<div class="credit"><p>Demo-Entwurf — nicht die offizielle Website. Entwurf erstellt von Iyanu David Digital Revenue System · <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/">Portfolio ansehen</a></p><p style="margin-top:8px">millie.backstube · Hansaring 36, 48155 Münster · 0251 37963473</p></div>
+</div></footer>
+<div class="stickybar"><a href="tel:+4925137963473">Anrufen</a><a href="https://www.google.com/maps/search/?api=1&query=millie.backstube+Hansaring+36+48155+M%C3%BCnster" target="_blank" rel="noopener">Route</a><a href="mailto:millie.backstube@gmail.com">E-Mail</a></div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

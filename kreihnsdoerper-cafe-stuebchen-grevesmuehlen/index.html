@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<!-- outstanding-v4 -->
+<html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kreihnsdörper Café-Stübchen Grevesmühlen — Hausgemachte Kuchen & Mittagstisch</title><meta name="description" content="Kreihnsdörper Café-Stübchen in Grevesmühlen: hausgemachte Kuchen, Torten, Mittagstisch. 4,9 Sterne aus 98 Google-Bewertungen. Kinogang 1, 23936 Grevesmühlen.">
+<style>
+:root{--bg:#fbf4ec;--ink:#2e1a24;--primary:#7a2e4d;--accent:#c98a2d;--muted:#6e5560;--card:#fff;--radius:18px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:76px}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.12}h1{font-size:clamp(2.2rem,6vw,4rem)}h2{font-size:clamp(1.7rem,4.5vw,2.7rem);margin-bottom:.6rem}
+h1 em,h2 em{font-style:italic;color:var(--accent)}.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.72rem;font-weight:700;color:var(--accent);margin-bottom:.7rem}
+.demo-note{background:var(--ink);color:#fff;text-align:center;font-size:.8rem;padding:.45rem 1rem}
+nav{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid rgba(0,0,0,.08)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 20px;max-width:1140px;margin:0 auto}
+.logo{font-family:Georgia,serif;font-size:1.2rem;font-weight:800;text-decoration:none;color:var(--ink)}.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:1.2rem;font-size:.92rem}.nav-links a{text-decoration:none;font-weight:600;color:var(--ink)}
+@media(max-width:720px){.nav-links{display:none}}
+.btn{display:inline-block;padding:.8rem 1.5rem;border-radius:999px;text-decoration:none;font-weight:700;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.btn-primary{background:var(--primary);color:#fff}.btn-accent{background:var(--accent);color:#fff}.btn-ghost{border:2px solid var(--ink);color:var(--ink)}
+.hero{padding:3.2rem 0 2.6rem}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.lead{font-size:1.12rem;color:var(--muted);margin:1rem 0 1.5rem;max-width:34rem}.hero-ctas{display:flex;gap:.8rem;flex-wrap:wrap}
+.rating-badge{display:inline-flex;gap:.5rem;background:#fff;border-radius:999px;padding:.45rem 1rem;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.08);margin-bottom:1.1rem}
+.stars{color:#e8a13a;letter-spacing:.1em}
+.hero-art{position:relative;border-radius:26px;min-height:340px;background:linear-gradient(135deg,#5c2139,#7a2e4d 55%,#a85a78);display:flex;align-items:center;justify-content:center;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.18);color:#fff;text-align:center;padding:2rem}
+.hero-art .big{font-size:6rem}.hero-art p{font-family:Georgia,serif;font-style:italic;font-size:1.3rem}
+.sticker{position:absolute;right:18px;bottom:18px;background:var(--accent);color:#fff;font-weight:800;border-radius:14px;padding:.7rem 1rem;transform:rotate(-3deg);box-shadow:0 12px 26px rgba(0,0,0,.25);text-align:center;line-height:1.25}
+.sticker small{display:block;font-weight:600;font-size:.72rem}
+.marquee{overflow:hidden;background:var(--primary);color:#fff;padding:.65rem 0;font-weight:700;letter-spacing:.06em;white-space:nowrap}
+.marquee div{display:inline-block;animation:scroll 26s linear infinite}@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+section{padding:3.4rem 0}.features{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+@media(max-width:860px){.features{grid-template-columns:repeat(2,1fr)}}
+.feature,.card,.path,.step,.benefit{background:var(--card);border-radius:var(--radius);padding:1.4rem;box-shadow:0 8px 24px rgba(0,0,0,.06);transition:transform .25s}
+.feature:hover,.card:hover,.benefit:hover{transform:translateY(-5px)}
+.num{font-family:Georgia,serif;font-size:2rem;font-weight:800;color:var(--accent)}
+.feature p,.card p,.benefit p,.step p,.path p{color:var(--muted);font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;margin-top:1.6rem}
+@media(max-width:920px){.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){.grid{grid-template-columns:1fr}}
+.card-art{height:110px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:3rem;background:linear-gradient(135deg,#f6dfd2,#f3e5c3);margin-bottom:1rem}
+.tag{display:inline-block;background:var(--bg);color:var(--accent);font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:.25rem .7rem;border-radius:999px;margin-bottom:.6rem}
+.price{font-weight:800;color:var(--primary);margin-top:.8rem}
+.dark-band{background:var(--primary);color:#fff;border-radius:28px;padding:2.6rem}.dark-band p{color:rgba(255,255,255,.88);max-width:44rem}.dark-band .btn{margin-top:1.3rem}
+.two-path{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem;margin-top:1.6rem}@media(max-width:720px){.two-path{grid-template-columns:1fr}}
+.path.alt{background:var(--ink);color:#fff}.path.alt p{color:rgba(255,255,255,.82)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;margin-top:1.6rem}@media(max-width:800px){.steps{grid-template-columns:1fr}}
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;margin-top:1.6rem}@media(max-width:920px){.benefits{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){.benefits{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.06)}
+td{padding:.8rem 1.2rem;border-bottom:1px solid rgba(0,0,0,.06)}td:last-child{text-align:right;font-weight:700}
+details{background:#fff;border-radius:14px;padding:1rem 1.2rem;margin-bottom:.7rem;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+summary{font-weight:700;cursor:pointer}details p{color:var(--muted);margin-top:.5rem}
+footer{background:var(--ink);color:#fff;padding:2.6rem 0 2rem}footer a{color:#fff}footer p{color:rgba(255,255,255,.75);font-size:.92rem}
+.sticky-bar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);display:flex}
+.sticky-bar a{flex:1;text-align:center;color:#fff;text-decoration:none;font-weight:700;padding:1rem .5rem;font-size:.95rem}
+.sticky-bar a+a{border-left:1px solid rgba(255,255,255,.18)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.reveal.in{opacity:1;transform:none}
+.photo-note{border:2px dashed rgba(0,0,0,.2);border-radius:var(--radius);padding:2rem;text-align:center;color:var(--muted);background:rgba(255,255,255,.5)}
+</style></head><body>
+<div class="demo-note">Demo-Entwurf — nicht die offizielle Website</div>
+<nav><div class="nav-in"><a class="logo" href="#top">Café-Stübchen <span>Grevesmühlen</span></a><div class="nav-links"><a href="#angebot">Angebot</a><a href="#zeiten">Öffnungszeiten</a><a href="#kontakt">Kontakt</a><a href="#ihre-website">Ihre Website</a></div><a class="btn btn-primary" href="tel:+491624877304">Anrufen</a></div></nav>
+<header class="hero" id="top"><div class="wrap hero-grid"><div>
+<div class="rating-badge"><span class="stars">★★★★★</span> 4,9 · 98 Google-Bewertungen</div>
+<p class="eyebrow">Café · Grevesmühlen</p><h1>Hausgemachter Kuchen, <em>wie bei Oma</em></h1><p class="lead">Im Kreihnsdörper Café-Stübchen gibt es hausgemachte und hausgebackene Kuchen, Torten und Kleingebäck — dazu Mittagstisch und andere Leckereien, mitten in Grevesmühlen.</p>
+<div class="hero-ctas"><a class="btn btn-primary" href="tel:+491624877304">Anrufen &amp; reservieren</a><a class="btn btn-ghost" href="#angebot">Angebot ansehen</a></div>
+<p style="margin-top:1rem;color:var(--muted)">Kinogang 1, 23936 Grevesmühlen · 0162 4877304</p></div>
+<div class="hero-art"><div><div class="big">🍰</div><p>Kuchen, Kaffee &amp; ein gemütliches Stübchen</p></div><div class="sticker">4,9 ★<small>98 Google-Bewertungen</small></div></div>
+</div></header>
+<div class="marquee"><div>Hausgemachte Kuchen &nbsp;✦&nbsp; Torten &nbsp;✦&nbsp; Kleingebäck &nbsp;✦&nbsp; Mittagstisch &nbsp;✦&nbsp; Frühstück &nbsp;✦&nbsp; Kaffee &amp; Kuchen &nbsp;✦&nbsp; Zum Mitnehmen &nbsp;✦&nbsp; Hausgemachte Kuchen &nbsp;✦&nbsp; Torten &nbsp;✦&nbsp; Kleingebäck &nbsp;✦&nbsp; Mittagstisch &nbsp;✦&nbsp; Frühstück &nbsp;✦&nbsp; Kaffee &amp; Kuchen &nbsp;✦&nbsp; Zum Mitnehmen &nbsp;✦&nbsp; </div></div>
+<section><div class="wrap"><p class="eyebrow">Warum Gäste wiederkommen</p><h2>Ein Stübchen zum <em>Wohlfühlen</em></h2><div class="features" style="margin-top:1.6rem"><div class="feature reveal"><div class="num">01</div><h3>Hausgebacken</h3><p>Kuchen, Torten und Kleingebäck aus eigener Küche — jeden Tag frisch.</p></div><div class="feature reveal"><div class="num">02</div><h3>Mittagstisch</h3><p>Nicht nur Süßes: Auch mittags gibt es bei uns etwas Herzhaftes.</p></div><div class="feature reveal"><div class="num">03</div><h3>Top bewertet</h3><p>4,9 Sterne aus 98 Google-Bewertungen von Gästen aus Grevesmühlen und Umgebung.</p></div><div class="feature reveal"><div class="num">04</div><h3>Persönlich</h3><p>Inhabergeführt von Manuela Schönfeldt — hier kennt man seine Gäste.</p></div></div></div></section>
+<section id="angebot" style="padding-top:0"><div class="wrap"><p class="eyebrow">Aus unserer Vitrine</p><h2>Süßes &amp; <em>Herzhaftes</em></h2><p style="color:var(--muted);max-width:44rem">Eine Auswahl aus unserem Angebot. Die aktuelle Karte mit Preisen ergänzen wir gemeinsam.</p><div class="grid"><article class="card reveal"><div class="card-art">🎂</div><span class="tag">Hausgemacht</span><h3>Torten</h3><p>[Sorten und Preise ergänzen — auch auf Bestellung?]</p><div class="price">[Preis]</div></article><article class="card reveal"><div class="card-art">🍰</div><span class="tag">Hausgebacken</span><h3>Kuchen</h3><p>Wechselnde hausgebackene Kuchen zum Kaffee.</p><div class="price">[Preis]</div></article><article class="card reveal"><div class="card-art">🧁</div><span class="tag">Kleingebäck</span><h3>Kleingebäck</h3><p>Kleine Leckereien für zwischendurch und zum Mitnehmen.</p><div class="price">[Preis]</div></article><article class="card reveal"><div class="card-art">🍽️</div><span class="tag">Mittags</span><h3>Mittagstisch</h3><p>[Aktueller Mittagstisch und Preise ergänzen.]</p><div class="price">[Preis]</div></article><article class="card reveal"><div class="card-art">🥐</div><span class="tag">Frühstück</span><h3>Frühstück</h3><p>[Frühstücksangebot ergänzen.]</p><div class="price">[Preis]</div></article><article class="card reveal"><div class="card-art">☕</div><span class="tag">Kaffee</span><h3>Kaffee &amp; Co.</h3><p>Kaffeespezialitäten und heiße Getränke zum Kuchen.</p><div class="price">[Preis]</div></article></div>
+<p style="margin-top:1rem;color:var(--muted)">[Speisekarte/Preise werden mit den echten Angaben des Hauses ergänzt.]</p></div></section>
+<div class="wrap"><div class="dark-band reveal"><p class="eyebrow" style="color:#fff">Kuchen auf Bestellung</p><h2>Eine Torte für Ihren <em>Anlass</em>?</h2><p>Geburtstag, Familienfeier oder einfach so: Fragen Sie uns nach hausgemachten Torten und Kuchen für Ihre Feier. [Bestelldetails ergänzen.]</p><a class="btn btn-accent" href="tel:+491624877304">0162 4877304</a></div></div>
+<section><div class="wrap"><p class="eyebrow">Zwei Wege zu uns</p><h2>Vorbeikommen oder <em>vorbestellen</em></h2><div class="two-path">
+<div class="path reveal"><h3>Einfach vorbeikommen</h3><p>Kinogang 1 in Grevesmühlen — Montag bis Freitag für Sie da.</p><p style="margin-top:1rem"><a class="btn btn-primary" href="tel:+491624877304">Anrufen</a></p></div>
+<div class="path alt reveal"><h3>Anrufen oder schreiben</h3><p>Für Reservierungen und Kuchenbestellungen erreichen Sie uns telefonisch und per E-Mail.</p><p style="margin-top:1rem"><a class="btn btn-accent" href="mailto:cafe_stuebchen@web.de">E-Mail schreiben</a></p></div></div></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="photo-note">[Foto-Platzhalter — hier kommen Ihre echten Fotos hin: Kuchenvitrine, Gastraum, Torten, Manuela Schönfeldt]</div></div></section>
+<section id="zeiten" style="padding-top:0"><div class="wrap"><p class="eyebrow">Öffnungszeiten &amp; Anfahrt</p><h2>Wann wir <em>für Sie da sind</em></h2>
+<div class="two-path"><div><table><tr><td>Montag – Freitag</td><td>09:00–16:30</td></tr><tr><td>Samstag – Sonntag</td><td>[Öffnungszeiten]</td></tr></table><p style="color:var(--muted);margin-top:.8rem">[Öffnungszeiten vor Veröffentlichung final bestätigen — Angaben aus öffentlichen Verzeichnissen.]</p></div>
+<div class="path reveal"><h3>So finden Sie uns</h3><p>Kinogang 1, 23936 Grevesmühlen</p><p style="margin-top:.6rem">Telefon: <a href="tel:+491624877304">0162 4877304</a><br>E-Mail: <a href="mailto:cafe_stuebchen@web.de">cafe_stuebchen@web.de</a></p>
+<p style="margin-top:1rem"><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Kreihnsd%C3%B6rper+Caf%C3%A9-St%C3%BCbchen+Kinogang+1+23936+Grevesm%C3%BChlen" target="_blank" rel="noopener">Route planen</a></p></div></div></div></section>
+<section style="padding-top:0"><div class="wrap"><p class="eyebrow">In drei Schritten</p><h2>So einfach ist Ihre <em>Kaffeepause</em></h2><div class="steps">
+<div class="step reveal"><div class="num">1</div><h3>Vorbeikommen</h3><p>Kinogang 1, mitten in Grevesmühlen.</p></div>
+<div class="step reveal"><div class="num">2</div><h3>Kuchen aussuchen</h3><p>Hausgemachte Kuchen und Torten aus der Vitrine — dazu ein guter Kaffee.</p></div>
+<div class="step reveal"><div class="num">3</div><h3>Wiederkommen</h3><p>4,9 Sterne aus 98 Google-Bewertungen sprechen für sich.</p></div></div></div></section>
+<section id="kontakt" style="padding-top:0"><div class="wrap"><p class="eyebrow">Kontakt &amp; Fragen</p><h2>Häufige <em>Fragen</em></h2><details><summary>Gibt es auch Mittagessen?</summary><p>Ja, neben Kuchen und Torten bieten wir einen Mittagstisch an. [Details ergänzen.]</p></details><details><summary>Kann ich Kuchen mitnehmen?</summary><p>Ja, alles aus der Vitrine gibt es auch zum Mitnehmen.</p></details><details><summary>Kann ich eine Torte bestellen?</summary><p>[Bestellmöglichkeiten und Vorlaufzeit ergänzen.]</p></details><details><summary>Wann haben Sie geöffnet?</summary><p>Montag bis Freitag 09:00–16:30. [Final bestätigen.]</p></details>
+<p style="margin-top:1.2rem"><a class="btn btn-primary" href="mailto:cafe_stuebchen@web.de?subject=Anfrage">Anfrage per E-Mail</a> <a class="btn btn-ghost" href="tel:+491624877304">0162 4877304</a></p></div></section>
+<section id="ihre-website" style="background:#fff"><div class="wrap"><p class="eyebrow">Für den Inhaber</p><h2>Eine Website, die für das Café-Stübchen <em>arbeitet</em></h2>
+<p style="color:var(--muted);max-width:46rem">Dieser Entwurf zeigt, wie Ihre eigene Website aussehen könnte — mit Ihrer echten Bewertung (4,9 · 98 Google-Bewertungen), Ihren Zeiten und einem direkten Draht zu Ihren Gästen, statt nur über Portale und Social Media gefunden zu werden.</p>
+<div class="benefits"><div class="benefit reveal"><h3>Gefunden werden, wo gesucht wird</h3><p>Wer in der Umgebung nach Ihrem Angebot sucht, findet Sie direkt — mit Zeiten, Adresse und Bewertung, nicht erst über Umwege.</p></div><div class="benefit reveal"><h3>Ihre Bewertung arbeitet für Sie</h3><p>Ihre starke Google-Bewertung steht groß auf der Seite und überzeugt neue Gäste, bevor sie überhaupt anrufen.</p></div><div class="benefit reveal"><h3>Reservierungen ohne Portal</h3><p>Anfragen kommen direkt per Telefon und E-Mail bei Ihnen an — ohne Provision an Liefer- und Buchungsportale.</p></div><div class="benefit reveal"><h3>Immer aktuell, in Ihrer Hand</h3><p>Öffnungszeiten, Speisekarte und Aktionen lassen sich jederzeit ändern — kein Warten auf Portale oder Social-Media-Posts.</p></div><div class="benefit reveal"><h3>Vertrauen auf den ersten Blick</h3><p>Echte Fotos, Ihre Geschichte und klare Kontaktwege machen aus Suchenden Stammgäste.</p></div><div class="benefit reveal"><h3>Auf dem Handy perfekt</h3><p>Die Seite ist fürs Smartphone gebaut — dort, wo die meisten Gäste nach einem Lokal in der Nähe suchen.</p></div></div></div></section>
+<footer><div class="wrap"><p style="font-family:Georgia,serif;font-size:1.3rem;color:#fff">Kreihnsdörper Café-Stübchen Grevesmühlen</p>
+<p>Kinogang 1, 23936 Grevesmühlen · 0162 4877304 · cafe_stuebchen@web.de</p>
+<p style="margin-top:1.2rem">Demo-Entwurf — nicht die offizielle Website. Entwurf erstellt von Iyanu David Digital Revenue System · <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/">Portfolio ansehen</a></p></div></footer>
+<div class="sticky-bar"><a href="tel:+491624877304">Anrufen</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Kreihnsd%C3%B6rper+Caf%C3%A9-St%C3%BCbchen+Kinogang+1+23936+Grevesm%C3%BChlen" target="_blank" rel="noopener">Route</a><a href="mailto:cafe_stuebchen@web.de">E-Mail</a></div>
+<script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));</script>
+</body></html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<!-- outstanding-v4 -->
+<html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurant Akropolis Hann. Münden — Ein Stück Griechenland an der Werra</title><meta name="description" content="Griechisches Restaurant Akropolis in Hann. Münden: Gyros, Souvlaki, frischer Fisch, Biergarten. 4,8 Sterne aus 409 Google-Bewertungen. Wilhelmshäuser Str. 45, 34346 Hann. Münden.">
+<style>
+:root{--bg:#f4f1e6;--ink:#12212e;--primary:#14507a;--accent:#b8860b;--muted:#54626e;--card:#fff;--radius:18px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:76px}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.12}h1{font-size:clamp(2.2rem,6vw,4rem)}h2{font-size:clamp(1.7rem,4.5vw,2.7rem);margin-bottom:.6rem}
+h1 em,h2 em{font-style:italic;color:var(--accent)}.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.72rem;font-weight:700;color:var(--accent);margin-bottom:.7rem}
+.demo-note{background:var(--ink);color:#fff;text-align:center;font-size:.8rem;padding:.45rem 1rem}
+nav{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid rgba(0,0,0,.08)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 20px;max-width:1140px;margin:0 auto}
+.logo{font-family:Georgia,serif;font-size:1.2rem;font-weight:800;text-decoration:none;color:var(--ink)}.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:1.2rem;font-size:.92rem}.nav-links a{text-decoration:none;font-weight:600;color:var(--ink)}
+@media(max-width:720px){.nav-links{display:none}}
+.btn{display:inline-block;padding:.8rem 1.5rem;border-radius:999px;text-decoration:none;font-weight:700;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.btn-primary{background:var(--primary);color:#fff}.btn-accent{background:var(--accent);color:#fff}.btn-ghost{border:2px solid var(--ink);color:var(--ink)}
+.hero{padding:3.2rem 0 2.6rem}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.lead{font-size:1.12rem;color:var(--muted);margin:1rem 0 1.5rem;max-width:34rem}.hero-ctas{display:flex;gap:.8rem;flex-wrap:wrap}
+.rating-badge{display:inline-flex;gap:.5rem;background:#fff;border-radius:999px;padding:.45rem 1rem;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.08);margin-bottom:1.1rem}
+.stars{color:#e8a13a;letter-spacing:.1em}
+.hero-art{position:relative;border-radius:26px;min-height:340px;background:linear-gradient(135deg,#0e3a5c,#14507a 55%,#2e7fa8);display:flex;align-items:center;justify-content:center;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.18);color:#fff;text-align:center;padding:2rem}
+.hero-art .big{font-size:6rem}.hero-art p{font-family:Georgia,serif;font-style:italic;font-size:1.3rem}
+.sticker{position:absolute;right:18px;bottom:18px;background:var(--accent);color:#fff;font-weight:800;border-radius:14px;padding:.7rem 1rem;transform:rotate(-3deg);box-shadow:0 12px 26px rgba(0,0,0,.25);text-align:center;line-height:1.25}
+.sticker small{display:block;font-weight:600;font-size:.72rem}
+.marquee{overflow:hidden;background:var(--primary);color:#fff;padding:.65rem 0;font-weight:700;letter-spacing:.06em;white-space:nowrap}
+.marquee div{display:inline-block;animation:scroll 26s linear infinite}@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+section{padding:3.4rem 0}.features{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+@media(max-width:860px){.features{grid-template-columns:repeat(2,1fr)}}
+.feature,.card,.path,.step,.benefit{background:var(--card);border-radius:var(--radius);padding:1.4rem;box-shadow:0 8px 24px rgba(0,0,0,.06);transition:transform .25s}
+.feature:hover,.card:hover,.benefit:hover{transform:translateY(-5px)}
+.num{font-family:Georgia,serif;font-size:2rem;font-weight:800;color:var(--accent)}
+.feature p,.card p,.benefit p,.step p,.path p{color:var(--muted);font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;margin-top:1.6rem}
+@media(max-width:920px){.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){.grid{grid-template-columns:1fr}}
+.card-art{height:110px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:3rem;background:linear-gradient(135deg,#dcebf5,#f3e5c3);margin-bottom:1rem}
+.tag{display:inline-block;background:var(--bg);color:var(--accent);font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:.25rem .7rem;border-radius:999px;margin-bottom:.6rem}
+.price{font-weight:800;color:var(--primary);margin-top:.8rem}
+.dark-band{background:var(--primary);color:#fff;border-radius:28px;padding:2.6rem}.dark-band p{color:rgba(255,255,255,.88);max-width:44rem}.dark-band .btn{margin-top:1.3rem}
+.two-path{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem;margin-top:1.6rem}@media(max-width:720px){.two-path{grid-template-columns:1fr}}
+.path.alt{background:var(--ink);color:#fff}.path.alt p{color:rgba(255,255,255,.82)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;margin-top:1.6rem}@media(max-width:800px){.steps{grid-template-columns:1fr}}
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;margin-top:1.6rem}@media(max-width:920px){.benefits{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){.benefits{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.06)}
+td{padding:.8rem 1.2rem;border-bottom:1px solid rgba(0,0,0,.06)}td:last-child{text-align:right;font-weight:700}
+details{background:#fff;border-radius:14px;padding:1rem 1.2rem;margin-bottom:.7rem;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+summary{font-weight:700;cursor:pointer}details p{color:var(--muted);margin-top:.5rem}
+footer{background:var(--ink);color:#fff;padding:2.6rem 0 2rem}footer a{color:#fff}footer p{color:rgba(255,255,255,.75);font-size:.92rem}
+.sticky-bar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);display:flex}
+.sticky-bar a{flex:1;text-align:center;color:#fff;text-decoration:none;font-weight:700;padding:1rem .5rem;font-size:.95rem}
+.sticky-bar a+a{border-left:1px solid rgba(255,255,255,.18)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.reveal.in{opacity:1;transform:none}
+.photo-note{border:2px dashed rgba(0,0,0,.2);border-radius:var(--radius);padding:2rem;text-align:center;color:var(--muted);background:rgba(255,255,255,.5)}
+</style></head><body>
+<div class="demo-note">Demo-Entwurf — nicht die offizielle Website</div>
+<nav><div class="nav-in"><a class="logo" href="#top">Akropolis <span>Hann. Münden</span></a><div class="nav-links"><a href="#angebot">Angebot</a><a href="#zeiten">Öffnungszeiten</a><a href="#kontakt">Kontakt</a><a href="#ihre-website">Ihre Website</a></div><a class="btn btn-primary" href="tel:+4955419992580">Anrufen</a></div></nav>
+<header class="hero" id="top"><div class="wrap hero-grid"><div>
+<div class="rating-badge"><span class="stars">★★★★★</span> 4,8 · 409 Google-Bewertungen</div>
+<p class="eyebrow">Griechisches Restaurant · Hann. Münden</p><h1>Ein Stück <em>Griechenland</em> in Hann. Münden</h1><p class="lead">Gyros vom Drehspieß, Souvlaki, frischer Fisch und griechische Weine — dazu ein Biergarten für lange Abende. Familie Leka heißt Sie in der Wilhelmshäuser Straße willkommen.</p>
+<div class="hero-ctas"><a class="btn btn-primary" href="tel:+4955419992580">Tisch reservieren</a><a class="btn btn-ghost" href="#angebot">Angebot ansehen</a></div>
+<p style="margin-top:1rem;color:var(--muted)">Wilhelmshäuser Str. 45, 34346 Hann. Münden · 05541 9992580</p></div>
+<div class="hero-art"><div><div class="big">🏛️</div><p>„Ein Stück Griechenland in Hann. Münden“</p></div><div class="sticker">4,8 ★<small>409 Google-Bewertungen</small></div></div>
+</div></header>
+<div class="marquee"><div>Gyros &nbsp;✦&nbsp; Souvlaki &nbsp;✦&nbsp; Frischer Fisch &nbsp;✦&nbsp; Vegetarische Gerichte &nbsp;✦&nbsp; Griechische Weine &nbsp;✦&nbsp; Biergarten &nbsp;✦&nbsp; Familienfeiern &nbsp;✦&nbsp; Zum Mitnehmen &nbsp;✦&nbsp; Gyros &nbsp;✦&nbsp; Souvlaki &nbsp;✦&nbsp; Frischer Fisch &nbsp;✦&nbsp; Vegetarische Gerichte &nbsp;✦&nbsp; Griechische Weine &nbsp;✦&nbsp; Biergarten &nbsp;✦&nbsp; Familienfeiern &nbsp;✦&nbsp; Zum Mitnehmen &nbsp;✦&nbsp; </div></div>
+<section><div class="wrap"><p class="eyebrow">Warum Gäste wiederkommen</p><h2>Griechische Küche, <em>familiengeführt</em></h2><div class="features" style="margin-top:1.6rem"><div class="feature reveal"><div class="num">01</div><h3>Vom Grill</h3><p>Gyros und Souvlaki — die Klassiker, für die Gäste aus der ganzen Region kommen.</p></div><div class="feature reveal"><div class="num">02</div><h3>Frischer Fisch</h3><p>Regelmäßig frischer Fisch auf der Karte, dazu griechische Weine.</p></div><div class="feature reveal"><div class="num">03</div><h3>Für jeden etwas</h3><p>Auch vegetarische Gerichte gehören fest zum Angebot.</p></div><div class="feature reveal"><div class="num">04</div><h3>Biergarten &amp; Feiern</h3><p>Draußen sitzen im Biergarten oder Familienfeiern im Haus — sprechen Sie uns an.</p></div></div></div></section>
+<section id="angebot" style="padding-top:0"><div class="wrap"><p class="eyebrow">Aus unserer Küche</p><h2>Klassiker, die <em>Gäste lieben</em></h2><p style="color:var(--muted);max-width:44rem">Eine Auswahl aus dem, wofür das Akropolis bekannt ist. Die vollständige Speisekarte mit Preisen ergänzen wir gemeinsam.</p><div class="grid"><article class="card reveal"><div class="card-art">🥙</div><span class="tag">Klassiker</span><h3>Gyros</h3><p>Der griechische Klassiker vom Drehspieß — auch zum Mitnehmen.</p><div class="price">[Preis]</div></article><article class="card reveal"><div class="card-art">🍢</div><span class="tag">Grill</span><h3>Souvlaki &amp; Steak</h3><p>Gegrillte Spieße und Steaks nach griechischer Art.</p><div class="price">[Preis]</div></article><article class="card reveal"><div class="card-art">🐟</div><span class="tag">Frisch</span><h3>Frischer Fisch</h3><p>Fangfrisch zubereitet — fragen Sie nach dem Tagesangebot.</p><div class="price">[Preis]</div></article><article class="card reveal"><div class="card-art">🥗</div><span class="tag">Vegetarisch</span><h3>Vegetarische Gerichte</h3><p>Fleischlose griechische Spezialitäten, nicht nur als Beilage.</p><div class="price">[Preis]</div></article><article class="card reveal"><div class="card-art">🍷</div><span class="tag">Weine</span><h3>Griechische Weine</h3><p>Ausgewählte Weine aus Griechenland zum Essen oder einfach so.</p><div class="price">[Preis]</div></article><article class="card reveal"><div class="card-art">🍺</div><span class="tag">Biergarten</span><h3>Biergarten &amp; Feiern</h3><p>Platz für laue Abende und Familienfeiern — [Details ergänzen].</p><div class="price">[Preis]</div></article></div>
+<p style="margin-top:1rem;color:var(--muted)">[Speisekarte/Preise werden mit den echten Angaben des Hauses ergänzt.]</p></div></section>
+<div class="wrap"><div class="dark-band reveal"><p class="eyebrow" style="color:#fff">Familienfeiern</p><h2>Feiern wie in <em>Griechenland</em></h2><p>Geburtstag, Taufe oder Firmenfeier: Im Akropolis wird gemeinsam gegessen, getrunken und gelacht. Rufen Sie an und wir besprechen Ihren Anlass persönlich.</p><a class="btn btn-accent" href="tel:+4955419992580">05541 9992580</a></div></div>
+<section><div class="wrap"><p class="eyebrow">Zwei Wege zu uns</p><h2>Reservieren oder <em>mitnehmen</em></h2><div class="two-path">
+<div class="path reveal"><h3>Tisch reservieren</h3><p>Am einfachsten per Telefon — besonders am Wochenende empfehlen wir zu reservieren.</p><p style="margin-top:1rem"><a class="btn btn-primary" href="tel:+4955419992580">Anrufen</a></p></div>
+<div class="path alt reveal"><h3>Zum Mitnehmen bestellen</h3><p>Ihre Lieblingsgerichte auch für zu Hause: kurz anrufen oder per E-Mail anfragen.</p><p style="margin-top:1rem"><a class="btn btn-accent" href="mailto:genileka52@gmail.com">E-Mail schreiben</a></p></div></div></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="photo-note">[Foto-Platzhalter — hier kommen Ihre echten Fotos hin: Gastraum, Biergarten, Gyros vom Spieß, Familie Leka]</div></div></section>
+<section id="zeiten" style="padding-top:0"><div class="wrap"><p class="eyebrow">Öffnungszeiten &amp; Anfahrt</p><h2>Wann wir <em>für Sie da sind</em></h2>
+<div class="two-path"><div><table><tr><td>Montag</td><td>17:00–22:00</td></tr><tr><td>Dienstag</td><td>Ruhetag</td></tr><tr><td>Mittwoch – Donnerstag</td><td>17:00–22:00</td></tr><tr><td>Freitag</td><td>11:30–14:30 · 17:00–23:00</td></tr><tr><td>Samstag – Sonntag</td><td>11:30–14:30 · 17:00–22:00</td></tr></table><p style="color:var(--muted);margin-top:.8rem">[Öffnungszeiten vor Veröffentlichung final bestätigen — Angaben aus öffentlichen Verzeichnissen.]</p></div>
+<div class="path reveal"><h3>So finden Sie uns</h3><p>Wilhelmshäuser Str. 45, 34346 Hann. Münden</p><p style="margin-top:.6rem">Telefon: <a href="tel:+4955419992580">05541 9992580</a><br>E-Mail: <a href="mailto:genileka52@gmail.com">genileka52@gmail.com</a></p>
+<p style="margin-top:1rem"><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurant+Akropolis+Wilhelmsh%C3%A4user+Str.+45+34346+Hann.+M%C3%BCnden" target="_blank" rel="noopener">Route planen</a></p></div></div></div></section>
+<section style="padding-top:0"><div class="wrap"><p class="eyebrow">In drei Schritten</p><h2>So einfach ist Ihr <em>Abend bei uns</em></h2><div class="steps">
+<div class="step reveal"><div class="num">1</div><h3>Anrufen</h3><p>Tisch reservieren oder Essen zum Mitnehmen bestellen: 05541 9992580.</p></div>
+<div class="step reveal"><div class="num">2</div><h3>Ankommen &amp; genießen</h3><p>Wilhelmshäuser Str. 45 in Hann. Münden — im Gastraum oder im Biergarten.</p></div>
+<div class="step reveal"><div class="num">3</div><h3>Wiederkommen</h3><p>4,8 Sterne aus 409 Google-Bewertungen sprechen für sich.</p></div></div></div></section>
+<section id="kontakt" style="padding-top:0"><div class="wrap"><p class="eyebrow">Kontakt &amp; Fragen</p><h2>Häufige <em>Fragen</em></h2><details><summary>Kann ich einen Tisch reservieren?</summary><p>Ja, am besten telefonisch unter 05541 9992580.</p></details><details><summary>Gibt es Essen zum Mitnehmen?</summary><p>Ja, viele Gerichte gibt es auch zum Mitnehmen — einfach vorher anrufen.</p></details><details><summary>Kann ich bei Ihnen feiern?</summary><p>Familienfeiern sind bei uns möglich. [Kapazität und Menüs ergänzen.]</p></details><details><summary>Wann ist Ruhetag?</summary><p>Dienstags bleibt die Küche kalt. [Final bestätigen.]</p></details>
+<p style="margin-top:1.2rem"><a class="btn btn-primary" href="mailto:genileka52@gmail.com?subject=Anfrage">Anfrage per E-Mail</a> <a class="btn btn-ghost" href="tel:+4955419992580">05541 9992580</a></p></div></section>
+<section id="ihre-website" style="background:#fff"><div class="wrap"><p class="eyebrow">Für den Inhaber</p><h2>Eine Website, die für das Restaurant Akropolis <em>arbeitet</em></h2>
+<p style="color:var(--muted);max-width:46rem">Dieser Entwurf zeigt, wie Ihre eigene Website aussehen könnte — mit Ihrer echten Bewertung (4,8 · 409 Google-Bewertungen), Ihren Zeiten und einem direkten Draht zu Ihren Gästen, statt nur über Portale und Social Media gefunden zu werden.</p>
+<div class="benefits"><div class="benefit reveal"><h3>Gefunden werden, wo gesucht wird</h3><p>Wer in der Umgebung nach Ihrem Angebot sucht, findet Sie direkt — mit Zeiten, Adresse und Bewertung, nicht erst über Umwege.</p></div><div class="benefit reveal"><h3>Ihre Bewertung arbeitet für Sie</h3><p>Ihre starke Google-Bewertung steht groß auf der Seite und überzeugt neue Gäste, bevor sie überhaupt anrufen.</p></div><div class="benefit reveal"><h3>Reservierungen ohne Portal</h3><p>Anfragen kommen direkt per Telefon und E-Mail bei Ihnen an — ohne Provision an Liefer- und Buchungsportale.</p></div><div class="benefit reveal"><h3>Immer aktuell, in Ihrer Hand</h3><p>Öffnungszeiten, Speisekarte und Aktionen lassen sich jederzeit ändern — kein Warten auf Portale oder Social-Media-Posts.</p></div><div class="benefit reveal"><h3>Vertrauen auf den ersten Blick</h3><p>Echte Fotos, Ihre Geschichte und klare Kontaktwege machen aus Suchenden Stammgäste.</p></div><div class="benefit reveal"><h3>Auf dem Handy perfekt</h3><p>Die Seite ist fürs Smartphone gebaut — dort, wo die meisten Gäste nach einem Lokal in der Nähe suchen.</p></div></div></div></section>
+<footer><div class="wrap"><p style="font-family:Georgia,serif;font-size:1.3rem;color:#fff">Restaurant Akropolis Hann. Münden</p>
+<p>Wilhelmshäuser Str. 45, 34346 Hann. Münden · 05541 9992580 · genileka52@gmail.com</p>
+<p style="margin-top:1.2rem">Demo-Entwurf — nicht die offizielle Website. Entwurf erstellt von Iyanu David Digital Revenue System · <a href="https://iyanudavidstandardteckhome.github.io/Revenue-System/">Portfolio ansehen</a></p></div></footer>
+<div class="sticky-bar"><a href="tel:+4955419992580">Anrufen</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Restaurant+Akropolis+Wilhelmsh%C3%A4user+Str.+45+34346+Hann.+M%C3%BCnden" target="_blank" rel="noopener">Route</a><a href="mailto:genileka52@gmail.com">E-Mail</a></div>
+<script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));</script>
+</body></html>

@@ -1,133 +1,180 @@
 <!DOCTYPE html>
+<!-- premium-lively-v2 -->
 <html lang="de">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bistro am Vitusbad — Balkan-Grill &amp; Café in Mönchengladbach</title>
-<meta name="description" content="Bistro am Vitusbad, Breitenbachstraße 52, 41065 Mönchengladbach. Balkan-Grill, mediterrane Küche und Café direkt am Vitusbad.">
+<title>Bistro am Vitusbad · Mönchengladbach — Demo-Entwurf</title>
+<meta name="description" content="Bistro am Vitusbad in Mönchengladbach — Demo-Entwurf, nicht die offizielle Website. 4,9 Sterne, 257 Bewertungen auf Google.">
 <style>
-:root{--blue:#0b4f6c;--deep:#07374d;--amber:#f2a541;--char:#1d2321;--cream:#fdf6ec;--mut:#5a6a66}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Verdana,Geneva,sans-serif;color:var(--char);background:var(--cream);line-height:1.6}
-.demo{background:var(--char);color:#fff;text-align:center;padding:.55rem 1rem;font-size:.85rem;letter-spacing:.02em}
-.demo strong{color:var(--amber)}
-header{background:linear-gradient(160deg,var(--deep),var(--blue) 60%,#12779e);color:#fff;padding:3.2rem 1.2rem 2.4rem;text-align:center;position:relative;overflow:hidden}
-header svg{position:absolute;left:0;right:0;bottom:-6px;width:100%;height:56px;opacity:.35}
-.eyebrow{text-transform:uppercase;letter-spacing:.28em;font-size:.75rem;color:var(--amber);font-weight:bold}
-h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(2.1rem,7vw,3.6rem);line-height:1.12;margin:.6rem 0}
-.sub{max-width:620px;margin:0 auto 1.2rem;color:#dceef5}
-.proof{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:.35rem 1rem;font-weight:bold;margin-bottom:1.4rem}
-.proof .star{color:var(--amber)}
-.btn{display:inline-block;background:var(--amber);color:var(--char);font-weight:bold;text-decoration:none;padding:.9rem 1.8rem;border-radius:999px;font-size:1.05rem}
-.btn.alt{background:transparent;color:#fff;border:2px solid #fff;margin-left:.5rem}
-main{max-width:920px;margin:0 auto;padding:2.2rem 1.2rem 3rem}
-section{margin-bottom:2.6rem}
-h2{font-family:Georgia,serif;color:var(--blue);font-size:1.7rem;margin-bottom:.7rem}
-h2::after{content:"";display:block;width:64px;height:4px;background:var(--amber);border-radius:2px;margin-top:.35rem}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:1rem}
-.card{background:#fff;border-radius:14px;padding:1.3rem;box-shadow:0 3px 14px rgba(7,55,77,.10)}
-.card h3{color:var(--deep);margin-bottom:.4rem;font-size:1.08rem}
-.card .ico{font-size:1.6rem;color:var(--amber)}
-ul.tick{list-style:none;margin-top:.6rem}
-ul.tick li{padding:.28rem 0 .28rem 1.6rem;position:relative}
-ul.tick li::before{content:"✓";position:absolute;left:0;color:var(--blue);font-weight:bold}
-.ph{border:2px dashed #c9b48a;background:#fffaf0;border-radius:12px;padding:1.1rem 1.3rem;color:var(--mut);margin-top:1rem}
-.visit{background:var(--deep);color:#eaf4f8;border-radius:16px;padding:1.8rem}
-.visit h2{color:#fff}
-.visit a{color:var(--amber);font-weight:bold;text-decoration:none}
-.hours{width:100%;border-collapse:collapse;margin-top:.8rem}
-.hours td{padding:.32rem 0;border-bottom:1px solid rgba(255,255,255,.16)}
-.hours td:last-child{text-align:right}
-.callbar{position:sticky;bottom:0;background:#fff;border-top:1px solid #e5dcc8;padding:.7rem 1rem;text-align:center}
-.callbar a{color:var(--blue);font-weight:bold;text-decoration:none;font-size:1.05rem}
-footer{background:var(--char);color:#cfd8d4;text-align:center;padding:1.8rem 1.2rem;font-size:.9rem}
-footer .demo2{color:var(--amber);font-weight:bold;margin-bottom:.5rem}
+:root{--bg:#071c2c;--bg2:#0b324d;--ink:#eef7fb;--mut:#b9d4e2;--acc:#c97e06;--acc2:#2db3ec;--card:#0d2f45;--line:rgba(238,247,251,.2);--display:'Arial Narrow','Helvetica Neue Condensed',Arial,sans-serif;--body:'Helvetica Neue',Arial,sans-serif}
+
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden}
+a{color:inherit}.demo-bar{background:#111;color:#fff;text-align:center;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:.55rem 1rem;position:relative;z-index:60}
+nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem clamp(1rem,4vw,3rem);background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .brand{font-family:var(--display);font-weight:800;font-size:clamp(1rem,2.6vw,1.35rem);line-height:1.15;text-decoration:none}
+nav .links{display:none;gap:1.6rem;font-size:.92rem}nav .links a{text-decoration:none;opacity:.85}nav .links a:hover{opacity:1;color:var(--acc2)}
+@media(min-width:820px){nav .links{display:flex}}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;padding:.72rem 1.35rem;border-radius:999px;border:2px solid var(--acc);transition:.25s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.35)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}.btn.ghost:hover{border-color:var(--acc2)}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:clamp(3rem,8vw,6rem) clamp(1.2rem,6vw,5rem);position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(900px 520px at 85% 8%,color-mix(in srgb,var(--acc) 42%,transparent),transparent 62%),radial-gradient(760px 480px at 8% 92%,color-mix(in srgb,var(--acc2) 36%,transparent),transparent 60%),linear-gradient(150deg,var(--bg),var(--bg2) 58%,var(--bg));background-size:180% 180%;animation:heroShift 14s ease-in-out infinite alternate}
+@keyframes heroShift{from{background-position:0% 0%}to{background-position:100% 100%}}
+.hero.center{text-align:center;align-items:center}.hero.center .cta{justify-content:center}
+.blob{position:absolute;border-radius:50%;opacity:.5;z-index:-1;animation:floaty 9s ease-in-out infinite alternate}
+.b1{width:340px;height:340px;right:-90px;top:-70px;background:radial-gradient(circle at 32% 32%,var(--acc2),transparent 68%)}
+.b2{width:240px;height:240px;left:-70px;bottom:6%;background:radial-gradient(circle at 35% 35%,var(--acc),transparent 68%);animation-delay:-3s}
+.b3{width:120px;height:120px;left:56%;top:14%;border:2px solid var(--acc2);background:transparent;animation-delay:-5s}
+@keyframes floaty{from{transform:translateY(-16px) rotate(0)}to{transform:translateY(26px) rotate(14deg)}}
+.kicker{letter-spacing:.32em;text-transform:uppercase;font-size:.78rem;color:var(--acc2);font-weight:700;animation:rise .9s .1s both}
+h1{font-family:var(--display);font-size:clamp(3rem,11vw,7.6rem);line-height:.98;font-weight:900;margin:1rem 0;animation:rise .9s .22s both}
+h1 em{font-style:normal;color:var(--acc2)}
+.hero .sub{max-width:620px;font-size:clamp(1.02rem,2.4vw,1.28rem);color:var(--mut);animation:rise .9s .38s both}
+.hero.center .sub{margin-inline:auto}
+@keyframes rise{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem;animation:rise .9s .52s both}
+.badge{display:inline-flex;align-items:center;gap:.55rem;margin-top:1.4rem;padding:.5rem 1rem;border:1px solid var(--line);border-radius:999px;font-size:.92rem;font-weight:600;background:color-mix(in srgb,var(--card) 72%,transparent);animation:rise .9s .64s both;width:fit-content}
+.hero.center .badge{margin-inline:auto}
+.badge .dot{width:10px;height:10px;border-radius:50%;background:#999;flex:none}
+.badge.open .dot{background:#2ecc71;box-shadow:0 0 0 0 rgba(46,204,113,.6);animation:pulse 1.8s infinite}
+.badge.closed .dot{background:#e74c3c}@keyframes pulse{70%{box-shadow:0 0 0 11px rgba(46,204,113,0)}100%{box-shadow:0 0 0 0 rgba(46,204,113,0)}}
+.motif{position:absolute;right:clamp(-40px,4vw,70px);top:16%;width:clamp(190px,30vw,360px);color:var(--acc);opacity:.5;z-index:-1;animation:spinSlow 46s linear infinite}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+.motif.waves{width:110%;right:-5%;top:auto;bottom:4%;color:var(--acc2);animation:waveMove 7s ease-in-out infinite alternate}
+@keyframes waveMove{from{transform:translateX(-18px)}to{transform:translateX(18px)}}
+.vertical{position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);writing-mode:vertical-rl;letter-spacing:.5em;font-size:.78rem;color:var(--mut);opacity:.8}
+.pattern,.tibeb{position:absolute;inset:auto 0 0 0;height:54px;opacity:.85;z-index:-1}
+.pattern{background:repeating-linear-gradient(45deg,var(--acc2) 0 14px,transparent 14px 28px,var(--acc) 28px 42px,transparent 42px 56px);-webkit-mask:linear-gradient(transparent,#000 45%);mask:linear-gradient(transparent,#000 45%)}
+.tibeb{background:repeating-linear-gradient(90deg,var(--acc) 0 26px,var(--acc2) 26px 52px,#b3231b 52px 78px,var(--ink) 78px 88px);-webkit-mask:linear-gradient(transparent,#000 40%);mask:linear-gradient(transparent,#000 40%)}
+.diamond{color:var(--acc2);letter-spacing:1.2em;margin-top:1.2rem;animation:rise .9s .7s both}
+.marquee{overflow:hidden;background:var(--acc);color:#fff;padding:.85rem 0;transform:rotate(-1.1deg) scale(1.03);box-shadow:0 14px 34px rgba(0,0,0,.3);position:relative;z-index:5}
+.marquee .track{display:flex;width:max-content;animation:scroll 26s linear infinite;font-family:var(--display);font-weight:800;letter-spacing:.14em;white-space:nowrap}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:clamp(3.6rem,9vw,6.5rem) clamp(1.2rem,6vw,5rem);max-width:1240px;margin:auto}
+.sec-kicker{letter-spacing:.3em;text-transform:uppercase;font-size:.74rem;color:var(--acc2);font-weight:700}
+h2{font-family:var(--display);font-size:clamp(2rem,5.6vw,3.6rem);line-height:1.06;margin:.6rem 0 1rem}
+.lead{color:var(--mut);max-width:680px;font-size:1.06rem}
+.grid{display:grid;gap:1.2rem;margin-top:2.4rem}@media(min-width:820px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{background:linear-gradient(165deg,var(--card),color-mix(in srgb,var(--card) 72%,var(--bg)));border:1px solid var(--line);border-radius:22px;padding:1.9rem;transition:transform .35s,box-shadow .35s,border-color .35s;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:linear-gradient(90deg,var(--acc),var(--acc2));transform:scaleX(0);transform-origin:left;transition:.4s}
+.card:hover{transform:translateY(-9px);box-shadow:0 24px 48px rgba(0,0,0,.38),0 0 34px color-mix(in srgb,var(--acc2) 34%,transparent);border-color:var(--acc2)}
+.card:hover::before{transform:scaleX(1)}
+.card .num{font-family:var(--display);font-size:2.6rem;font-weight:900;color:var(--acc2);line-height:1}
+.card h3{font-family:var(--display);font-size:1.42rem;margin:.7rem 0 .3rem;line-height:1.2}
+.card .tag{color:var(--acc2);font-weight:700;font-size:.9rem}
+.card p{color:var(--mut);margin-top:.65rem}
+.reviews{text-align:center;background:radial-gradient(700px 380px at 50% 0%,color-mix(in srgb,var(--acc2) 24%,transparent),transparent 65%)}
+.stars{font-size:clamp(2.2rem,7vw,4rem);letter-spacing:.16em;color:var(--acc2);text-shadow:0 6px 26px color-mix(in srgb,var(--acc2) 55%,transparent)}
+.big-rating{font-family:var(--display);font-size:clamp(4.4rem,14vw,8.5rem);font-weight:900;line-height:1}
+.big-count{font-size:clamp(1.05rem,3vw,1.4rem);color:var(--mut)}.big-count b{color:var(--ink);font-size:1.35em}
+.story{display:grid;gap:2rem;align-items:center}@media(min-width:900px){.story{grid-template-columns:1.05fr .95fr}}
+.story p{color:var(--mut);font-size:1.08rem;margin-bottom:1rem}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.chip{border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.9rem;background:color-mix(in srgb,var(--card) 70%,transparent);transition:.25s}
+.chip:hover{border-color:var(--acc2);transform:translateY(-2px)}
+.story-art{min-height:340px;border-radius:26px;border:1px solid var(--line);display:grid;place-items:center;text-align:center;padding:2rem;background:radial-gradient(420px 300px at 78% 12%,color-mix(in srgb,var(--acc) 46%,transparent),transparent 62%),radial-gradient(380px 280px at 12% 92%,color-mix(in srgb,var(--acc2) 40%,transparent),transparent 60%),linear-gradient(150deg,var(--bg2),var(--card));font-family:var(--display);font-size:clamp(1.6rem,4vw,2.4rem);font-weight:800;line-height:1.25}
+.story-art small{display:block;font-family:var(--body);font-size:.85rem;font-weight:500;color:var(--mut);margin-top:.8rem;letter-spacing:.14em;text-transform:uppercase}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2.4rem}@media(min-width:820px){.gallery{grid-template-columns:repeat(3,1fr)}}
+.tile{aspect-ratio:4/3;border-radius:18px;border:1.5px dashed var(--line);display:grid;place-items:center;text-align:center;padding:1rem;color:var(--mut);font-weight:600;transition:.3s;background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--card) 88%,transparent) 0 18px,color-mix(in srgb,var(--bg2) 88%,transparent) 18px 36px)}
+.tile:hover{transform:scale(1.025) rotate(-.5deg);border-color:var(--acc2);color:var(--ink)}
+.tile span{font-size:1.7rem;display:block;margin-bottom:.4rem;color:var(--acc2)}
+.visit{display:grid;gap:1.2rem}@media(min-width:900px){.visit{grid-template-columns:1fr 1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:2rem}
+.panel h3{font-family:var(--display);font-size:1.5rem;margin-bottom:1rem}
+.hours{list-style:none}.hours li{display:flex;justify-content:space-between;gap:1rem;padding:.72rem 0;border-bottom:1px solid var(--line)}
+.hours li:last-child{border-bottom:0}.hours b{text-align:right}
+.addr{font-size:1.12rem;margin-bottom:.5rem}.phone-big{font-family:var(--display);font-size:clamp(1.4rem,4.5vw,2rem);font-weight:900;text-decoration:none;display:block;margin:.6rem 0 1.3rem}
+.phone-big:hover{color:var(--acc2)}
+footer{border-top:1px solid var(--line);padding:2.6rem clamp(1.2rem,6vw,5rem) 7.5rem;text-align:center;color:var(--mut);font-size:.92rem}
+footer .fname{font-family:var(--display);font-size:1.5rem;font-weight:800;color:var(--ink);margin-bottom:.5rem}
+.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:grid;grid-template-columns:1fr 1fr;gap:.6rem;padding:.65rem .8rem calc(.65rem + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--line)}
+.mobile-bar a{text-align:center;text-decoration:none;font-weight:800;padding:.85rem;border-radius:14px}
+.mobile-bar .call{background:var(--acc);color:#fff}.mobile-bar .route{border:1.5px solid var(--acc2);color:var(--ink)}
+@media(min-width:820px){.mobile-bar{display:none}footer{padding-bottom:2.6rem}}
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
 </style>
 </head>
 <body>
-<div class="demo"><strong>Demo-Entwurf</strong> — nicht die offizielle Website des Bistro am Vitusbad.</div>
-
-<header>
-  <p class="eyebrow">Balkan-Grill · Café · Mönchengladbach</p>
-  <h1>Bistro am Vitusbad</h1>
-  <p class="sub">Grillgerichte vom Balkan, mediterrane Küche und ein Café mit
-  professionellem Barista — direkt am Vitusbad, mit eigenem Bereich für
-  Badegäste und beheizter Terrasse.</p>
-  <p class="proof"><span class="star">★</span> 4,9 · 257 Google-Bewertungen</p><br>
-  <a class="btn" href="tel:+4921615621032">📞 02161 5621032 anrufen</a>
-  <a class="btn alt" href="#besuch">Anfahrt &amp; Zeiten</a>
-  <svg viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,32 Q150,4 300,32 T600,32 T900,32 T1200,32 L1200,60 L0,60 Z" fill="#fdf6ec"/></svg>
+<div class="demo-bar">Demo-Entwurf — nicht die offizielle Website</div>
+<nav>
+<a class="brand" href="#top">Bistro am Vitusbad</a>
+<div class="links"><a href="#highlights">Highlights</a><a href="#bewertungen">Bewertungen</a><a href="#geschichte">Über uns</a><a href="#galerie">Galerie</a><a href="#besuch">Besuch</a></div>
+<a class="btn" href="tel:+4921615621032">☎ +49 2161 5621032</a>
+</nav>
+<header class="hero left" id="top">
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<svg class="motif waves" viewBox="0 0 600 180" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90 Q75 30 150 90 T300 90 T450 90 T600 90" fill="none" stroke="currentColor" stroke-width="10"/><path d="M0 130 Q75 75 150 130 T300 130 T450 130 T600 130" fill="none" stroke="currentColor" stroke-width="7" opacity=".6"/></svg>
+<p class="kicker">Balkan-Grill · Mediterran · Café · Mönchengladbach</p>
+<h1>Grill.<br><em>Café.</em><br>Vitusbad.</h1>
+<p class="sub">Balkan-Grill und mediterranes Bistro/Café direkt am Vitusbad in Mönchengladbach — 2024 renoviert wiedereröffnet, mit eigenem Bereich für Badegäste.</p>
+<div class="cta"><a class="btn" href="tel:+4921615621032">☎ Jetzt anrufen</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Bistro+am+Vitusbad+Breitenbachstra%C3%9Fe+52%2C+41065+M%C3%B6nchengladbach" target="_blank" rel="noopener">Route planen →</a></div>
+<div class="badge" id="openBadge"><span class="dot"></span>Öffnungszeiten werden geladen …</div>
 </header>
-
+<div class="marquee" aria-hidden="true"><div class="track"><span>BALKAN-GRILL ✦ BARISTA-CAFÉ ✦ BUFFET ✦ TERRASSE ✦ CATERING ✦ MÖNCHENGLADBACH ✦ BALKAN-GRILL ✦ BARISTA-CAFÉ ✦ BUFFET ✦ TERRASSE ✦ CATERING ✦ MÖNCHENGLADBACH ✦ BALKAN-GRILL ✦ BARISTA-CAFÉ ✦ BUFFET ✦ TERRASSE ✦ CATERING ✦ MÖNCHENGLADBACH ✦ BALKAN-GRILL ✦ BARISTA-CAFÉ ✦ BUFFET ✦ TERRASSE ✦ CATERING ✦ MÖNCHENGLADBACH ✦ </span><span>BALKAN-GRILL ✦ BARISTA-CAFÉ ✦ BUFFET ✦ TERRASSE ✦ CATERING ✦ MÖNCHENGLADBACH ✦ BALKAN-GRILL ✦ BARISTA-CAFÉ ✦ BUFFET ✦ TERRASSE ✦ CATERING ✦ MÖNCHENGLADBACH ✦ BALKAN-GRILL ✦ BARISTA-CAFÉ ✦ BUFFET ✦ TERRASSE ✦ CATERING ✦ MÖNCHENGLADBACH ✦ BALKAN-GRILL ✦ BARISTA-CAFÉ ✦ BUFFET ✦ TERRASSE ✦ CATERING ✦ MÖNCHENGLADBACH ✦ </span></div></div>
 <main>
-<section>
-  <h2>Direkt am Vitusbad</h2>
-  <p>Unser Bistro liegt direkt am Vitusbad in der Breitenbachstraße —
-  nach dem Schwimmen zum Essen bleiben oder einfach so einkehren.
-  Für Badegäste gibt es einen eigenen Bereich, dazu Außenplätze und
-  eine beheizte Terrasse. 2024 wurde das Bistro renoviert und neu eröffnet.</p>
-  <ul class="tick">
-    <li>Eigener Bereich für Vitusbad-Gäste</li>
-    <li>Außenbereich &amp; beheizte Terrasse</li>
-    <li>Kinderecke, kostenloses WLAN, Hunde erlaubt</li>
-    <li>Barrierefrei zugänglich</li>
-  </ul>
-  <div class="ph">[Fotos: Außenbereich, Terrasse und Innenraum folgen]</div>
+<section id="highlights">
+<p class="sec-kicker reveal">Highlights</p><h2 class="reveal">Wofür Gäste kommen.</h2>
+<p class="lead reveal">Nur bestätigte Angaben — alles Weitere ist ehrlich als Platzhalter markiert und wird mit dem Haus abgestimmt: [Speisekarte / Preise].</p>
+<div class="grid"><article class="card reveal"><div class="num">01</div><h3>Balkan-Grill & Mediterran</h3><div class="tag">Bistro am Vitusbad</div><p>Grill- und mediterrane Küche direkt am Bad — die genaue Karte folgt als [Speisekarte / Preise].</p></article><article class="card reveal"><div class="num">02</div><h3>Café mit Siebträger & Barista</h3><div class="tag">Kaffee, wie er sein soll</div><p>Café-Betrieb mit Portafilter/Barista, dazu Buffet und Speisen zum Mitnehmen.</p></article><article class="card reveal"><div class="num">03</div><h3>Terrasse, Feiern & Lieferung</h3><div class="tag">Für jeden Anlass</div><p>Außenplätze mit beheizter Terrasse, Kinderecke, Catering, Lieferung sowie private Feiern und Hochzeiten.</p></article></div>
 </section>
-
-<section>
-  <h2>Unsere Küche</h2>
-  <div class="cards">
-    <div class="card"><p class="ico">🔥</p><h3>Balkan-Grill</h3>
-      <p>Der Schwerpunkt unserer Karte: Grillgerichte nach Balkan-Art,
-      frisch und herzhaft.</p></div>
-    <div class="card"><p class="ico">🫒</p><h3>Mediterran</h3>
-      <p>Mediterrane Küche für alle, die es leichter mögen — auch zum
-      Mitnehmen oder als Lieferung.</p></div>
-    <div class="card"><p class="ico">☕</p><h3>Café &amp; Barista</h3>
-      <p>Siebträgermaschine und professioneller Barista: Kaffee wie im
-      Café, nicht wie aus dem Automaten.</p></div>
-  </div>
-  <div class="ph">[Speisekarte/Preise: aktuelle Karte wird hier eingefügt]</div>
+<section class="reviews" id="bewertungen">
+<p class="sec-kicker reveal">Google-Bewertungen</p>
+<div class="stars reveal" aria-label="4,9 von 5 Sternen">★★★★★</div>
+<div class="big-rating reveal"><span id="ratingNum">0,0</span></div>
+<p class="big-count reveal">aus <b id="countNum">0</b> Bewertungen auf Google</p>
+<p class="lead reveal" style="margin:1rem auto 0">Verifizierte Google-Bewertung: 4,9 ★ · 257 Bewertungen auf Google. Keine erfundenen Zitate — die Zahl spricht für sich.</p>
 </section>
-
-<section>
-  <h2>Feiern &amp; Catering</h2>
-  <p>Ob Familienfeier, Hochzeitsempfang oder Firmenessen: Wir richten
-  private Veranstaltungen aus, bieten Buffet und Catering — und auf
-  Wunsch liefern wir auch zu Ihnen.</p>
-  <ul class="tick">
-    <li>Buffet &amp; Catering</li>
-    <li>Private Feiern und Hochzeitsempfänge</li>
-    <li>Essen zum Mitnehmen &amp; Lieferung</li>
-  </ul>
-  <p style="margin-top:1rem"><a class="btn" href="tel:+4921615621032">Feier anfragen: 02161 5621032</a></p>
+<section id="geschichte"><div class="story">
+<div class="reveal"><p class="sec-kicker">Über uns</p><h2>2024 neu eröffnet — direkt am Wasser.</h2><p>Das Bistro am Vitusbad in der Breitenbachstraße 52 in Mönchengladbach wurde 2024 renoviert wiedereröffnet und wird von Tomas Mladen geführt. Neben dem Bistro gibt es einen separaten Bereich für Badegäste. Dazu kommen kostenfreies WLAN, Hunde willkommen, barrierefreier Zugang und Kartenzahlung.</p><div class="chips"><span class="chip">Eigener Badegäste-Bereich</span><span class="chip">Beheizte Terrasse</span><span class="chip">Kinderecke</span><span class="chip">Catering & Lieferung</span><span class="chip">Zum Mitnehmen</span><span class="chip">Kostenfreies WLAN</span><span class="chip">Hunde willkommen</span><span class="chip">Barrierefrei</span><span class="chip">Kartenzahlung</span></div></div>
+<div class="story-art reveal"><div>Bistro am Vitusbad<small>Mönchengladbach · [Foto: Ambiente folgt]</small></div></div>
+</div></section>
+<section id="galerie">
+<p class="sec-kicker reveal">Galerie</p><h2 class="reveal">Einblicke folgen.</h2>
+<p class="lead reveal">[Fotos] — diese Flächen werden mit echten Fotos des Hauses gefüllt. Keine Stockfotos, keine falschen Bilder.</p>
+<div class="gallery"><div class="tile reveal"><div><span>▣</span>[Foto: Grillteller]</div></div><div class="tile reveal"><div><span>▣</span>[Foto: Barista-Kaffee]</div></div><div class="tile reveal"><div><span>▣</span>[Foto: Buffet]</div></div><div class="tile reveal"><div><span>▣</span>[Foto: Beheizte Terrasse]</div></div><div class="tile reveal"><div><span>▣</span>[Foto: Kinderecke]</div></div><div class="tile reveal"><div><span>▣</span>[Foto: Vitusbad-Außenbereich]</div></div></div>
 </section>
-
-<section class="visit" id="besuch">
-  <h2>Besuch &amp; Kontakt</h2>
-  <p><strong>Bistro am Vitusbad</strong><br>
-  Breitenbachstraße 52<br>41065 Mönchengladbach</p>
-  <p style="margin-top:.8rem">Telefon: <a href="tel:+4921615621032">+49 2161 5621032</a><br>
-  E-Mail: <a href="mailto:bistroamvitusbad@gmail.com">bistroamvitusbad@gmail.com</a></p>
-  <table class="hours">
-    <tr><td>Montag</td><td>10:00–22:00</td></tr>
-    <tr><td>Dienstag</td><td>[bitte bestätigen]</td></tr>
-    <tr><td>Mittwoch &amp; Donnerstag</td><td>10:00–22:00</td></tr>
-    <tr><td>Freitag &amp; Samstag</td><td>10:00–23:00</td></tr>
-    <tr><td>Sonntag</td><td>10:00–22:00</td></tr>
-  </table>
-  <p style="margin-top:.8rem">Kartenzahlung: AMEX, Mastercard, VISA,
-  Debitkarte und kontaktlos.</p>
+<section id="besuch">
+<p class="sec-kicker reveal">Besuch</p><h2 class="reveal">Hier finden Sie uns.</h2>
+<div class="visit" style="margin-top:2.2rem">
+<div class="panel reveal"><h3>Öffnungszeiten</h3><ul class="hours"><li><span>Montag, Mittwoch, Donnerstag</span><b>10:00 – 22:00 Uhr</b></li><li><span>Freitag & Samstag</span><b>10:00 – 23:00 Uhr</b></li><li><span>Sonntag</span><b>10:00 – 22:00 Uhr</b></li><li><span>Dienstag</span><b>[bitte bestätigen]</b></li></ul></div>
+<div class="panel reveal"><h3>Adresse &amp; Kontakt</h3>
+<p class="addr"><b>Bistro am Vitusbad</b><br>Breitenbachstraße 52, 41065 Mönchengladbach</p>
+<a class="phone-big" href="tel:+4921615621032">+49 2161 5621032</a>
+<div class="cta" style="margin-top:.4rem"><a class="btn" href="tel:+4921615621032">☎ Anrufen</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Bistro+am+Vitusbad+Breitenbachstra%C3%9Fe+52%2C+41065+M%C3%B6nchengladbach" target="_blank" rel="noopener">Route in Google Maps →</a></div>
+</div></div>
 </section>
 </main>
-
-<div class="callbar"><a href="tel:+4921615621032">📞 Jetzt anrufen: 02161 5621032</a></div>
-
 <footer>
-  <p class="demo2">Demo-Entwurf — nicht die offizielle Website.</p>
-  <p>Bistro am Vitusbad · Breitenbachstraße 52 · 41065 Mönchengladbach</p>
-  <p>[Impressum] · [Datenschutz]</p>
+<div class="fname">Bistro am Vitusbad</div>
+<p>Breitenbachstraße 52, 41065 Mönchengladbach · <a href="tel:+4921615621032">+49 2161 5621032</a></p>
+<p style="margin-top:.7rem">Demo-Entwurf — nicht die offizielle Website · [Impressum] · [Datenschutz] · © <span id="year"></span></p>
 </footer>
+<div class="mobile-bar"><a class="call" href="tel:+4921615621032">☎ Anrufen</a><a class="route" href="https://www.google.com/maps/search/?api=1&query=Bistro+am+Vitusbad+Breitenbachstra%C3%9Fe+52%2C+41065+M%C3%B6nchengladbach" target="_blank" rel="noopener">Route →</a></div>
+<script>
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.14});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+function countUp(el,target,dec,dur){var t0=performance.now();function step(t){var p=Math.min(1,(t-t0)/dur),ease=1-Math.pow(1-p,3),v=target*ease;el.textContent=dec?v.toFixed(1).replace('.',','):Math.round(v).toLocaleString('de-DE');if(p<1)requestAnimationFrame(step)}requestAnimationFrame(step)}
+var rio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){countUp(document.getElementById('ratingNum'),4.9,true,1500);countUp(document.getElementById('countNum'),257,false,1700);rio.disconnect()}})},{threshold:.3});
+rio.observe(document.getElementById('bewertungen'));
+
+(function(){var sched={"0": [[10, 22]], "1": [[10, 22]], "2": "confirm", "3": [[10, 22]], "4": [[10, 22]], "5": [[10, 23]], "6": [[10, 23]]};var el=document.getElementById('openBadge');if(!el)return;
+var now=new Date(),day=now.getDay(),mins=now.getHours()*60+now.getMinutes();
+function fmt(m){return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0')}
+var today=sched[String(day)];
+if(today==='confirm'){el.className='badge';el.innerHTML='<span class="dot"></span>Öffnungszeiten heute: [bitte bestätigen] — bitte anrufen';return}
+var slots=today||[];
+for(var i=0;i<slots.length;i++){if(mins>=slots[i][0]*60&&mins<slots[i][1]*60){el.className='badge open';el.innerHTML='<span class="dot"></span>Jetzt geöffnet · bis '+fmt(slots[i][1]*60)+' Uhr';return}}
+var names=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'];
+for(var k=0;k<8;k++){var d=(day+k)%7,v=sched[String(d)];if(v==='confirm')continue;var ss=v||[];
+ for(var j=0;j<ss.length;j++){var open=ss[j][0]*60;if(k>0||mins<open){var when=k===0?'heute':(k===1?'morgen':names[d]);
+  el.className='badge closed';el.innerHTML='<span class="dot"></span>Gerade geschlossen · öffnet '+when+' um '+fmt(open)+' Uhr';return}}}
+el.className='badge closed';el.innerHTML='<span class="dot"></span>Gerade geschlossen';})();
+
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
 </body>
 </html>

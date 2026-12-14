@@ -1,99 +1,198 @@
 <!DOCTYPE html>
+<!-- premium-lively-v2 -->
 <html lang="de">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SprottenHannes Fisch&amp;so — Wismar</title>
-<meta name="description" content="Frische nordische Küstenküche in Wismar: Fischbrötchen, Backfisch, Burger, Waffeln und Eis. Stockholmer Straße 24.">
+<title>SprottenHannes Fisch&so – Wismar | Demo-Entwurf</title>
+<meta name="description" content="SprottenHannes Fisch&so in Wismar: Nordische Küstenküche · Inhaber Hannes Behning">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;background:#f4ead8;color:#12303c;line-height:1.6}
-.demo{background:#0b2a3a;color:#ffe9b8;text-align:center;padding:.55rem 1rem;font-family:Verdana,sans-serif;font-size:.78rem;letter-spacing:.02em}
-header{background:linear-gradient(160deg,#0b2a3a 0%,#14586e 70%,#1d7a8c 100%);color:#fdf6e3;padding:3.2rem 1.2rem 2.4rem;text-align:center}
-header svg{width:92px;height:auto;margin-bottom:.6rem}
-h1{font-size:2.6rem;letter-spacing:.01em}
-h1 span{color:#ffb26b}
-.tag{font-style:italic;font-size:1.15rem;color:#cfe8ec;margin:.4rem 0 1.2rem}
-.rating{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:.35rem 1.1rem;font-family:Verdana,sans-serif;font-size:.85rem}
-.call{display:inline-block;margin-top:1.3rem;background:#e4572e;color:#fff;text-decoration:none;font-family:Verdana,sans-serif;font-weight:bold;padding:.85rem 1.9rem;border-radius:999px;font-size:1rem}
-.call:hover{background:#c9451f}
-main{max-width:880px;margin:0 auto;padding:2.2rem 1.2rem 3rem}
-section{margin-bottom:2.4rem}
-h2{font-size:1.55rem;color:#14586e;border-bottom:3px solid #ffb26b;padding-bottom:.3rem;margin-bottom:1rem}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
-.card{background:#fffdf6;border:1px solid #e3d3ae;border-radius:14px;padding:1.1rem 1.2rem;box-shadow:0 2px 8px rgba(18,48,60,.08)}
-.card h3{color:#e4572e;margin-bottom:.35rem;font-size:1.08rem}
-.card p{font-size:.95rem}
-table{width:100%;border-collapse:collapse;background:#fffdf6;border-radius:12px;overflow:hidden}
-td{padding:.55rem 1rem;border-bottom:1px solid #eee0c2}
-td:last-child{text-align:right;font-weight:bold}
-ul{list-style:none}
-ul li{padding:.25rem 0 .25rem 1.4rem;position:relative}
-ul li:before{content:"~";position:absolute;left:0;color:#1d7a8c;font-weight:bold}
-.ph{background:#fff3d6;border:1.5px dashed #d9a441;border-radius:12px;padding:1rem 1.2rem;font-family:Verdana,sans-serif;font-size:.88rem;color:#6b5312}
-footer{background:#0b2a3a;color:#cfe8ec;text-align:center;padding:2rem 1.2rem 5.5rem;font-size:.92rem}
-footer a{color:#ffb26b}
-.sticky{position:fixed;left:0;right:0;bottom:0;background:#e4572e;text-align:center;padding:.9rem;display:none}
-.sticky a{color:#fff;text-decoration:none;font-family:Verdana,sans-serif;font-weight:bold;font-size:1.05rem}
-@media(max-width:640px){h1{font-size:2rem}.sticky{display:block}}
+:root{--bg:#07232e;--ink:#f4fbfa;--muted:#bcd8d6;--a:#0e7c86;--b:#ffb59e;--c:#f6d8a8;--card:#0b303d;--line:rgba(140,220,215,.22);--rad:26px}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.65;overflow-x:hidden;padding-bottom:74px}
+::selection{background:var(--b);color:#1a1208}
+a{color:inherit}
+.demo-bar{position:relative;z-index:60;background:var(--b);color:#221606;text-align:center;font-size:.8rem;font-weight:700;letter-spacing:.04em;padding:.45rem 1rem}
+nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem clamp(1rem,5vw,3rem);background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .brand{font-family:Georgia,'Iowan Old Style','Times New Roman',serif;font-size:clamp(1.05rem,3.4vw,1.45rem);font-weight:800;letter-spacing:.02em;text-decoration:none}
+nav .links{display:none;gap:1.6rem;font-size:.92rem}
+nav .links a{text-decoration:none;opacity:.85;transition:.25s}nav .links a:hover{opacity:1;color:var(--b)}
+@media(min-width:820px){nav .links{display:flex}}
+.call-btn{display:inline-flex;align-items:center;gap:.45rem;background:linear-gradient(135deg,var(--a),var(--c));color:#fff;text-decoration:none;font-weight:800;padding:.62rem 1.15rem;border-radius:999px;box-shadow:0 10px 26px -8px var(--a);transition:.25s;white-space:nowrap}
+.call-btn:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 16px 34px -8px var(--a)}
+.hero{position:relative;min-height:calc(100svh - 110px);display:flex;align-items:center;overflow:hidden;padding:clamp(3rem,9vw,6.5rem) clamp(1.2rem,6vw,4.5rem);
+background:radial-gradient(900px 520px at 85% -10%,color-mix(in srgb,var(--a) 55%,transparent),transparent 60%),radial-gradient(760px 480px at -10% 110%,color-mix(in srgb,var(--c) 50%,transparent),transparent 60%),radial-gradient(520px 340px at 55% 55%,color-mix(in srgb,var(--b) 26%,transparent),transparent 65%),linear-gradient(160deg,var(--bg),color-mix(in srgb,var(--bg) 55%,var(--a)))}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(color-mix(in srgb,var(--b) 30%,transparent) 1.4px,transparent 1.5px);background-size:34px 34px;opacity:.35;mask-image:linear-gradient(180deg,#000,transparent 82%)}
+.orb{position:absolute;border-radius:50%;filter:blur(2px);opacity:.55;animation:float 9s ease-in-out infinite}
+.orb1{width:190px;height:190px;right:6%;top:12%;background:radial-gradient(circle at 32% 30%,var(--b),transparent 68%)}
+.orb2{width:120px;height:120px;right:22%;bottom:14%;background:radial-gradient(circle at 32% 30%,var(--a),transparent 68%);animation-delay:-3s}
+.orb3{width:76px;height:76px;left:5%;top:20%;background:radial-gradient(circle at 32% 30%,var(--c),transparent 68%);animation-delay:-6s}
+@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-26px) rotate(8deg)}}
+.motif{position:absolute;color:var(--b);width:min(340px,58vw);right:-30px;bottom:-24px;opacity:.28;animation:float 11s ease-in-out infinite;pointer-events:none}
+.hero-inner{position:relative;z-index:2;max-width:880px;width:100%}
+.hero.center .hero-inner{margin:0 auto;text-align:center}
+.hero.center .cta-row,.hero.center .badge-row{justify-content:center}
+.eyebrow{display:inline-block;text-transform:uppercase;letter-spacing:.22em;font-size:.74rem;font-weight:800;color:var(--b);border:1px solid var(--line);padding:.42rem .95rem;border-radius:999px;background:color-mix(in srgb,var(--bg) 55%,transparent);animation:rise .8s .05s both}
+h1{font-family:Georgia,'Iowan Old Style','Times New Roman',serif;font-size:clamp(2.7rem,9.5vw,5.6rem);line-height:1.02;letter-spacing:-.01em;margin:1.3rem 0 1.1rem;animation:rise .9s .15s both;text-wrap:balance}
+h1 em{font-style:normal;background:linear-gradient(92deg,var(--b),var(--a));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:clamp(1.05rem,2.6vw,1.32rem);color:var(--muted);max-width:640px;animation:rise .9s .3s both}
+.hero.center p.lead{margin-inline:auto}
+@keyframes rise{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+.badge-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem;animation:rise .9s .42s both}
+.pill{display:inline-flex;align-items:center;gap:.5rem;padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--card) 78%,transparent);font-weight:700;font-size:.92rem}
+.dot{width:10px;height:10px;border-radius:50%;background:#37d67a;box-shadow:0 0 0 0 rgba(55,214,122,.6);animation:pulse 1.8s infinite}
+.dot.closed{background:#e05545;box-shadow:none;animation:none}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(55,214,122,0)}100%{box-shadow:0 0 0 0 rgba(55,214,122,0)}}
+.cta-row{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2rem;animation:rise .9s .55s both}
+.btn{display:inline-flex;align-items:center;gap:.5rem;text-decoration:none;font-weight:800;padding:.95rem 1.7rem;border-radius:999px;transition:.28s;font-size:1rem}
+.btn.primary{background:linear-gradient(135deg,var(--a),var(--c));color:#fff;box-shadow:0 16px 36px -10px var(--a)}
+.btn.ghost{border:1.5px solid var(--line);background:color-mix(in srgb,var(--card) 65%,transparent)}
+.btn:hover{transform:translateY(-3px) scale(1.02)}
+.scroll-hint{position:absolute;left:50%;bottom:1.1rem;transform:translateX(-50%);font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);animation:bob 2.2s ease-in-out infinite;z-index:2}
+@keyframes bob{50%{transform:translate(-50%,7px)}}
+.marquee{overflow:hidden;background:linear-gradient(90deg,var(--a),var(--c));color:#fff;padding:.85rem 0;transform:rotate(-.6deg) scale(1.02)}
+.marquee-track{display:flex;gap:2.6rem;width:max-content;animation:scroll 26s linear infinite;font-family:Georgia,'Iowan Old Style','Times New Roman',serif;font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:.95rem;white-space:nowrap}
+.marquee:hover .marquee-track{animation-play-state:paused}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:clamp(3.6rem,9vw,6rem) clamp(1.2rem,6vw,4.5rem);max-width:1240px;margin:0 auto}
+.kicker{text-transform:uppercase;letter-spacing:.24em;font-size:.74rem;font-weight:800;color:var(--b)}
+h2{font-family:Georgia,'Iowan Old Style','Times New Roman',serif;font-size:clamp(2rem,5.6vw,3.2rem);line-height:1.08;margin:.6rem 0 1rem;text-wrap:balance}
+.sub{color:var(--muted);max-width:680px;font-size:1.05rem}
+.grid{display:grid;gap:1.2rem;margin-top:2.4rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{position:relative;background:linear-gradient(165deg,color-mix(in srgb,var(--card) 88%,var(--b) 6%),var(--card));border:1px solid var(--line);border-radius:var(--rad);padding:1.9rem 1.6rem;transition:transform .35s cubic-bezier(.2,.8,.3,1.4),box-shadow .35s;overflow:hidden}
+.card::after{content:"";position:absolute;inset:auto -30% -55% -30%;height:70%;background:radial-gradient(closest-side,color-mix(in srgb,var(--a) 42%,transparent),transparent);opacity:0;transition:.4s}
+.card:hover{transform:translateY(-9px) rotate(-.6deg);box-shadow:0 26px 48px -18px color-mix(in srgb,var(--a) 75%,transparent)}
+.card:hover::after{opacity:1}
+.card .ico{font-size:2.3rem;display:block;margin-bottom:.9rem;transition:.35s}
+.card:hover .ico{transform:scale(1.18) rotate(-7deg)}
+.card h3{font-family:Georgia,'Iowan Old Style','Times New Roman',serif;font-size:1.32rem;margin-bottom:.5rem}
+.card p{color:var(--muted);position:relative;z-index:1}
+.menu-note{margin-top:1.6rem;color:var(--muted);border:1px dashed var(--line);border-radius:16px;padding:1rem 1.3rem}
+.reviews{text-align:center;background:radial-gradient(700px 380px at 50% 0%,color-mix(in srgb,var(--a) 30%,transparent),transparent 65%)}
+.stars{font-size:clamp(2.2rem,7vw,3.6rem);letter-spacing:.14em;color:var(--b);text-shadow:0 8px 30px color-mix(in srgb,var(--b) 55%,transparent);line-height:1.1}
+.big-rating{font-family:Georgia,'Iowan Old Style','Times New Roman',serif;font-size:clamp(4.4rem,15vw,8rem);font-weight:900;line-height:1;background:linear-gradient(92deg,var(--b),var(--a));-webkit-background-clip:text;background-clip:text;color:transparent}
+.review-count{font-size:1.2rem;font-weight:700}
+.review-count .num{font-variant-numeric:tabular-nums}
+.reviews .src{color:var(--muted);margin-top:.4rem}
+.story-wrap{display:grid;gap:2rem;align-items:center}
+@media(min-width:900px){.story-wrap{grid-template-columns:1.15fr .85fr}}
+.story-art{min-height:320px;border-radius:var(--rad);border:1px solid var(--line);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;background:radial-gradient(420px 280px at 80% 10%,color-mix(in srgb,var(--b) 45%,transparent),transparent 60%),radial-gradient(420px 320px at 10% 100%,color-mix(in srgb,var(--a) 50%,transparent),transparent 62%),var(--card)}
+.story-art .motif{position:static;width:190px;opacity:.85}
+.story-art span{position:absolute;bottom:1rem;left:1rem;right:1rem;text-align:center;color:var(--muted);font-size:.88rem;background:color-mix(in srgb,var(--bg) 62%,transparent);padding:.45rem .8rem;border-radius:999px}
+.gallery{display:grid;gap:1rem;margin-top:2.4rem;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.tile{aspect-ratio:4/3;border-radius:calc(var(--rad) * .8);border:1.5px dashed var(--line);display:flex;flex-direction:column;gap:.5rem;align-items:center;justify-content:center;text-align:center;padding:1rem;color:var(--muted);font-size:.9rem;font-weight:600;transition:.3s;background:linear-gradient(150deg,color-mix(in srgb,var(--card) 80%,var(--a) 10%),var(--card))}
+.tile:hover{transform:translateY(-6px) rotate(.7deg);border-color:var(--b);color:var(--ink)}
+.tile b{font-size:1.7rem}
+.info{display:grid;gap:1.2rem;margin-top:2.4rem}
+@media(min-width:900px){.info{grid-template-columns:1fr 1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:2rem 1.8rem}
+.panel h3{font-family:Georgia,'Iowan Old Style','Times New Roman',serif;font-size:1.4rem;margin-bottom:1.1rem}
+.hours-row{display:flex;justify-content:space-between;gap:1rem;padding:.65rem 0;border-bottom:1px solid var(--line)}
+.hours-row:last-of-type{border-bottom:none}
+.panel .note{color:var(--muted);margin-top:1rem;font-size:.95rem}
+.addr{font-size:1.12rem;font-weight:700;line-height:1.55}
+.panel .cta-row{margin-top:1.4rem}
+.reveal{opacity:0;transform:translateY(38px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.3,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}
+footer{border-top:1px solid var(--line);padding:2.6rem clamp(1.2rem,6vw,4.5rem) 3rem;text-align:center;color:var(--muted)}
+footer .fname{font-family:Georgia,'Iowan Old Style','Times New Roman',serif;font-size:1.5rem;color:var(--ink);font-weight:800}
+footer a{text-decoration:none}footer a:hover{color:var(--b)}
+.legal{margin-top:1rem;font-size:.88rem;display:flex;gap:1.4rem;justify-content:center;flex-wrap:wrap}
+.bottom-bar{position:fixed;left:0;right:0;bottom:0;z-index:55;display:grid;grid-template-columns:1fr 1fr;gap:.6rem;padding:.6rem .8rem calc(.6rem + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--line)}
+.bottom-bar a{text-align:center;text-decoration:none;font-weight:800;padding:.85rem;border-radius:999px;transition:.25s}
+.bottom-bar a:first-child{background:linear-gradient(135deg,var(--a),var(--c));color:#fff}
+.bottom-bar a:last-child{border:1.5px solid var(--line);background:var(--card)}
+.bottom-bar a:active{transform:scale(.97)}
+@media(min-width:900px){.bottom-bar{display:none}body{padding-bottom:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div class="demo">Dies ist ein unverbindlicher Website-Entwurf (Demo) — noch keine offizielle Website.</div>
-<header>
-<svg viewBox="0 0 120 60" aria-hidden="true"><path d="M8 30 Q40 4 78 14 L104 2 Q100 18 104 30 Q100 42 104 58 L78 46 Q40 56 8 30 Z" fill="#ffb26b"/><circle cx="34" cy="26" r="4" fill="#0b2a3a"/><path d="M52 16 Q60 30 52 44" stroke="#0b2a3a" stroke-width="3" fill="none"/></svg>
-<h1>Sprotten<span>Hannes</span> Fisch&amp;so</h1>
-<p class="tag">„Locker bleiben, lecker essen, wiederkommen.“</p>
-<div class="rating">★ 4,9 Sterne bei über 975 Google-Bewertungen</div><br>
-<a class="call" href="tel:+4938412464558">Anrufen: 03841 2464558</a>
-</header>
-<main>
-<section>
-<h2>Frische Küstenküche in Wismar</h2>
-<p>Bei SprottenHannes gibt es frische, nordische Küstenküche mit eigenen Ideen und Kreationen — und hausgemachten Saucen. Ob Fischbrötchen auf die Hand, ein Burger mit Pulled Lachs oder Waffeln und Eis am Nachmittag: Hier wird locker und lecker gegessen, mit Meerblick-Feeling direkt an der Stockholmer Straße.</p>
-</section>
-<section>
-<h2>Das gibt es bei uns</h2>
-<div class="cards">
-<div class="card"><h3>Fisch &amp; Fischbrötchen</h3><p>Frische Fischbrötchen, Backfisch und regionale Spezialitäten — der Klassiker an der Ostsee, hier mit eigener Note.</p></div>
-<div class="card"><h3>Burger, Wraps &amp; Salate</h3><p>Vom Pulled-Lachs-Burger bis zu frischen Salaten und Suppen — auch vegetarische Optionen stehen auf der Karte.</p></div>
-<div class="card"><h3>Waffeln, Eis &amp; Kaffee</h3><p>Für den süßen Abschluss: Waffeln, Eis und Frozen Yogurt, dazu Kaffee, Tee und Erfrischungen.</p></div>
-<div class="card"><h3>Getränke &amp; mehr</h3><p>Bier, Wein und Cocktails runden den Besuch ab — Frühstück, Mittag- und Abendessen, alles an einem Ort.</p></div>
+<div class="demo-bar">Demo-Entwurf — nicht die offizielle Website</div>
+<nav><a class="brand" href="#">SprottenHannes Fisch&amp;so</a>
+<div class="links"><a href="#karte">Highlights</a><a href="#bewertungen">Bewertungen</a><a href="#ueber-uns">Über uns</a><a href="#galerie">Galerie</a><a href="#kontakt">Kontakt</a></div>
+<a class="call-btn" href="tel:+4938412464558">📞 Anrufen</a></nav>
+
+<header class="hero left">
+<div class="orb orb1"></div><div class="orb orb2"></div><div class="orb orb3"></div>
+<svg class="motif" viewBox="0 0 300 120" aria-hidden="true"><path d="M0 70 Q40 30 75 70 T150 70 T225 70 T300 70 V120 H0Z" fill="currentColor" opacity=".55"/><path d="M0 90 Q40 55 75 90 T150 90 T225 90 T300 90 V120 H0Z" fill="currentColor" opacity=".8"/><circle cx="238" cy="30" r="16" fill="currentColor" opacity=".9"/></svg>
+<div class="hero-inner">
+<span class="eyebrow">SprottenHannes Fisch&amp;so · Wismar</span>
+<h1>Locker bleiben.<br><em>Lecker essen.</em><br>Wiederkommen.</h1>
+<p class="lead">Frische nordische Küstenküche in Wismar — mit hausgemachten Saucen und Produkten aus der Region.</p>
+<div class="badge-row"><span class="pill" id="open-badge"><span class="dot"></span><span class="badge-text">Öffnungszeiten prüfen …</span></span><span class="pill">⭐ 4,9 · über 975 Bewertungen</span></div>
+<div class="cta-row"><a class="btn primary" href="tel:+4938412464558">📞 Jetzt anrufen</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=SprottenHannes+Fisch%26so%2C+Stockholmer+Stra%C3%9Fe+24%2C+23966+Wismar" target="_blank" rel="noopener">🧭 Route</a></div>
 </div>
-</section>
-<section>
-<h2>Speisekarte</h2>
-<div class="ph">[Platzhalter: Hier kommt Ihre vollständige Speisekarte mit Preisen hin — füllen wir gemeinsam mit Ihren aktuellen Gerichten. Fotos Ihrer Gerichte und Ihres Lokals ergänzen wir ebenfalls hier.]</div>
-</section>
-<section>
-<h2>Öffnungszeiten</h2>
-<table>
-<tr><td>Montag</td><td>Ruhetag</td></tr>
-<tr><td>Dienstag – Sonntag</td><td>12:00 – 20:30 Uhr</td></tr>
-</table>
-<p style="font-size:.9rem;margin-top:.5rem">Zeiten laut öffentlichem Eintrag — saisonale Abweichungen möglich, rufen Sie gern kurz an.</p>
-</section>
-<section>
-<h2>Gut zu wissen</h2>
-<ul>
-<li>Außenbereich und Essen zum Mitnehmen</li>
-<li>Barrierefrei, Haustiere erlaubt</li>
-<li>Zahlung: bar, EC-/Debitkarte, MasterCard, VISA, Maestro, kontaktlos und Apple Pay</li>
-<li>Lokale und regionale Produkte, hausgemachte Saucen</li>
-</ul>
-</section>
-<section>
-<h2>So finden Sie uns</h2>
-<p><strong>SprottenHannes Fisch&amp;so</strong><br>Stockholmer Straße 24<br>23966 Wismar</p>
-<p style="margin-top:.6rem">Telefon: <a href="tel:+4938412464558">03841 2464558</a></p>
-<div class="ph" style="margin-top:1rem">[Platzhalter: Karte / Anfahrt und Parkhinweise]</div>
-</section>
-</main>
+<div class="scroll-hint">Scrollen ↓</div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Fischbrötchen ✦</span><span>Backfisch ✦</span><span>Pulled Lachs Burger ✦</span><span>Hausgemachte Saucen ✦</span><span>Waffeln & Eis ✦</span><span>Frühstück ✦</span><span>Mittag ✦</span><span>Abend ✦</span><span>Fischbrötchen ✦</span><span>Backfisch ✦</span><span>Pulled Lachs Burger ✦</span><span>Hausgemachte Saucen ✦</span><span>Waffeln & Eis ✦</span><span>Frühstück ✦</span><span>Mittag ✦</span><span>Abend ✦</span></div></div>
+
+<section id="ueber-uns"><div class="story-wrap"><div>
+<p class="kicker reveal">Über uns</p><h2 class="reveal">Küstenküche mit Handschrift</h2><p class="sub reveal">Bei SprottenHannes Fisch&amp;so in Wismar kocht Inhaber Hannes Behning frische nordische Küstenküche mit hausgemachten Saucen und lokalen, regionalen Produkten. Das Motto: „Locker bleiben, lecker essen, wiederkommen.“ Barrierefrei, mit Außenbereich, zum Mitnehmen — und Haustiere sind willkommen. Kartenzahlung möglich.</p>
+<div class="cta-row reveal"><a class="btn primary" href="tel:+4938412464558">📞 +49 3841 2464558</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=SprottenHannes+Fisch%26so%2C+Stockholmer+Stra%C3%9Fe+24%2C+23966+Wismar" target="_blank" rel="noopener">🧭 Route planen</a></div></div>
+<div class="story-art reveal d1"><svg class="motif" viewBox="0 0 300 120" aria-hidden="true"><path d="M0 70 Q40 30 75 70 T150 70 T225 70 T300 70 V120 H0Z" fill="currentColor" opacity=".55"/><path d="M0 90 Q40 55 75 90 T150 90 T225 90 T300 90 V120 H0Z" fill="currentColor" opacity=".8"/><circle cx="238" cy="30" r="16" fill="currentColor" opacity=".9"/></svg><span>[Foto: Außenbereich am Wasser]</span></div></div></section>
+<section id="karte"><p class="kicker reveal">Unsere Highlights</p><h2 class="reveal">Das gibt es bei uns</h2>
+<p class="sub reveal">Eine Auswahl unserer Spezialitäten und Klassiker — frisch zubereitet und mit Sorgfalt serviert.</p>
+<div class="grid"><article class="card reveal d0"><span class="ico">🐟</span><h3>Fisch, wie er sein soll</h3><p>Fischbrötchen, Backfisch und Pulled Lachs Burger — frisch und nordisch.</p></article><article class="card reveal d1"><span class="ico">🍔</span><h3>Burger, Wraps & Co.</h3><p>Burger, Wraps, Salat und Suppe — auch vegetarische Optionen.</p></article><article class="card reveal d2"><span class="ico">🧇</span><h3>Süßes zum Schluss</h3><p>Waffeln, Eis und Frozen Yogurt für den süßen Moment.</p></article><article class="card reveal d3"><span class="ico">🍹</span><h3>Getränke</h3><p>Kaffee und Tee, Bier, Wein und Cocktails — für Frühstück, Mittag und Abend.</p></article></div>
+<p class="menu-note reveal">📋 [Speisekarte/Preise — vollständige Speisekarte mit Preisen folgt hier]</p></section>
+<section id="bewertungen" class="reviews"><p class="kicker reveal">Das sagen unsere Gäste</p>
+<div class="stars reveal" aria-label="4,9 von 5 Sternen">★★★★★</div>
+<div class="big-rating reveal">4,9</div>
+<p class="review-count reveal">über <span class="num" data-count="975">0</span> Bewertungen</p>
+<p class="src reveal">Google-Bewertung von SprottenHannes Fisch&amp;so in Wismar — vielen Dank für Ihr Vertrauen!</p></section>
+<section id="galerie"><p class="kicker reveal">Einblicke</p><h2 class="reveal">Galerie</h2>
+<p class="sub reveal">[Fotos — hier erscheinen bald echte Fotos von SprottenHannes Fisch&amp;so]</p>
+<div class="gallery"><div class="tile reveal d0"><b>📷</b>[Foto: Außenbereich am Wasser]</div><div class="tile reveal d1"><b>📷</b>[Foto: Fischbrötchen]</div><div class="tile reveal d2"><b>📷</b>[Foto: Backfisch mit Sauce]</div><div class="tile reveal d3"><b>📷</b>[Foto: Pulled Lachs Burger]</div><div class="tile reveal d0"><b>📷</b>[Foto: Waffeln & Eis]</div><div class="tile reveal d1"><b>📷</b>[Foto: Innenraum]</div></div></section>
+
+<section id="kontakt"><p class="kicker reveal">Besuchen Sie uns</p><h2 class="reveal">Öffnungszeiten &amp; Kontakt</h2>
+<div class="info">
+<div class="panel reveal"><h3>🕐 Öffnungszeiten</h3><div class="hours-row"><span>Dienstag – Sonntag</span><strong>12:00 – 20:30 Uhr</strong></div><div class="hours-row"><span>Montag</span><strong>Ruhetag</strong></div><p class="note">Saisonale Öffnungszeiten können abweichen — bitte rufen Sie kurz an.</p></div>
+<div class="panel reveal d1"><h3>📍 Adresse</h3><p class="addr">SprottenHannes Fisch&amp;so<br>Stockholmer Straße 24, 23966 Wismar</p>
+<p class="note">Telefon: <a href="tel:+4938412464558">+49 3841 2464558</a></p>
+<div class="cta-row"><a class="btn primary" href="tel:+4938412464558">📞 Anrufen</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=SprottenHannes+Fisch%26so%2C+Stockholmer+Stra%C3%9Fe+24%2C+23966+Wismar" target="_blank" rel="noopener">🧭 Route</a></div></div>
+</div></section>
+
 <footer>
-<p>SprottenHannes Fisch&amp;so · Stockholmer Straße 24 · 23966 Wismar · <a href="tel:+4938412464558">03841 2464558</a></p>
-<p style="margin-top:.5rem">[Platzhalter: Impressum / Datenschutz]</p>
-<p style="margin-top:.5rem;font-size:.82rem">Unverbindlicher Website-Entwurf — Angaben aus öffentlichen Einträgen, vor Veröffentlichung gemeinsam zu prüfen.</p>
+<p class="fname">SprottenHannes Fisch&amp;so</p>
+<p>Stockholmer Straße 24, 23966 Wismar · <a href="tel:+4938412464558">+49 3841 2464558</a></p>
+<p style="margin-top:.8rem;font-weight:700">Demo-Entwurf — nicht die offizielle Website</p>
+<div class="legal"><span>[Impressum]</span><span>[Datenschutz]</span><span>[Speisekarte/Preise]</span><span>[Fotos]</span></div>
 </footer>
-<div class="sticky"><a href="tel:+4938412464558">Jetzt anrufen: 03841 2464558</a></div>
+
+<div class="bottom-bar"><a href="tel:+4938412464558">📞 Anrufen</a><a href="https://www.google.com/maps/search/?api=1&query=SprottenHannes+Fisch%26so%2C+Stockholmer+Stra%C3%9Fe+24%2C+23966+Wismar" target="_blank" rel="noopener">🧭 Route</a></div>
+
+<script>
+(function(){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.14});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  // Animated count-up for the verified review count
+  var num=document.querySelector('.review-count .num');
+  if(num){var target=parseInt(num.dataset.count,10),done=false;
+    var cio=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!done){done=true;var t0=null;
+      function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1600,1);num.textContent=Math.round(target*(1-Math.pow(1-p,3))).toLocaleString('de-DE');if(p<1)requestAnimationFrame(step);}
+      requestAnimationFrame(step);cio.disconnect();}},{threshold:.4});
+    cio.observe(num);}
+  
+  // Live open/closed badge from real opening hours (split hours supported)
+  var sched={"0": [[720, 1230]], "1": [], "2": [[720, 1230]], "3": [[720, 1230]], "4": [[720, 1230]], "5": [[720, 1230]], "6": [[720, 1230]]};
+  function fmt(m){var h=Math.floor(m/60),mm=m%60;return (h<10?'0':'')+h+':'+(mm<10?'0':'')+mm;}
+  function updateBadge(){
+    var el=document.getElementById('open-badge');if(!el)return;
+    var now=new Date(),day=now.getDay(),mins=now.getHours()*60+now.getMinutes();
+    var today=sched[day]||[],txt='',open=false;
+    for(var i=0;i<today.length;i++){if(mins>=today[i][0]&&mins<today[i][1]){open=true;txt='Jetzt geöffnet · bis '+fmt(today[i][1])+' Uhr';break;}}
+    if(!open){var next=null;for(var j=0;j<today.length;j++){if(mins<today[j][0]){next=today[j][0];break;}}
+      txt=next!==null?('Öffnet um '+fmt(next)+' Uhr'):'Heute geschlossen';}
+    el.querySelector('.badge-text').textContent=txt;
+    el.querySelector('.dot').classList.toggle('closed',!open);
+  }
+  updateBadge();setInterval(updateBadge,60000);
+
+})();
+</script>
+
 </body>
 </html>

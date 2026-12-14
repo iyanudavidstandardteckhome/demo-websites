@@ -1,154 +1,104 @@
 <!DOCTYPE html>
-<html lang="de">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Caspian — Persisches Restaurant in Braunschweig (Demo-Entwurf)</title>
-<meta name="description" content="Demo-Entwurf: Caspian, persisches Restaurant und Catering in Braunschweig. Familiensache mit Wurzeln in Mazandaran am Kaspischen Meer.">
-<style>
-  :root{
-    --petrol:#0d3b3e; --petrol-deep:#082a2c; --saffron:#e0a32e;
-    --sand:#f6efe3; --sand-dim:#e9dcc3; --ink:#22302e; --muted:#5c6b67;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--sand);line-height:1.6}
-  .demo-bar{background:var(--saffron);color:#3a2a05;text-align:center;
-    font-family:Verdana,Geneva,sans-serif;font-size:.8rem;font-weight:bold;
-    letter-spacing:.04em;padding:.55rem 1rem}
-  header{background:linear-gradient(160deg,var(--petrol) 0%,var(--petrol-deep) 100%);
-    color:var(--sand);text-align:center;padding:3.2rem 1.25rem 2.6rem;position:relative;overflow:hidden}
-  header .stars{position:absolute;inset:0;opacity:.14;pointer-events:none}
-  header .inner{position:relative}
-  .eyebrow{font-family:Verdana,Geneva,sans-serif;font-size:.75rem;letter-spacing:.32em;
-    text-transform:uppercase;color:var(--saffron)}
-  h1{font-size:3rem;font-weight:normal;letter-spacing:.14em;margin:.4rem 0 .2rem}
-  .tagline{font-style:italic;color:var(--sand-dim);font-size:1.1rem}
-  .proof{display:inline-block;margin:1.4rem 0 1.6rem;border:1px solid var(--saffron);
-    border-radius:999px;padding:.35rem 1.1rem;font-family:Verdana,Geneva,sans-serif;font-size:.9rem}
-  .proof b{color:var(--saffron)}
-  .call{display:inline-block;background:var(--saffron);color:#3a2a05;text-decoration:none;
-    font-family:Verdana,Geneva,sans-serif;font-weight:bold;font-size:1.05rem;
-    padding:.85rem 2rem;border-radius:999px}
-  .call:active{transform:scale(.98)}
-  main{max-width:760px;margin:0 auto;padding:2.4rem 1.25rem}
-  section{margin-bottom:2.6rem}
-  h2{font-size:1.55rem;font-weight:normal;color:var(--petrol);text-align:center;margin-bottom:.9rem}
-  h2::after{content:"";display:block;width:64px;height:3px;background:var(--saffron);
-    margin:.55rem auto 0;border-radius:2px}
-  p{margin-bottom:1rem}
-  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-top:1.2rem}
-  .card{background:#fff;border:1px solid var(--sand-dim);border-top:4px solid var(--petrol);
-    border-radius:8px;padding:1.1rem 1.15rem}
-  .card h3{font-size:1.05rem;color:var(--petrol);margin-bottom:.4rem}
-  .card p{font-size:.95rem;color:var(--muted);margin:0}
-  .note{background:#fff;border:1px dashed var(--saffron);border-radius:8px;
-    padding:1rem 1.15rem;font-size:.95rem;color:var(--muted)}
-  .visit{background:var(--petrol);color:var(--sand);border-radius:12px;padding:1.8rem 1.5rem;text-align:center}
-  .visit h2{color:var(--sand)}
-  .visit a{color:var(--saffron)}
-  .visit .call{margin-top:1rem;color:#3a2a05}
-  table.hours{margin:1rem auto;border-collapse:collapse;font-family:Verdana,Geneva,sans-serif;font-size:.92rem}
-  table.hours td{padding:.25rem .9rem;text-align:left}
-  table.hours td:last-child{text-align:right}
-  footer{background:var(--petrol-deep);color:var(--sand-dim);text-align:center;
-    padding:1.6rem 1.25rem;font-size:.85rem;font-family:Verdana,Geneva,sans-serif}
-  footer .demo-note{color:var(--saffron);font-weight:bold;margin-bottom:.6rem}
-</style>
-</head>
-<body>
-
-<div class="demo-bar">DEMO-ENTWURF — dies ist nicht die offizielle Website des Restaurants</div>
-
-<header>
-  <svg class="stars" width="100%" height="100%" aria-hidden="true">
-    <defs>
-      <pattern id="star" width="72" height="72" patternUnits="userSpaceOnUse">
-        <path d="M36 6 L42 30 L66 36 L42 42 L36 66 L30 42 L6 36 L30 30 Z" fill="none" stroke="#e0a32e" stroke-width="1.4"/>
-        <circle cx="36" cy="36" r="4" fill="#e0a32e"/>
-      </pattern>
-    </defs>
-    <rect width="100%" height="100%" fill="url(#star)"/>
-  </svg>
-  <div class="inner">
-    <div class="eyebrow">Persisches Restaurant &amp; Catering · Braunschweig</div>
-    <h1>CASPIAN</h1>
-    <p class="tagline">Persische Küche mit Tradition und Leidenschaft</p>
-    <div class="proof"><b>4,9 ★</b> · 217 Google-Bewertungen</div>
-    <br>
-    <a class="call" href="tel:+4953112882410">☎ Tisch reservieren: 0531 12882410</a>
-  </div>
-</header>
-
-<main>
-  <section>
-    <h2>Familiensache aus Mazandaran</h2>
-    <p>Willkommen im Caspian — Ihrem persischen Restaurant in Braunschweig.
-    Unser Name und unsere Wurzeln stammen aus <strong>Mazandaran</strong> im
-    Norden Irans, direkt am Kaspischen Meer.</p>
-    <p>Caspian ist Familiensache: Wir führen das Restaurant gemeinsam als
-    Familie und bereiten mit viel Leidenschaft traditionelle persische
-    Gerichte zu — mit dem Ziel, unseren Gästen echte persische
-    Gastfreundschaft zu bieten und ihnen die authentische persische Küche
-    näherzubringen.</p>
-    <p class="note">Ausgezeichnet als „Empfohlen von Restaurant Guru 2026“.</p>
-  </section>
-
-  <section>
-    <h2>Aus unserer Küche</h2>
-    <div class="cards">
-      <div class="card">
-        <h3>Grill &amp; Kebab</h3>
-        <p>Klassische persische Grill- und Kebab-Spezialitäten, hausgemacht
-        und traditionell zubereitet.</p>
-      </div>
-      <div class="card">
-        <h3>Halal &amp; glutenfrei</h3>
-        <p>Halal-Optionen und glutenfreie Gerichte gehören fest zu unserer
-        Karte — sprechen Sie uns einfach an.</p>
-      </div>
-      <div class="card">
-        <h3>Vegane Spezialitäten</h3>
-        <p>Unter anderem Adam Polo, Salad Shirazi, Mirza Ghazemi und
-        Torshi Makhloot.</p>
-      </div>
-      <div class="card">
-        <h3>Süßes zum Abschluss</h3>
-        <p>Kuchen, Desserts und Eis — dazu Kaffee, Tee und Erfrischungen.</p>
-      </div>
-    </div>
-    <p class="note" style="margin-top:1.2rem">[Platzhalter: vollständige
-    Speisekarte mit Preisen und Fotos wird hier gemeinsam mit dem
-    Restaurant eingefügt.]</p>
-  </section>
-
-  <section>
-    <h2>Catering &amp; Feiern</h2>
-    <p>Ob private Veranstaltung oder Essen zum Mitnehmen: Wir bieten
-    Catering, einen Außenbereich und Parkplätze direkt am Haus. Für Ihre
-    Feier stellen wir Ihnen gern ein persisches Menü zusammen — rufen Sie
-    uns einfach an.</p>
-    <p style="text-align:center"><a class="call" href="tel:+4953112882410">☎ 0531 12882410</a></p>
-  </section>
-
-  <section class="visit">
-    <h2>Besuchen Sie uns</h2>
-    <p>Salzdahlumer Straße 193A<br>38126 Braunschweig</p>
-    <table class="hours">
-      <tr><td>Montag – Donnerstag</td><td>16:30 – 22:00 Uhr</td></tr>
-      <tr><td>Freitag – Sonntag</td><td>12:00 – 22:00 Uhr</td></tr>
-    </table>
-    <p>Telefon: <a href="tel:+4953112882410">0531 12882410</a><br>
-    E-Mail: <a href="mailto:caspianrestaurantbs@gmail.com">caspianrestaurantbs@gmail.com</a></p>
-    <p style="font-size:.9rem">Kartenzahlung möglich (u.&nbsp;a. Mastercard,
-    VISA, EC, Apple&nbsp;Pay).</p>
-    <a class="call" href="tel:+4953112882410">☎ Jetzt anrufen</a>
-  </section>
-</main>
-
-<footer>
-  <div class="demo-note">Demo-Entwurf — nicht die offizielle Website des Caspian Braunschweig.</div>
-  <div>[Platzhalter: Impressum] · [Platzhalter: Datenschutz] · [Platzhalter: Fotos]</div>
-</footer>
-
-</body>
-</html>
+<!-- premium-lively-v2 -->
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Caspian — Persisches Restaurant & Catering · Braunschweig | Demo-Entwurf</title>
+<meta name="description" content="Caspian, Salzdahlumer Straße 193A, 38126 Braunschweig. Persisches Restaurant & Catering · Braunschweig. Google-Bewertung 4,9 Sterne (217 Bewertungen).">
+<style>:root{--bg:#07272b;--bg2:#0b3a3f;--ink:#f7ecd7;--mut:#cfe0d8;--acc:#e8a317;--acc2:#f2c94c;--card:#0e454b;--line:rgba(232,163,23,.35);--font:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden}
+a{color:inherit}.demo-bar{background:#111;color:#ffd54d;text-align:center;padding:.55rem 1rem;font:700 .82rem/1.4 system-ui;letter-spacing:.04em;position:relative;z-index:60}
+nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.85rem 5vw;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{font-size:1.25rem;font-weight:900;letter-spacing:.02em}.logo span{color:var(--acc);display:block;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;font-family:system-ui}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--acc);color:#fff!important;text-decoration:none;font:800 .95rem system-ui;padding:.8rem 1.5rem;border-radius:999px;box-shadow:0 10px 28px rgba(0,0,0,.25);transition:.25s;border:2px solid var(--acc)}
+.btn:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 18px 36px rgba(0,0,0,.32)}
+.btn.ghost{background:transparent;color:var(--ink)!important}
+.hero{min-height:96svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:5rem 6vw 6rem;position:relative;background:radial-gradient(900px 520px at 15% 10%,color-mix(in srgb,var(--acc) 42%,transparent),transparent 60%),radial-gradient(800px 500px at 88% 85%,color-mix(in srgb,var(--acc2) 38%,transparent),transparent 60%),linear-gradient(160deg,var(--bg),var(--bg2));overflow:hidden}
+.hero .pattern{position:absolute;inset:0;opacity:.55;pointer-events:none}
+.orb{position:absolute;border-radius:50%;filter:blur(2px);opacity:.75;animation:float 7s ease-in-out infinite}
+.orb.a{width:180px;height:180px;left:-40px;top:16%;background:radial-gradient(circle at 35% 35%,var(--acc2),transparent 70%)}
+.orb.b{width:260px;height:260px;right:-70px;bottom:8%;background:radial-gradient(circle at 35% 35%,var(--acc),transparent 70%);animation-delay:-3s}
+.orb.c{width:90px;height:90px;right:18%;top:12%;background:radial-gradient(circle at 35% 35%,var(--acc2),transparent 70%);animation-delay:-1.5s}
+@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-26px) rotate(8deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+.hero>*{position:relative;z-index:2;animation:rise .9s both}.hero>*:nth-child(3){animation-delay:.12s}.hero>*:nth-child(4){animation-delay:.24s}.hero>*:nth-child(5){animation-delay:.36s}.hero>*:nth-child(6){animation-delay:.48s}
+.kicker{font:800 .78rem system-ui;letter-spacing:.32em;text-transform:uppercase;color:var(--acc);border:1px solid var(--line);padding:.5rem 1.1rem;border-radius:999px;margin-bottom:1.4rem}
+.hero h1{font-size:clamp(2.7rem,9vw,6.2rem);line-height:1.02;letter-spacing:-.01em;max-width:14ch}
+.hero h1 em{color:var(--acc);font-style:italic}
+.lead{max-width:58ch;font-size:clamp(1.05rem,2.6vw,1.3rem);color:var(--mut);margin:1.5rem auto 1.2rem}
+.badge{display:inline-flex;gap:.55rem;align-items:center;font:800 .95rem system-ui;background:color-mix(in srgb,var(--card) 85%,transparent);border:1px solid var(--line);padding:.6rem 1.2rem;border-radius:999px;margin:.4rem 0 1.6rem}
+.dot{width:11px;height:11px;border-radius:50%;background:#2ecc71;box-shadow:0 0 0 0 rgba(46,204,113,.6);animation:pulse 1.8s infinite}
+.dot.closed{background:#e74c3c;animation:none}
+@keyframes pulse{70%{box-shadow:0 0 0 12px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.cta-row{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center}
+.stars{color:#f5b301;font-size:1.5rem;letter-spacing:.18em;text-shadow:0 3px 14px rgba(245,179,1,.45)}
+.marquee{background:var(--acc);color:#fff;overflow:hidden;padding:.75rem 0;transform:rotate(-.6deg) scale(1.02);font:900 .95rem system-ui;letter-spacing:.14em;white-space:nowrap}
+.marquee div{display:inline-block;animation:scroll 26s linear infinite}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:5.5rem 6vw;max-width:1180px;margin:auto}
+h2{font-size:clamp(2rem,6vw,3.4rem);line-height:1.1;margin-bottom:1rem}h2 em{color:var(--acc)}
+.sec-kicker{font:800 .75rem system-ui;letter-spacing:.3em;text-transform:uppercase;color:var(--acc);margin-bottom:.8rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem;margin-top:2.2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:1.9rem;transition:.3s;position:relative;overflow:hidden}
+.card:before{content:'';position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,var(--acc),var(--acc2))}
+.card:hover{transform:translateY(-9px);box-shadow:0 24px 48px rgba(0,0,0,.22),0 0 0 1px var(--acc),0 0 34px color-mix(in srgb,var(--acc) 35%,transparent)}
+.card .ico{font-size:2rem;margin-bottom:.7rem}.card h3{font-size:1.28rem;margin-bottom:.5rem}.card p{color:var(--mut)}
+.reviews{text-align:center;background:linear-gradient(150deg,var(--bg2),var(--bg));border:1px solid var(--line);border-radius:34px;padding:3.5rem 2rem}
+.big-num{font-size:clamp(4rem,14vw,7.5rem);font-weight:900;line-height:1;color:var(--acc)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem;margin-top:2rem}
+.tile{aspect-ratio:4/3;border-radius:20px;display:flex;align-items:center;justify-content:center;text-align:center;padding:1rem;font:700 .92rem system-ui;color:var(--mut);border:2px dashed var(--line);background:radial-gradient(circle at 30% 25%,color-mix(in srgb,var(--acc) 30%,transparent),transparent 55%),linear-gradient(145deg,var(--card),var(--bg2));transition:.3s}
+.tile:hover{transform:scale(1.035) rotate(-.6deg)}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:2.5rem;align-items:start}
+.hours{list-style:none}.hours li{display:flex;justify-content:space-between;gap:1rem;padding:.9rem 0;border-bottom:1px solid var(--line);font-family:system-ui}
+.placeholder{background:color-mix(in srgb,var(--acc) 14%,transparent);border:1px dashed var(--acc);border-radius:16px;padding:1.2rem;margin-top:1.4rem;font-family:system-ui}
+footer{background:#111;color:#ddd;text-align:center;padding:3.5rem 6vw 7rem;font-family:system-ui}
+footer a{color:#ffd54d}
+.reveal{opacity:0;transform:translateY(38px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+.bottom-bar{position:fixed;left:0;right:0;bottom:0;z-index:55;display:none;gap:.7rem;padding:.7rem .9rem calc(.7rem + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--line)}
+.bottom-bar a{flex:1;text-align:center;text-decoration:none;font:900 1rem system-ui;padding:1rem;border-radius:16px}
+.bottom-bar .call{background:var(--acc);color:#fff}.bottom-bar .route{border:2px solid var(--acc);color:var(--ink)}
+@media(max-width:760px){.bottom-bar{display:flex}body{padding-bottom:76px}nav .btn{padding:.6rem 1rem;font-size:.85rem}.logo{font-size:1.05rem}section{padding:4rem 6vw}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+.pattern{background-image:radial-gradient(circle at 50% 50%,transparent 18px,var(--line) 19px,transparent 20px),conic-gradient(from 45deg,transparent 0 45deg,rgba(232,163,23,.12) 45deg 90deg,transparent 90deg 135deg,rgba(232,163,23,.12) 135deg 180deg,transparent 180deg);background-size:72px 72px} .arch{border-radius:999px 999px 24px 24px}</style></head><body>
+<div class="demo-bar">⚠️ Demo-Entwurf — nicht die offizielle Website</div>
+<nav><div class="logo">Caspian<span>Persisches Restaurant & Catering · Braunschweig</span></div><a class="btn" href="tel:+4953112882410">📞 +49 531 12882410</a></nav>
+<header class="hero"><div class="pattern"></div><div class="orb a"></div><div class="orb b"></div><div class="orb c"></div>
+<div class="kicker">Persisches Restaurant & Catering · Braunschweig</div><h1>Ein Stück Persien<br><em>mitten in Braunschweig.</em></h1><p class="lead">Caspian ist Familiensache. Traditionelle persische Küche mit Wurzeln in Mazandaran im Norden des Iran — am Kaspischen Meer. Hausgemacht, herzlich, unverwechselbar.</p>
+<div class="stars" aria-label="4,9 von 5 Sternen">★★★★★</div>
+<div class="badge" id="openBadge">Öffnungszeiten werden geladen …</div>
+<div class="cta-row"><a class="btn" href="tel:+4953112882410">📞 Jetzt anrufen</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Caspian%20Salzdahlumer%20Stra%C3%9Fe%20193A%2C%2038126%20Braunschweig" target="_blank" rel="noopener">🧭 Route planen</a></div>
+<p style="margin-top:1.4rem;font-family:system-ui;color:var(--mut)">4,9 ★ bei Google · 217 Bewertungen</p></header>
+<div class="marquee" aria-hidden="true"><div>HALAL-OPTIONEN ✦ KEBAB & GRILL ✦ VEGANE GERICHTE ✦ CATERING ✦ EMPFOHLEN VON RESTAURANT GURU 2026 ✦ HALAL-OPTIONEN ✦ KEBAB & GRILL ✦ VEGANE GERICHTE ✦ CATERING ✦ EMPFOHLEN VON RESTAURANT GURU 2026 ✦ HALAL-OPTIONEN ✦ KEBAB & GRILL ✦ VEGANE GERICHTE ✦ CATERING ✦ EMPFOHLEN VON RESTAURANT GURU 2026 ✦ HALAL-OPTIONEN ✦ KEBAB & GRILL ✦ VEGANE GERICHTE ✦ CATERING ✦ EMPFOHLEN VON RESTAURANT GURU 2026 ✦ HALAL-OPTIONEN ✦ KEBAB & GRILL ✦ VEGANE GERICHTE ✦ CATERING ✦ EMPFOHLEN VON RESTAURANT GURU 2026 ✦ HALAL-OPTIONEN ✦ KEBAB & GRILL ✦ VEGANE GERICHTE ✦ CATERING ✦ EMPFOHLEN VON RESTAURANT GURU 2026 ✦ HALAL-OPTIONEN ✦ KEBAB & GRILL ✦ VEGANE GERICHTE ✦ CATERING ✦ EMPFOHLEN VON RESTAURANT GURU 2026 ✦ HALAL-OPTIONEN ✦ KEBAB & GRILL ✦ VEGANE GERICHTE ✦ CATERING ✦ EMPFOHLEN VON RESTAURANT GURU 2026 ✦ </div></div>
+<section class="reveal"><p class="sec-kicker">Willkommen</p><h2>Familiensache — mit Wurzeln am Kaspischen Meer</h2><p style="max-width:68ch;color:var(--mut);font-size:1.12rem">Unsere Wurzeln liegen in Mazandaran, der grünen Region im Norden des Irans am Kaspischen Meer. Diese Herkunft schmeckt man: in duftenden Kräutern, feinen Gewürzen und Rezepten, die in der Familie weitergegeben werden. Bei Caspian wird hausgemacht gekocht — vom Grill bis zu Kuchen, Dessert und Eis.</p>
+<div class="placeholder">[Fotos] Hier kommen echte Fotos von Caspian hin — Außenansicht, Gastraum und Gerichte.</div></section>
+<section><p class="sec-kicker">Highlights</p><h2>Das erwartet Sie <em>bei uns</em></h2><div class="grid"><article class="card reveal"><div class="ico">✦</div><h3>Kebab, Grill & BBQ</h3><p>Vom Grill auf den Teller — saftig, würzig, traditionell persisch zubereitet.</p></article><article class="card reveal"><div class="ico">✦</div><h3>Vegane Klassiker</h3><p>Adam Polo, Salad Shirazi, Mirza Ghazemi und Torshi Makhloot — pflanzlich und voller Aroma.</p></article><article class="card reveal"><div class="ico">✦</div><h3>Halal & glutenfrei</h3><p>Halal-Optionen und glutenfreie Gerichte — einfach beim Bestellen ansprechen.</p></article><article class="card reveal"><div class="ico">✦</div><h3>Kuchen, Dessert & Eis</h3><p>Süßer Abschluss wie zu Hause: hausgemachte Kuchen, Desserts und Eis.</p></article><article class="card reveal"><div class="ico">✦</div><h3>Catering & private Feiern</h3><p>Vom Familienfest bis zur Firmenfeier — Caspian bringt Persien zu Ihnen.</p></article><article class="card reveal"><div class="ico">✦</div><h3>Draußen sitzen & parken</h3><p>Außensitzplätze, Parkplätze, zum Mitnehmen — und Kartenzahlung inkl. Apple Pay.</p></article></div>
+<div class="placeholder">[Speisekarte/Preise] Die vollständige Speisekarte mit Preisen wird hier ergänzt — rufen Sie uns gern an: <a href="tel:+4953112882410">+49 531 12882410</a>.</div></section>
+<section><div class="reviews reveal"><p class="sec-kicker">Google-Bewertungen</p><div class="stars" style="font-size:2.4rem">★★★★★</div>
+<div class="big-num">4,9</div><p style="font-family:system-ui;font-size:1.15rem">aus <strong><span id="countNum" data-target="217">0</span></strong> Google-Bewertungen (217 Bewertungen)</p>
+<p style="color:var(--mut);margin-top:.8rem">Echte Bewertungen lesen Sie direkt bei Google — wir erfinden hier keine Zitate.</p></div></section>
+<section><p class="sec-kicker">Einblicke</p><h2>Galerie <em>[Fotos]</em></h2><div class="gallery"><div class="tile reveal">[Foto: Außenansicht]</div><div class="tile reveal">[Foto: Gastraum]</div><div class="tile reveal">[Foto: Signature-Gericht]</div><div class="tile reveal">[Foto: Frisch vom Grill / aus der Küche]</div><div class="tile reveal">[Foto: Team bei der Arbeit]</div><div class="tile reveal">[Foto: Detail / Atmosphäre]</div></div></section>
+<section><div class="split"><div class="reveal"><p class="sec-kicker">Öffnungszeiten</p><h2>Wann wir <em>für Sie da sind</em></h2><ul class="hours"><li><span>Montag – Donnerstag</span><strong>16:30 – 22:00 Uhr</strong></li><li><span>Freitag – Sonntag</span><strong>12:00 – 22:00 Uhr</strong></li></ul>
+</div>
+<div class="reveal"><p class="sec-kicker">Kontakt & Anfahrt</p><h2>So finden Sie <em>uns</em></h2>
+<p style="font-size:1.15rem"><strong>Caspian</strong><br>Salzdahlumer Straße 193A, 38126 Braunschweig<br><a href="tel:+4953112882410">+49 531 12882410</a></p>
+<div class="cta-row" style="justify-content:flex-start;margin-top:1.6rem"><a class="btn" href="tel:+4953112882410">📞 Anrufen</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Caspian%20Salzdahlumer%20Stra%C3%9Fe%20193A%2C%2038126%20Braunschweig" target="_blank" rel="noopener">🧭 Route (Google Maps)</a></div></div></div></section>
+<footer><p><strong>Caspian</strong> · Salzdahlumer Straße 193A, 38126 Braunschweig · <a href="tel:+4953112882410">+49 531 12882410</a></p>
+<p style="margin-top:1rem">[Impressum] &nbsp;·&nbsp; [Datenschutz]</p>
+<p style="margin-top:1rem;color:#ffd54d;font-weight:700">Demo-Entwurf — nicht die offizielle Website</p></footer>
+<div class="bottom-bar"><a class="call" href="tel:+4953112882410">📞 Anrufen</a><a class="route" href="https://www.google.com/maps/search/?api=1&query=Caspian%20Salzdahlumer%20Stra%C3%9Fe%20193A%2C%2038126%20Braunschweig" target="_blank" rel="noopener">🧭 Route</a></div>
+<script>
+const HOURS={1:[[16.5,22]],2:[[16.5,22]],3:[[16.5,22]],4:[[16.5,22]],5:[[12,22]],6:[[12,22]],0:[[12,22]]};
+function fmt(h){const H=Math.floor(h),M=Math.round((h-H)*60);return String(H).padStart(2,'0')+':'+String(M).padStart(2,'0');}
+function badge(){const now=new Date(),d=now.getDay(),t=now.getHours()+now.getMinutes()/60,slots=HOURS[d]||[];const el=document.getElementById('openBadge');let open=null,next=null;
+for(const s of slots){if(t>=s[0]&&t<s[1])open=s;else if(t<s[0]&&!next)next=s;}
+if(open){el.innerHTML='<span class="dot"></span> Jetzt geöffnet · bis '+fmt(open[1])+' Uhr';}
+else if(next){el.innerHTML='<span class="dot closed"></span> Gerade geschlossen · öffnet heute um '+fmt(next[0])+' Uhr';}
+else{const days=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'];let msg='Gerade geschlossen';
+for(let i=1;i<=7;i++){const nd=(d+i)%7;if((HOURS[nd]||[]).length){msg+=' · öffnet '+(i===1?'morgen':days[nd])+' um '+fmt(HOURS[nd][0][0])+' Uhr';break;}}
+el.innerHTML='<span class="dot closed"></span> '+msg;}}
+badge();setInterval(badge,60000);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const num=document.getElementById('countNum');let counted=false;
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting&&!counted){counted=true;const target=+num.dataset.target;const t0=performance.now();
+(function step(t){const p=Math.min((t-t0)/1600,1);num.textContent=Math.round(target*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step);})(t0);o.disconnect();}},{threshold:.4}).observe(num);
+</script></body></html>

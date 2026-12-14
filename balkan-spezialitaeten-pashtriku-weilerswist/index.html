@@ -1,21 +1,167 @@
-<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Balkan Spezialitäten Pashtriku — Weilerswist</title>
-<style>*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:#1d120b;color:#f7ead9}header{padding:64px 20px;text-align:center;background:radial-gradient(circle at 50% 0,#7a2e16,#1d120b 70%)}h1{font-size:clamp(2rem,6vw,4rem);margin:.2em 0;color:#ffb347}.sub{font-size:1.2rem}.notice{background:#ffb347;color:#1d120b;padding:10px;text-align:center;font-family:sans-serif;font-weight:bold}main{max-width:900px;margin:auto;padding:24px}section{background:#2b1a10;border:1px solid #7a2e16;border-radius:16px;padding:24px;margin:20px 0}h2{color:#ffb347}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}.card{background:#1d120b;padding:16px;border-radius:12px;text-align:center}a.call{display:inline-block;background:#c0392b;color:#fff;padding:16px 28px;border-radius:999px;text-decoration:none;font-family:sans-serif;font-weight:bold;font-size:1.1rem}footer{text-align:center;padding:30px;opacity:.8}</style></head>
-<body><div class="notice">Demo-Entwurf — unverbindliche Vorschau, keine offizielle Website</div>
-<header><svg width="90" height="90" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="none" stroke="#ffb347" stroke-width="4"/><path d="M25 65 Q50 20 75 65" fill="none" stroke="#c0392b" stroke-width="6"/><circle cx="50" cy="42" r="8" fill="#ffb347"/></svg>
-<h1>Balkan Spezialitäten Pashtriku</h1><p class="sub">Mediterrane &amp; Balkanküche am Deutschen Platz in Weilerswist</p>
-<p><a class="call" href="tel:+4922549569218">📞 02254 9569218 anrufen</a></p></header>
+<!DOCTYPE html>
+<!-- premium-lively-v2 -->
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balkan Spezialitäten Pashtriku · Weilerswist — Demo-Entwurf</title>
+<meta name="description" content="Balkan Spezialitäten Pashtriku in Weilerswist — Demo-Entwurf, nicht die offizielle Website. 4,9 Sterne, über 410 Bewertungen auf Google.">
+<style>
+:root{--bg:#2b0f16;--bg2:#431522;--ink:#f7ead2;--mut:#dfc9a8;--acc:#8e2438;--acc2:#c9973f;--card:#3a1420;--line:rgba(247,234,210,.2);--display:Georgia,'Times New Roman',serif;--body:'Segoe UI',Arial,sans-serif}
+
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden}
+a{color:inherit}.demo-bar{background:#111;color:#fff;text-align:center;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:.55rem 1rem;position:relative;z-index:60}
+nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem clamp(1rem,4vw,3rem);background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .brand{font-family:var(--display);font-weight:800;font-size:clamp(1rem,2.6vw,1.35rem);line-height:1.15;text-decoration:none}
+nav .links{display:none;gap:1.6rem;font-size:.92rem}nav .links a{text-decoration:none;opacity:.85}nav .links a:hover{opacity:1;color:var(--acc2)}
+@media(min-width:820px){nav .links{display:flex}}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;padding:.72rem 1.35rem;border-radius:999px;border:2px solid var(--acc);transition:.25s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.35)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}.btn.ghost:hover{border-color:var(--acc2)}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:clamp(3rem,8vw,6rem) clamp(1.2rem,6vw,5rem);position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(900px 520px at 85% 8%,color-mix(in srgb,var(--acc) 42%,transparent),transparent 62%),radial-gradient(760px 480px at 8% 92%,color-mix(in srgb,var(--acc2) 36%,transparent),transparent 60%),linear-gradient(150deg,var(--bg),var(--bg2) 58%,var(--bg));background-size:180% 180%;animation:heroShift 14s ease-in-out infinite alternate}
+@keyframes heroShift{from{background-position:0% 0%}to{background-position:100% 100%}}
+.hero.center{text-align:center;align-items:center}.hero.center .cta{justify-content:center}
+.blob{position:absolute;border-radius:50%;opacity:.5;z-index:-1;animation:floaty 9s ease-in-out infinite alternate}
+.b1{width:340px;height:340px;right:-90px;top:-70px;background:radial-gradient(circle at 32% 32%,var(--acc2),transparent 68%)}
+.b2{width:240px;height:240px;left:-70px;bottom:6%;background:radial-gradient(circle at 35% 35%,var(--acc),transparent 68%);animation-delay:-3s}
+.b3{width:120px;height:120px;left:56%;top:14%;border:2px solid var(--acc2);background:transparent;animation-delay:-5s}
+@keyframes floaty{from{transform:translateY(-16px) rotate(0)}to{transform:translateY(26px) rotate(14deg)}}
+.kicker{letter-spacing:.32em;text-transform:uppercase;font-size:.78rem;color:var(--acc2);font-weight:700;animation:rise .9s .1s both}
+h1{font-family:var(--display);font-size:clamp(3rem,11vw,7.6rem);line-height:.98;font-weight:900;margin:1rem 0;animation:rise .9s .22s both}
+h1 em{font-style:normal;color:var(--acc2)}
+.hero .sub{max-width:620px;font-size:clamp(1.02rem,2.4vw,1.28rem);color:var(--mut);animation:rise .9s .38s both}
+.hero.center .sub{margin-inline:auto}
+@keyframes rise{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem;animation:rise .9s .52s both}
+.badge{display:inline-flex;align-items:center;gap:.55rem;margin-top:1.4rem;padding:.5rem 1rem;border:1px solid var(--line);border-radius:999px;font-size:.92rem;font-weight:600;background:color-mix(in srgb,var(--card) 72%,transparent);animation:rise .9s .64s both;width:fit-content}
+.hero.center .badge{margin-inline:auto}
+.badge .dot{width:10px;height:10px;border-radius:50%;background:#999;flex:none}
+.badge.open .dot{background:#2ecc71;box-shadow:0 0 0 0 rgba(46,204,113,.6);animation:pulse 1.8s infinite}
+.badge.closed .dot{background:#e74c3c}@keyframes pulse{70%{box-shadow:0 0 0 11px rgba(46,204,113,0)}100%{box-shadow:0 0 0 0 rgba(46,204,113,0)}}
+.motif{position:absolute;right:clamp(-40px,4vw,70px);top:16%;width:clamp(190px,30vw,360px);color:var(--acc);opacity:.5;z-index:-1;animation:spinSlow 46s linear infinite}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+.motif.waves{width:110%;right:-5%;top:auto;bottom:4%;color:var(--acc2);animation:waveMove 7s ease-in-out infinite alternate}
+@keyframes waveMove{from{transform:translateX(-18px)}to{transform:translateX(18px)}}
+.vertical{position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);writing-mode:vertical-rl;letter-spacing:.5em;font-size:.78rem;color:var(--mut);opacity:.8}
+.pattern,.tibeb{position:absolute;inset:auto 0 0 0;height:54px;opacity:.85;z-index:-1}
+.pattern{background:repeating-linear-gradient(45deg,var(--acc2) 0 14px,transparent 14px 28px,var(--acc) 28px 42px,transparent 42px 56px);-webkit-mask:linear-gradient(transparent,#000 45%);mask:linear-gradient(transparent,#000 45%)}
+.tibeb{background:repeating-linear-gradient(90deg,var(--acc) 0 26px,var(--acc2) 26px 52px,#b3231b 52px 78px,var(--ink) 78px 88px);-webkit-mask:linear-gradient(transparent,#000 40%);mask:linear-gradient(transparent,#000 40%)}
+.diamond{color:var(--acc2);letter-spacing:1.2em;margin-top:1.2rem;animation:rise .9s .7s both}
+.marquee{overflow:hidden;background:var(--acc);color:#fff;padding:.85rem 0;transform:rotate(-1.1deg) scale(1.03);box-shadow:0 14px 34px rgba(0,0,0,.3);position:relative;z-index:5}
+.marquee .track{display:flex;width:max-content;animation:scroll 26s linear infinite;font-family:var(--display);font-weight:800;letter-spacing:.14em;white-space:nowrap}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:clamp(3.6rem,9vw,6.5rem) clamp(1.2rem,6vw,5rem);max-width:1240px;margin:auto}
+.sec-kicker{letter-spacing:.3em;text-transform:uppercase;font-size:.74rem;color:var(--acc2);font-weight:700}
+h2{font-family:var(--display);font-size:clamp(2rem,5.6vw,3.6rem);line-height:1.06;margin:.6rem 0 1rem}
+.lead{color:var(--mut);max-width:680px;font-size:1.06rem}
+.grid{display:grid;gap:1.2rem;margin-top:2.4rem}@media(min-width:820px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{background:linear-gradient(165deg,var(--card),color-mix(in srgb,var(--card) 72%,var(--bg)));border:1px solid var(--line);border-radius:22px;padding:1.9rem;transition:transform .35s,box-shadow .35s,border-color .35s;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:linear-gradient(90deg,var(--acc),var(--acc2));transform:scaleX(0);transform-origin:left;transition:.4s}
+.card:hover{transform:translateY(-9px);box-shadow:0 24px 48px rgba(0,0,0,.38),0 0 34px color-mix(in srgb,var(--acc2) 34%,transparent);border-color:var(--acc2)}
+.card:hover::before{transform:scaleX(1)}
+.card .num{font-family:var(--display);font-size:2.6rem;font-weight:900;color:var(--acc2);line-height:1}
+.card h3{font-family:var(--display);font-size:1.42rem;margin:.7rem 0 .3rem;line-height:1.2}
+.card .tag{color:var(--acc2);font-weight:700;font-size:.9rem}
+.card p{color:var(--mut);margin-top:.65rem}
+.reviews{text-align:center;background:radial-gradient(700px 380px at 50% 0%,color-mix(in srgb,var(--acc2) 24%,transparent),transparent 65%)}
+.stars{font-size:clamp(2.2rem,7vw,4rem);letter-spacing:.16em;color:var(--acc2);text-shadow:0 6px 26px color-mix(in srgb,var(--acc2) 55%,transparent)}
+.big-rating{font-family:var(--display);font-size:clamp(4.4rem,14vw,8.5rem);font-weight:900;line-height:1}
+.big-count{font-size:clamp(1.05rem,3vw,1.4rem);color:var(--mut)}.big-count b{color:var(--ink);font-size:1.35em}
+.story{display:grid;gap:2rem;align-items:center}@media(min-width:900px){.story{grid-template-columns:1.05fr .95fr}}
+.story p{color:var(--mut);font-size:1.08rem;margin-bottom:1rem}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.chip{border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.9rem;background:color-mix(in srgb,var(--card) 70%,transparent);transition:.25s}
+.chip:hover{border-color:var(--acc2);transform:translateY(-2px)}
+.story-art{min-height:340px;border-radius:26px;border:1px solid var(--line);display:grid;place-items:center;text-align:center;padding:2rem;background:radial-gradient(420px 300px at 78% 12%,color-mix(in srgb,var(--acc) 46%,transparent),transparent 62%),radial-gradient(380px 280px at 12% 92%,color-mix(in srgb,var(--acc2) 40%,transparent),transparent 60%),linear-gradient(150deg,var(--bg2),var(--card));font-family:var(--display);font-size:clamp(1.6rem,4vw,2.4rem);font-weight:800;line-height:1.25}
+.story-art small{display:block;font-family:var(--body);font-size:.85rem;font-weight:500;color:var(--mut);margin-top:.8rem;letter-spacing:.14em;text-transform:uppercase}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2.4rem}@media(min-width:820px){.gallery{grid-template-columns:repeat(3,1fr)}}
+.tile{aspect-ratio:4/3;border-radius:18px;border:1.5px dashed var(--line);display:grid;place-items:center;text-align:center;padding:1rem;color:var(--mut);font-weight:600;transition:.3s;background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--card) 88%,transparent) 0 18px,color-mix(in srgb,var(--bg2) 88%,transparent) 18px 36px)}
+.tile:hover{transform:scale(1.025) rotate(-.5deg);border-color:var(--acc2);color:var(--ink)}
+.tile span{font-size:1.7rem;display:block;margin-bottom:.4rem;color:var(--acc2)}
+.visit{display:grid;gap:1.2rem}@media(min-width:900px){.visit{grid-template-columns:1fr 1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:2rem}
+.panel h3{font-family:var(--display);font-size:1.5rem;margin-bottom:1rem}
+.hours{list-style:none}.hours li{display:flex;justify-content:space-between;gap:1rem;padding:.72rem 0;border-bottom:1px solid var(--line)}
+.hours li:last-child{border-bottom:0}.hours b{text-align:right}
+.addr{font-size:1.12rem;margin-bottom:.5rem}.phone-big{font-family:var(--display);font-size:clamp(1.4rem,4.5vw,2rem);font-weight:900;text-decoration:none;display:block;margin:.6rem 0 1.3rem}
+.phone-big:hover{color:var(--acc2)}
+footer{border-top:1px solid var(--line);padding:2.6rem clamp(1.2rem,6vw,5rem) 7.5rem;text-align:center;color:var(--mut);font-size:.92rem}
+footer .fname{font-family:var(--display);font-size:1.5rem;font-weight:800;color:var(--ink);margin-bottom:.5rem}
+.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:grid;grid-template-columns:1fr 1fr;gap:.6rem;padding:.65rem .8rem calc(.65rem + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--line)}
+.mobile-bar a{text-align:center;text-decoration:none;font-weight:800;padding:.85rem;border-radius:14px}
+.mobile-bar .call{background:var(--acc);color:#fff}.mobile-bar .route{border:1.5px solid var(--acc2);color:var(--ink)}
+@media(min-width:820px){.mobile-bar{display:none}footer{padding-bottom:2.6rem}}
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+</style>
+</head>
+<body>
+<div class="demo-bar">Demo-Entwurf — nicht die offizielle Website</div>
+<nav>
+<a class="brand" href="#top">Balkan Spezialitäten Pashtriku</a>
+<div class="links"><a href="#highlights">Highlights</a><a href="#bewertungen">Bewertungen</a><a href="#geschichte">Über uns</a><a href="#galerie">Galerie</a><a href="#besuch">Besuch</a></div>
+<a class="btn" href="tel:+4922549569218">☎ +49 2254 9569218</a>
+</nav>
+<header class="hero center" id="top">
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<div class="pattern" aria-hidden="true"></div><div class="diamond">◆ ◆ ◆</div>
+<p class="kicker">Mediterran · Balkan · Café · Weilerswist</p>
+<h1>Herzhaft.<br><em>Warm.</em><br>Pashtriku.</h1>
+<p class="sub">Mediterrane und Balkan-Spezialitäten am Deutschen Platz in Weilerswist — von Kebab und Pizza bis Frühstück, Backwaren, Kaffee und Tee.</p>
+<div class="cta"><a class="btn" href="tel:+4922549569218">☎ Jetzt anrufen</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Balkan+Spezialit%C3%A4ten+Pashtriku+Deutscher+Platz+5%2C+53919+Weilerswist" target="_blank" rel="noopener">Route planen →</a></div>
+
+</header>
+<div class="marquee" aria-hidden="true"><div class="track"><span>KEBAB ✦ PIZZA ✦ FRÜHSTÜCK ✦ BACKWAREN ✦ KAFFEE & TEE ✦ WEILERSWIST ✦ KEBAB ✦ PIZZA ✦ FRÜHSTÜCK ✦ BACKWAREN ✦ KAFFEE & TEE ✦ WEILERSWIST ✦ KEBAB ✦ PIZZA ✦ FRÜHSTÜCK ✦ BACKWAREN ✦ KAFFEE & TEE ✦ WEILERSWIST ✦ KEBAB ✦ PIZZA ✦ FRÜHSTÜCK ✦ BACKWAREN ✦ KAFFEE & TEE ✦ WEILERSWIST ✦ </span><span>KEBAB ✦ PIZZA ✦ FRÜHSTÜCK ✦ BACKWAREN ✦ KAFFEE & TEE ✦ WEILERSWIST ✦ KEBAB ✦ PIZZA ✦ FRÜHSTÜCK ✦ BACKWAREN ✦ KAFFEE & TEE ✦ WEILERSWIST ✦ KEBAB ✦ PIZZA ✦ FRÜHSTÜCK ✦ BACKWAREN ✦ KAFFEE & TEE ✦ WEILERSWIST ✦ KEBAB ✦ PIZZA ✦ FRÜHSTÜCK ✦ BACKWAREN ✦ KAFFEE & TEE ✦ WEILERSWIST ✦ </span></div></div>
 <main>
-<section><h2>Willkommen</h2><p>Frühstück, Backwaren, Kebab, Pizza und herzhafte Spezialitäten — traditionell, hausgemacht und liebevoll zubereitet. <em>(Platzhalter-Text, wird durch Ihre echten Inhalte ersetzt.)</em></p></section>
-<section><h2>Unsere Küche</h2><div class="grid">
-<div class="card"><h3>🥙 Kebab &amp; Grill</h3><p>Platzhalter: Ihre Spezialitäten</p></div>
-<div class="card"><h3>🍕 Pizza</h3><p>Platzhalter: Sorten &amp; Preise</p></div>
-<div class="card"><h3>🥐 Frühstück &amp; Gebäck</h3><p>Croissants, frisches Brot, Kaffee &amp; Tee</p></div>
-<div class="card"><h3>🍲 Suppen &amp; Hausgemachtes</h3><p>Platzhalter: Tagesangebote</p></div>
+<section id="highlights">
+<p class="sec-kicker reveal">Highlights</p><h2 class="reveal">Wofür Gäste kommen.</h2>
+<p class="lead reveal">Nur bestätigte Angaben — alles Weitere ist ehrlich als Platzhalter markiert und wird mit dem Haus abgestimmt: [Speisekarte / Preise].</p>
+<div class="grid"><article class="card reveal"><div class="num">01</div><h3>Kebab & Balkan-Küche</h3><div class="tag">Spezialitäten des Hauses</div><p>Mediterrane und Balkan-Spezialitäten stehen im Mittelpunkt — die genaue Karte folgt als [Speisekarte].</p></article><article class="card reveal"><div class="num">02</div><h3>Pizza</h3><div class="tag">[Details folgen]</div><p>Pizza gehört zum Angebot. Sorten und Preise werden mit bestätigten Angaben ergänzt: [Preise].</p></article><article class="card reveal"><div class="num">03</div><h3>Frühstück, Backwaren, Kaffee & Tee</h3><div class="tag">Den ganzen Tag</div><p>Vom Frühstück über Backwaren bis zu Kaffee und Tee — ein Ort für viele Tageszeiten in Weilerswist.</p></article></div>
+</section>
+<section class="reviews" id="bewertungen">
+<p class="sec-kicker reveal">Google-Bewertungen</p>
+<div class="stars reveal" aria-label="4,9 von 5 Sternen">★★★★★</div>
+<div class="big-rating reveal"><span id="ratingNum">0,0</span></div>
+<p class="big-count reveal">aus <b id="countNum">0</b>+ Bewertungen auf Google</p>
+<p class="lead reveal" style="margin:1rem auto 0">Verifizierte Google-Bewertung: 4,9 ★ · über 410 Bewertungen auf Google. Keine erfundenen Zitate — die Zahl spricht für sich.</p>
+</section>
+<section id="geschichte"><div class="story">
+<div class="reveal"><p class="sec-kicker">Über uns</p><h2>Ein Platz, viele Geschmäcker.</h2><p>Am Deutschen Platz 5 in Weilerswist verbindet Balkan Spezialitäten Pashtriku mediterrane und Balkan-Küche mit Kebab, Pizza, Frühstück und Backwaren sowie Kaffee und Tee. Die Demo setzt auf warmes Burgunder, Gold und ein geometrisches Balkan-Muster als Rahmen — deftig, einladend, ohne erfundene Details.</p><div class="chips"><span class="chip">Mediterran & Balkan</span><span class="chip">Kebab & Pizza</span><span class="chip">Frühstück & Backwaren</span><span class="chip">Kaffee & Tee</span></div></div>
+<div class="story-art reveal"><div>Balkan Spezialitäten Pashtriku<small>Weilerswist · [Foto: Ambiente folgt]</small></div></div>
 </div></section>
-<section><h2>Öffnungszeiten &amp; Kontakt</h2>
-<p><strong>Montag–Sonntag:</strong> 09:00–22:00 Uhr <em>(bitte bestätigen)</em></p>
-<p><strong>Adresse:</strong> Deutscher Platz 5, 53919 Weilerswist</p>
-<p><strong>Telefon:</strong> <a style="color:#ffb347" href="tel:+4922549569218">02254 9569218</a></p>
-<p><em>Fotos, Speisekarte und Preise sind Platzhalter.</em></p></section>
-</main><footer>Balkan Spezialitäten Pashtriku · Weilerswist · Demo-Entwurf</footer></body></html>
+<section id="galerie">
+<p class="sec-kicker reveal">Galerie</p><h2 class="reveal">Einblicke folgen.</h2>
+<p class="lead reveal">[Fotos] — diese Flächen werden mit echten Fotos des Hauses gefüllt. Keine Stockfotos, keine falschen Bilder.</p>
+<div class="gallery"><div class="tile reveal"><div><span>▣</span>[Foto: Balkan-Teller]</div></div><div class="tile reveal"><div><span>▣</span>[Foto: Pizza]</div></div><div class="tile reveal"><div><span>▣</span>[Foto: Frühstück]</div></div><div class="tile reveal"><div><span>▣</span>[Foto: Backwaren]</div></div><div class="tile reveal"><div><span>▣</span>[Foto: Kaffee & Tee]</div></div><div class="tile reveal"><div><span>▣</span>[Foto: Gastraum]</div></div></div>
+</section>
+<section id="besuch">
+<p class="sec-kicker reveal">Besuch</p><h2 class="reveal">Hier finden Sie uns.</h2>
+<div class="visit" style="margin-top:2.2rem">
+<div class="panel reveal"><h3>Öffnungszeiten</h3><ul class="hours"><li><span>Öffnungszeiten</span><b>täglich geöffnet [Zeiten bitte bestätigen]</b></li><li><span>Hinweis</span><b>Bitte rufen Sie für die aktuellen Zeiten kurz an.</b></li></ul></div>
+<div class="panel reveal"><h3>Adresse &amp; Kontakt</h3>
+<p class="addr"><b>Balkan Spezialitäten Pashtriku</b><br>Deutscher Platz 5, 53919 Weilerswist</p>
+<a class="phone-big" href="tel:+4922549569218">+49 2254 9569218</a>
+<div class="cta" style="margin-top:.4rem"><a class="btn" href="tel:+4922549569218">☎ Anrufen</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Balkan+Spezialit%C3%A4ten+Pashtriku+Deutscher+Platz+5%2C+53919+Weilerswist" target="_blank" rel="noopener">Route in Google Maps →</a></div>
+</div></div>
+</section>
+</main>
+<footer>
+<div class="fname">Balkan Spezialitäten Pashtriku</div>
+<p>Deutscher Platz 5, 53919 Weilerswist · <a href="tel:+4922549569218">+49 2254 9569218</a></p>
+<p style="margin-top:.7rem">Demo-Entwurf — nicht die offizielle Website · [Impressum] · [Datenschutz] · © <span id="year"></span></p>
+</footer>
+<div class="mobile-bar"><a class="call" href="tel:+4922549569218">☎ Anrufen</a><a class="route" href="https://www.google.com/maps/search/?api=1&query=Balkan+Spezialit%C3%A4ten+Pashtriku+Deutscher+Platz+5%2C+53919+Weilerswist" target="_blank" rel="noopener">Route →</a></div>
+<script>
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.14});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+function countUp(el,target,dec,dur){var t0=performance.now();function step(t){var p=Math.min(1,(t-t0)/dur),ease=1-Math.pow(1-p,3),v=target*ease;el.textContent=dec?v.toFixed(1).replace('.',','):Math.round(v).toLocaleString('de-DE');if(p<1)requestAnimationFrame(step)}requestAnimationFrame(step)}
+var rio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){countUp(document.getElementById('ratingNum'),4.9,true,1500);countUp(document.getElementById('countNum'),410,false,1700);rio.disconnect()}})},{threshold:.3});
+rio.observe(document.getElementById('bewertungen'));
+
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>

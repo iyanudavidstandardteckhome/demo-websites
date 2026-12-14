@@ -1,50 +1,198 @@
 <!DOCTYPE html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Restaurant Ghebah — Indische &amp; singapurische Spezialitäten in Soest</title>
-<meta name="description" content="Restaurant Ghebah, Herzog-Adolf-Weg 1 in Soest: indische und singapurische Spezialitäten. 4,9 Sterne bei über 560 Google-Bewertungen.">
-<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:Georgia,'Times New Roman',serif;background:#1d1207;color:#f7ead2;line-height:1.7}
-.demo{background:#b45f06;color:#fff;text-align:center;padding:.55rem 1rem;font-size:.8rem;font-family:Arial,sans-serif}
-header{text-align:center;padding:3.5rem 1.2rem 2.5rem;background:radial-gradient(circle at 50% 0,#5a2d08,#1d1207 70%)}
-h1{font-size:2.6rem;letter-spacing:.06em;color:#f2b544} .sub{font-style:italic;color:#e8cf9f;margin:.6rem 0 1.2rem}
-.stars{color:#f2b544;font-size:1.15rem}.btn{display:inline-block;background:#b45f06;color:#fff;padding:.85rem 1.8rem;border-radius:30px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;margin-top:1.2rem}
-main{max-width:860px;margin:auto;padding:2rem 1.2rem 5rem}h2{color:#f2b544;margin:2rem 0 .7rem;border-bottom:1px solid #5a2d08;padding-bottom:.3rem}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}.card{background:#2a1a0a;border:1px solid #5a2d08;border-radius:12px;padding:1.2rem}
-.ph{border:1px dashed #b45f06;border-radius:10px;padding:1rem;color:#d9bd8a;font-style:italic;margin-top:.6rem}
-table{width:100%;border-collapse:collapse}td{padding:.35rem 0;border-bottom:1px dotted #5a2d08}
-footer{text-align:center;padding:2rem 1rem 6rem;color:#b99c6e;font-size:.85rem}
-.callbar{position:fixed;bottom:0;left:0;right:0;background:#b45f06;text-align:center;padding:.9rem}.callbar a{color:#fff;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;font-size:1.05rem}
-</style></head><body>
-<div class="demo">Entwurf / Demo — keine offizielle Website. Alle Angaben aus öffentlichen Einträgen; Platzhalter sind markiert.</div>
-<header>
-<svg width="72" height="72" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="none" stroke="#f2b544" stroke-width="3"/><path d="M50 18 C62 34 62 50 50 66 C38 50 38 34 50 18Z" fill="#b45f06"/><circle cx="50" cy="76" r="5" fill="#f2b544"/></svg>
-<h1>Restaurant Ghebah</h1>
-<p class="sub">Indische &amp; singapurische Spezialitäten mitten in Soest</p>
-<p class="stars">★★★★★ 4,9 Sterne bei über 560 Google-Bewertungen</p>
-<a class="btn" href="tel:+4929213459538">☎ 02921 3459538 — Tisch reservieren</a>
-</header>
-<main>
-<h2>Willkommen bei Ghebah</h2>
-<p>Am Herzog-Adolf-Weg 1 in Soest servieren wir indische und singapurische Spezialitäten — von gut zubereitetem Butter Chicken über Tandoori-Hühnchen bis zu Hühnchen Tikka, wie es unsere Gäste in ihren Bewertungen besonders loben. Auch vegane, vegetarische und glutenfreie Gerichte gehören zu unserer Küche.</p>
-<h2>Unsere Küche</h2>
-<div class="cards">
-<div class="card"><h3>Butter Chicken</h3><p>Von Gästen besonders gelobt — cremig, würzig, hausgemacht.</p></div>
-<div class="card"><h3>Tandoori &amp; Tikka</h3><p>Tandoori-Hühnchen und Hühnchen Tikka aus unserer Küche.</p></div>
-<div class="card"><h3>Für jeden Geschmack</h3><p>Vegan, vegetarisch, gluten- und laktosefrei möglich — sprechen Sie uns an.</p></div>
+<!-- premium-lively-v2 -->
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restaurant Ghebah – Soest | Demo-Entwurf</title>
+<meta name="description" content="Restaurant Ghebah in Soest: Indische & singapurische Spezialitäten · Inhaber Abbas Khan">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#211407;--ink:#fdf3df;--muted:#e0c9a0;--a:#c98a1b;--b:#f0c75e;--c:#8a3b12;--card:#2e1d0b;--line:rgba(240,199,94,.25);--rad:14px}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.65;overflow-x:hidden;padding-bottom:74px}
+::selection{background:var(--b);color:#1a1208}
+a{color:inherit}
+.demo-bar{position:relative;z-index:60;background:var(--b);color:#221606;text-align:center;font-size:.8rem;font-weight:700;letter-spacing:.04em;padding:.45rem 1rem}
+nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem clamp(1rem,5vw,3rem);background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .brand{font-family:Georgia,'Palatino Linotype','Book Antiqua',serif;font-size:clamp(1.05rem,3.4vw,1.45rem);font-weight:800;letter-spacing:.02em;text-decoration:none}
+nav .links{display:none;gap:1.6rem;font-size:.92rem}
+nav .links a{text-decoration:none;opacity:.85;transition:.25s}nav .links a:hover{opacity:1;color:var(--b)}
+@media(min-width:820px){nav .links{display:flex}}
+.call-btn{display:inline-flex;align-items:center;gap:.45rem;background:linear-gradient(135deg,var(--a),var(--c));color:#fff;text-decoration:none;font-weight:800;padding:.62rem 1.15rem;border-radius:999px;box-shadow:0 10px 26px -8px var(--a);transition:.25s;white-space:nowrap}
+.call-btn:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 16px 34px -8px var(--a)}
+.hero{position:relative;min-height:calc(100svh - 110px);display:flex;align-items:center;overflow:hidden;padding:clamp(3rem,9vw,6.5rem) clamp(1.2rem,6vw,4.5rem);
+background:radial-gradient(900px 520px at 85% -10%,color-mix(in srgb,var(--a) 55%,transparent),transparent 60%),radial-gradient(760px 480px at -10% 110%,color-mix(in srgb,var(--c) 50%,transparent),transparent 60%),radial-gradient(520px 340px at 55% 55%,color-mix(in srgb,var(--b) 26%,transparent),transparent 65%),linear-gradient(160deg,var(--bg),color-mix(in srgb,var(--bg) 55%,var(--a)))}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(color-mix(in srgb,var(--b) 30%,transparent) 1.4px,transparent 1.5px);background-size:34px 34px;opacity:.35;mask-image:linear-gradient(180deg,#000,transparent 82%)}
+.orb{position:absolute;border-radius:50%;filter:blur(2px);opacity:.55;animation:float 9s ease-in-out infinite}
+.orb1{width:190px;height:190px;right:6%;top:12%;background:radial-gradient(circle at 32% 30%,var(--b),transparent 68%)}
+.orb2{width:120px;height:120px;right:22%;bottom:14%;background:radial-gradient(circle at 32% 30%,var(--a),transparent 68%);animation-delay:-3s}
+.orb3{width:76px;height:76px;left:5%;top:20%;background:radial-gradient(circle at 32% 30%,var(--c),transparent 68%);animation-delay:-6s}
+@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-26px) rotate(8deg)}}
+.motif{position:absolute;color:var(--b);width:min(340px,58vw);right:-30px;bottom:-24px;opacity:.28;animation:float 11s ease-in-out infinite;pointer-events:none}
+.hero-inner{position:relative;z-index:2;max-width:880px;width:100%}
+.hero.center .hero-inner{margin:0 auto;text-align:center}
+.hero.center .cta-row,.hero.center .badge-row{justify-content:center}
+.eyebrow{display:inline-block;text-transform:uppercase;letter-spacing:.22em;font-size:.74rem;font-weight:800;color:var(--b);border:1px solid var(--line);padding:.42rem .95rem;border-radius:999px;background:color-mix(in srgb,var(--bg) 55%,transparent);animation:rise .8s .05s both}
+h1{font-family:Georgia,'Palatino Linotype','Book Antiqua',serif;font-size:clamp(2.7rem,9.5vw,5.6rem);line-height:1.02;letter-spacing:-.01em;margin:1.3rem 0 1.1rem;animation:rise .9s .15s both;text-wrap:balance}
+h1 em{font-style:normal;background:linear-gradient(92deg,var(--b),var(--a));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:clamp(1.05rem,2.6vw,1.32rem);color:var(--muted);max-width:640px;animation:rise .9s .3s both}
+.hero.center p.lead{margin-inline:auto}
+@keyframes rise{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+.badge-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem;animation:rise .9s .42s both}
+.pill{display:inline-flex;align-items:center;gap:.5rem;padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--card) 78%,transparent);font-weight:700;font-size:.92rem}
+.dot{width:10px;height:10px;border-radius:50%;background:#37d67a;box-shadow:0 0 0 0 rgba(55,214,122,.6);animation:pulse 1.8s infinite}
+.dot.closed{background:#e05545;box-shadow:none;animation:none}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(55,214,122,0)}100%{box-shadow:0 0 0 0 rgba(55,214,122,0)}}
+.cta-row{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2rem;animation:rise .9s .55s both}
+.btn{display:inline-flex;align-items:center;gap:.5rem;text-decoration:none;font-weight:800;padding:.95rem 1.7rem;border-radius:999px;transition:.28s;font-size:1rem}
+.btn.primary{background:linear-gradient(135deg,var(--a),var(--c));color:#fff;box-shadow:0 16px 36px -10px var(--a)}
+.btn.ghost{border:1.5px solid var(--line);background:color-mix(in srgb,var(--card) 65%,transparent)}
+.btn:hover{transform:translateY(-3px) scale(1.02)}
+.scroll-hint{position:absolute;left:50%;bottom:1.1rem;transform:translateX(-50%);font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);animation:bob 2.2s ease-in-out infinite;z-index:2}
+@keyframes bob{50%{transform:translate(-50%,7px)}}
+.marquee{overflow:hidden;background:linear-gradient(90deg,var(--a),var(--c));color:#fff;padding:.85rem 0;transform:rotate(-.6deg) scale(1.02)}
+.marquee-track{display:flex;gap:2.6rem;width:max-content;animation:scroll 26s linear infinite;font-family:Georgia,'Palatino Linotype','Book Antiqua',serif;font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:.95rem;white-space:nowrap}
+.marquee:hover .marquee-track{animation-play-state:paused}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:clamp(3.6rem,9vw,6rem) clamp(1.2rem,6vw,4.5rem);max-width:1240px;margin:0 auto}
+.kicker{text-transform:uppercase;letter-spacing:.24em;font-size:.74rem;font-weight:800;color:var(--b)}
+h2{font-family:Georgia,'Palatino Linotype','Book Antiqua',serif;font-size:clamp(2rem,5.6vw,3.2rem);line-height:1.08;margin:.6rem 0 1rem;text-wrap:balance}
+.sub{color:var(--muted);max-width:680px;font-size:1.05rem}
+.grid{display:grid;gap:1.2rem;margin-top:2.4rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{position:relative;background:linear-gradient(165deg,color-mix(in srgb,var(--card) 88%,var(--b) 6%),var(--card));border:1px solid var(--line);border-radius:var(--rad);padding:1.9rem 1.6rem;transition:transform .35s cubic-bezier(.2,.8,.3,1.4),box-shadow .35s;overflow:hidden}
+.card::after{content:"";position:absolute;inset:auto -30% -55% -30%;height:70%;background:radial-gradient(closest-side,color-mix(in srgb,var(--a) 42%,transparent),transparent);opacity:0;transition:.4s}
+.card:hover{transform:translateY(-9px) rotate(-.6deg);box-shadow:0 26px 48px -18px color-mix(in srgb,var(--a) 75%,transparent)}
+.card:hover::after{opacity:1}
+.card .ico{font-size:2.3rem;display:block;margin-bottom:.9rem;transition:.35s}
+.card:hover .ico{transform:scale(1.18) rotate(-7deg)}
+.card h3{font-family:Georgia,'Palatino Linotype','Book Antiqua',serif;font-size:1.32rem;margin-bottom:.5rem}
+.card p{color:var(--muted);position:relative;z-index:1}
+.menu-note{margin-top:1.6rem;color:var(--muted);border:1px dashed var(--line);border-radius:16px;padding:1rem 1.3rem}
+.reviews{text-align:center;background:radial-gradient(700px 380px at 50% 0%,color-mix(in srgb,var(--a) 30%,transparent),transparent 65%)}
+.stars{font-size:clamp(2.2rem,7vw,3.6rem);letter-spacing:.14em;color:var(--b);text-shadow:0 8px 30px color-mix(in srgb,var(--b) 55%,transparent);line-height:1.1}
+.big-rating{font-family:Georgia,'Palatino Linotype','Book Antiqua',serif;font-size:clamp(4.4rem,15vw,8rem);font-weight:900;line-height:1;background:linear-gradient(92deg,var(--b),var(--a));-webkit-background-clip:text;background-clip:text;color:transparent}
+.review-count{font-size:1.2rem;font-weight:700}
+.review-count .num{font-variant-numeric:tabular-nums}
+.reviews .src{color:var(--muted);margin-top:.4rem}
+.story-wrap{display:grid;gap:2rem;align-items:center}
+@media(min-width:900px){.story-wrap{grid-template-columns:1.15fr .85fr}}
+.story-art{min-height:320px;border-radius:var(--rad);border:1px solid var(--line);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;background:radial-gradient(420px 280px at 80% 10%,color-mix(in srgb,var(--b) 45%,transparent),transparent 60%),radial-gradient(420px 320px at 10% 100%,color-mix(in srgb,var(--a) 50%,transparent),transparent 62%),var(--card)}
+.story-art .motif{position:static;width:190px;opacity:.85}
+.story-art span{position:absolute;bottom:1rem;left:1rem;right:1rem;text-align:center;color:var(--muted);font-size:.88rem;background:color-mix(in srgb,var(--bg) 62%,transparent);padding:.45rem .8rem;border-radius:999px}
+.gallery{display:grid;gap:1rem;margin-top:2.4rem;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.tile{aspect-ratio:4/3;border-radius:calc(var(--rad) * .8);border:1.5px dashed var(--line);display:flex;flex-direction:column;gap:.5rem;align-items:center;justify-content:center;text-align:center;padding:1rem;color:var(--muted);font-size:.9rem;font-weight:600;transition:.3s;background:linear-gradient(150deg,color-mix(in srgb,var(--card) 80%,var(--a) 10%),var(--card))}
+.tile:hover{transform:translateY(-6px) rotate(.7deg);border-color:var(--b);color:var(--ink)}
+.tile b{font-size:1.7rem}
+.info{display:grid;gap:1.2rem;margin-top:2.4rem}
+@media(min-width:900px){.info{grid-template-columns:1fr 1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:2rem 1.8rem}
+.panel h3{font-family:Georgia,'Palatino Linotype','Book Antiqua',serif;font-size:1.4rem;margin-bottom:1.1rem}
+.hours-row{display:flex;justify-content:space-between;gap:1rem;padding:.65rem 0;border-bottom:1px solid var(--line)}
+.hours-row:last-of-type{border-bottom:none}
+.panel .note{color:var(--muted);margin-top:1rem;font-size:.95rem}
+.addr{font-size:1.12rem;font-weight:700;line-height:1.55}
+.panel .cta-row{margin-top:1.4rem}
+.reveal{opacity:0;transform:translateY(38px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.3,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}
+footer{border-top:1px solid var(--line);padding:2.6rem clamp(1.2rem,6vw,4.5rem) 3rem;text-align:center;color:var(--muted)}
+footer .fname{font-family:Georgia,'Palatino Linotype','Book Antiqua',serif;font-size:1.5rem;color:var(--ink);font-weight:800}
+footer a{text-decoration:none}footer a:hover{color:var(--b)}
+.legal{margin-top:1rem;font-size:.88rem;display:flex;gap:1.4rem;justify-content:center;flex-wrap:wrap}
+.bottom-bar{position:fixed;left:0;right:0;bottom:0;z-index:55;display:grid;grid-template-columns:1fr 1fr;gap:.6rem;padding:.6rem .8rem calc(.6rem + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--line)}
+.bottom-bar a{text-align:center;text-decoration:none;font-weight:800;padding:.85rem;border-radius:999px;transition:.25s}
+.bottom-bar a:first-child{background:linear-gradient(135deg,var(--a),var(--c));color:#fff}
+.bottom-bar a:last-child{border:1.5px solid var(--line);background:var(--card)}
+.bottom-bar a:active{transform:scale(.97)}
+@media(min-width:900px){.bottom-bar{display:none}body{padding-bottom:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="demo-bar">Demo-Entwurf — nicht die offizielle Website</div>
+<nav><a class="brand" href="#">Restaurant Ghebah</a>
+<div class="links"><a href="#karte">Highlights</a><a href="#bewertungen">Bewertungen</a><a href="#ueber-uns">Über uns</a><a href="#galerie">Galerie</a><a href="#kontakt">Kontakt</a></div>
+<a class="call-btn" href="tel:+4929213459538">📞 Anrufen</a></nav>
+
+<header class="hero left">
+<div class="orb orb1"></div><div class="orb orb2"></div><div class="orb orb3"></div>
+<svg class="motif" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5"><circle cx="100" cy="100" r="78"/><circle cx="100" cy="100" r="52"/><path d="M100 22l18 40 42-14-22 38 38 20-44 8 10 44-42-24-42 24 10-44-44-8 38-20-22-38 42 14z"/></g><circle cx="100" cy="100" r="14" fill="currentColor"/></svg>
+<div class="hero-inner">
+<span class="eyebrow">Restaurant Ghebah · Soest</span>
+<h1>Indien trifft Singapur.<br><em>In Soest.</em></h1>
+<p class="lead">Butter Chicken, Tandoori-Hühnchen und Hühnchen Tikka — Spezialitäten, für die unsere Gäste uns lieben.</p>
+<div class="badge-row"><span class="pill" id="open-badge"><span class="dot"></span><span class="badge-text">Öffnungszeiten prüfen …</span></span><span class="pill">⭐ 4,9 · über 560 Bewertungen</span></div>
+<div class="cta-row"><a class="btn primary" href="tel:+4929213459538">📞 Jetzt anrufen</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Restaurant+Ghebah%2C+Herzog-Adolf-Weg+1%2C+59494+Soest" target="_blank" rel="noopener">🧭 Route</a></div>
 </div>
-<div class="ph">Platzhalter: vollständige Speisekarte mit Preisen und Fotos Ihrer Gerichte folgen hier.</div>
-<h2>Öffnungszeiten</h2>
-<table>
-<tr><td>Montag – Samstag</td><td>11:00 – 14:30 Uhr &amp; 17:00 – 22:00 Uhr</td></tr>
-<tr><td>Sonntag</td><td>12:00 – 21:00 Uhr</td></tr>
-</table>
-<p style="margin-top:.6rem">Küche wie angegeben; an Feiertagen können die Zeiten abweichen.</p>
-<h2>So finden Sie uns</h2>
-<p>Restaurant Ghebah<br>Herzog-Adolf-Weg 1<br>59494 Soest<br>
-Telefon: <a href="tel:+4929213459538" style="color:#f2b544">02921 3459538</a><br>
-E-Mail: <a href="mailto:ghebahsoest@gmail.com" style="color:#f2b544">ghebahsoest@gmail.com</a></p>
-<p style="margin-top:.6rem">Barrierefrei erreichbar · Catering &amp; Veranstaltungen · Speisen zum Mitnehmen · Kartenzahlung möglich</p>
-<div class="ph">Platzhalter: Anfahrt/Karte und Fotos vom Gastraum folgen hier.</div>
-</main>
-<footer>Restaurant Ghebah · Herzog-Adolf-Weg 1 · 59494 Soest — Demo-Entwurf, kein offizieller Auftritt. Impressum folgt als Platzhalter.</footer>
-<div class="callbar"><a href="tel:+4929213459538">☎ Jetzt anrufen: 02921 3459538</a></div>
-</body></html>
+<div class="scroll-hint">Scrollen ↓</div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Butter Chicken ✦</span><span>Tandoori-Hühnchen ✦</span><span>Hühnchen Tikka ✦</span><span>Vegan & vegetarisch ✦</span><span>Catering ✦</span><span>Zum Mitnehmen ✦</span><span>Barrierefrei ✦</span><span>Butter Chicken ✦</span><span>Tandoori-Hühnchen ✦</span><span>Hühnchen Tikka ✦</span><span>Vegan & vegetarisch ✦</span><span>Catering ✦</span><span>Zum Mitnehmen ✦</span><span>Barrierefrei ✦</span></div></div>
+
+<section id="karte"><p class="kicker reveal">Unsere Highlights</p><h2 class="reveal">Das gibt es bei uns</h2>
+<p class="sub reveal">Eine Auswahl unserer Spezialitäten und Klassiker — frisch zubereitet und mit Sorgfalt serviert.</p>
+<div class="grid"><article class="card reveal d0"><span class="ico">🍛</span><h3>Butter Chicken</h3><p>Eines der Gerichte, für die unsere Gäste uns besonders loben.</p></article><article class="card reveal d1"><span class="ico">🔥</span><h3>Tandoori-Hühnchen</h3><p>Traditionell zubereitet — ein Klassiker des Hauses.</p></article><article class="card reveal d2"><span class="ico">🍗</span><h3>Hühnchen Tikka</h3><p>Ebenfalls von Gästen besonders gelobt.</p></article><article class="card reveal d3"><span class="ico">🌿</span><h3>Für alle etwas</h3><p>Vegane, vegetarische sowie gluten- und laktosefreie Optionen.</p></article></div>
+<p class="menu-note reveal">📋 [Speisekarte/Preise — vollständige Speisekarte mit Preisen folgt hier]</p></section>
+<section id="bewertungen" class="reviews"><p class="kicker reveal">Das sagen unsere Gäste</p>
+<div class="stars reveal" aria-label="4,9 von 5 Sternen">★★★★★</div>
+<div class="big-rating reveal">4,9</div>
+<p class="review-count reveal">über <span class="num" data-count="560">0</span> Bewertungen</p>
+<p class="src reveal">Google-Bewertung von Restaurant Ghebah in Soest — vielen Dank für Ihr Vertrauen!</p></section>
+<section id="galerie"><p class="kicker reveal">Einblicke</p><h2 class="reveal">Galerie</h2>
+<p class="sub reveal">[Fotos — hier erscheinen bald echte Fotos von Restaurant Ghebah]</p>
+<div class="gallery"><div class="tile reveal d0"><b>📷</b>[Foto: Der Gastraum]</div><div class="tile reveal d1"><b>📷</b>[Foto: Butter Chicken]</div><div class="tile reveal d2"><b>📷</b>[Foto: Tandoori-Hühnchen]</div><div class="tile reveal d3"><b>📷</b>[Foto: Hühnchen Tikka]</div><div class="tile reveal d0"><b>📷</b>[Foto: Gewürze & Zutaten]</div><div class="tile reveal d1"><b>📷</b>[Foto: Außenansicht]</div></div></section>
+<section id="ueber-uns"><div class="story-wrap"><div>
+<p class="kicker reveal">Über uns</p><h2 class="reveal">Spezialitäten aus zwei Küchen</h2><p class="sub reveal">Im Restaurant Ghebah in Soest verbindet Inhaber Abbas Khan indische und singapurische Spezialitäten. Gäste loben besonders Butter Chicken, Tandoori-Hühnchen und Hühnchen Tikka. Barrierefrei, mit Catering und Speisen zum Mitnehmen — Kartenzahlung möglich.</p>
+<div class="cta-row reveal"><a class="btn primary" href="tel:+4929213459538">📞 +49 2921 3459538</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Restaurant+Ghebah%2C+Herzog-Adolf-Weg+1%2C+59494+Soest" target="_blank" rel="noopener">🧭 Route planen</a></div></div>
+<div class="story-art reveal d1"><svg class="motif" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5"><circle cx="100" cy="100" r="78"/><circle cx="100" cy="100" r="52"/><path d="M100 22l18 40 42-14-22 38 38 20-44 8 10 44-42-24-42 24 10-44-44-8 38-20-22-38 42 14z"/></g><circle cx="100" cy="100" r="14" fill="currentColor"/></svg><span>[Foto: Der Gastraum]</span></div></div></section>
+
+<section id="kontakt"><p class="kicker reveal">Besuchen Sie uns</p><h2 class="reveal">Öffnungszeiten &amp; Kontakt</h2>
+<div class="info">
+<div class="panel reveal"><h3>🕐 Öffnungszeiten</h3><div class="hours-row"><span>Montag – Samstag</span><strong>11:00 – 14:30 Uhr &amp; 17:00 – 22:00 Uhr</strong></div><div class="hours-row"><span>Sonntag</span><strong>12:00 – 21:00 Uhr</strong></div><p class="note">Catering und Speisen zum Mitnehmen möglich.</p></div>
+<div class="panel reveal d1"><h3>📍 Adresse</h3><p class="addr">Restaurant Ghebah<br>Herzog-Adolf-Weg 1, 59494 Soest</p>
+<p class="note">Telefon: <a href="tel:+4929213459538">+49 2921 3459538</a></p>
+<div class="cta-row"><a class="btn primary" href="tel:+4929213459538">📞 Anrufen</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Restaurant+Ghebah%2C+Herzog-Adolf-Weg+1%2C+59494+Soest" target="_blank" rel="noopener">🧭 Route</a></div></div>
+</div></section>
+
+<footer>
+<p class="fname">Restaurant Ghebah</p>
+<p>Herzog-Adolf-Weg 1, 59494 Soest · <a href="tel:+4929213459538">+49 2921 3459538</a></p>
+<p style="margin-top:.8rem;font-weight:700">Demo-Entwurf — nicht die offizielle Website</p>
+<div class="legal"><span>[Impressum]</span><span>[Datenschutz]</span><span>[Speisekarte/Preise]</span><span>[Fotos]</span></div>
+</footer>
+
+<div class="bottom-bar"><a href="tel:+4929213459538">📞 Anrufen</a><a href="https://www.google.com/maps/search/?api=1&query=Restaurant+Ghebah%2C+Herzog-Adolf-Weg+1%2C+59494+Soest" target="_blank" rel="noopener">🧭 Route</a></div>
+
+<script>
+(function(){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.14});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  // Animated count-up for the verified review count
+  var num=document.querySelector('.review-count .num');
+  if(num){var target=parseInt(num.dataset.count,10),done=false;
+    var cio=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!done){done=true;var t0=null;
+      function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1600,1);num.textContent=Math.round(target*(1-Math.pow(1-p,3))).toLocaleString('de-DE');if(p<1)requestAnimationFrame(step);}
+      requestAnimationFrame(step);cio.disconnect();}},{threshold:.4});
+    cio.observe(num);}
+  
+  // Live open/closed badge from real opening hours (split hours supported)
+  var sched={"0": [[720, 1260]], "1": [[660, 870], [1020, 1320]], "2": [[660, 870], [1020, 1320]], "3": [[660, 870], [1020, 1320]], "4": [[660, 870], [1020, 1320]], "5": [[660, 870], [1020, 1320]], "6": [[660, 870], [1020, 1320]]};
+  function fmt(m){var h=Math.floor(m/60),mm=m%60;return (h<10?'0':'')+h+':'+(mm<10?'0':'')+mm;}
+  function updateBadge(){
+    var el=document.getElementById('open-badge');if(!el)return;
+    var now=new Date(),day=now.getDay(),mins=now.getHours()*60+now.getMinutes();
+    var today=sched[day]||[],txt='',open=false;
+    for(var i=0;i<today.length;i++){if(mins>=today[i][0]&&mins<today[i][1]){open=true;txt='Jetzt geöffnet · bis '+fmt(today[i][1])+' Uhr';break;}}
+    if(!open){var next=null;for(var j=0;j<today.length;j++){if(mins<today[j][0]){next=today[j][0];break;}}
+      txt=next!==null?('Öffnet um '+fmt(next)+' Uhr'):'Heute geschlossen';}
+    el.querySelector('.badge-text').textContent=txt;
+    el.querySelector('.dot').classList.toggle('closed',!open);
+  }
+  updateBadge();setInterval(updateBadge,60000);
+
+})();
+</script>
+
+</body>
+</html>

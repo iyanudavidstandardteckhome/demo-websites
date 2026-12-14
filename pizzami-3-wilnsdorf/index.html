@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PizzaMi 3 Wilnsdorf — Pizzeria &amp; italienische Küche</title>
+<meta name="description" content="PizzaMi 3 in Wilnsdorf: Pizza aus frischem Teig, Pasta, Schnitzel und frische Salate. Mainzer Straße 4, 57234 Wilnsdorf.">
+<style>
+  :root{
+    --ink:#211a16; --coal:#171210; --cream:#f7efe3; --paper:#fffaf1;
+    --tomato:#c0392b; --tomato-dark:#96281b; --basil:#3e6b3a; --gold:#e0a458;
+    --muted:#6f6157; --line:#e5d8c4;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--ink);line-height:1.6}
+  .demo-bar{background:var(--gold);color:#3a2708;text-align:center;font-family:Verdana,Geneva,sans-serif;
+    font-size:.8rem;font-weight:bold;letter-spacing:.04em;padding:.55rem 1rem}
+  header{background:var(--coal);color:var(--cream);padding:1rem 1.25rem;display:flex;flex-wrap:wrap;
+    align-items:center;justify-content:space-between;gap:.75rem;position:sticky;top:0;z-index:10}
+  .brand{font-size:1.5rem;font-weight:bold;letter-spacing:.02em}
+  .brand span{color:var(--tomato)}
+  nav{display:flex;gap:1.1rem;flex-wrap:wrap;font-family:Verdana,Geneva,sans-serif;font-size:.85rem}
+  nav a{color:var(--cream);text-decoration:none}
+  nav a:hover{color:var(--gold)}
+  .call-btn{background:var(--tomato);color:#fff !important;padding:.5rem 1rem;border-radius:999px;font-weight:bold}
+  .call-btn:hover{background:var(--tomato-dark)}
+  .hero{background:radial-gradient(circle at 85% 20%,#3a2a20 0,#241a14 45%,var(--coal) 100%);
+    color:var(--cream);padding:4rem 1.25rem 3.5rem;text-align:center}
+  .hero .kicker{font-family:Verdana,Geneva,sans-serif;letter-spacing:.28em;text-transform:uppercase;
+    font-size:.75rem;color:var(--gold)}
+  .hero h1{font-size:clamp(2.4rem,7vw,4.2rem);line-height:1.08;margin:.6rem 0 1rem}
+  .hero h1 em{color:var(--tomato);font-style:normal}
+  .hero p{max-width:38rem;margin:0 auto 1.6rem;font-size:1.12rem;color:#e9dcc8}
+  .stars{color:var(--gold);letter-spacing:.2em;font-size:1.1rem}
+  .rating{font-family:Verdana,Geneva,sans-serif;font-size:.85rem;color:#d8c8ae;margin:.35rem 0 1.8rem}
+  .hero-cta{display:inline-block;background:var(--tomato);color:#fff;text-decoration:none;font-family:Verdana,Geneva,sans-serif;
+    font-weight:bold;padding:.95rem 2rem;border-radius:999px;font-size:1rem}
+  .hero-cta:hover{background:var(--tomato-dark)}
+  .pizza-art{width:min(300px,70vw);height:auto;margin:2.2rem auto 0;display:block}
+  main{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+  section{padding:3.2rem 0 1rem}
+  h2{font-size:clamp(1.7rem,4.5vw,2.3rem);text-align:center;margin-bottom:.4rem}
+  .sub{text-align:center;color:var(--muted);max-width:36rem;margin:0 auto 2rem}
+  .rule{width:4.5rem;height:3px;background:var(--tomato);margin:.8rem auto 0;border-radius:2px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+  .card{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--tomato);
+    border-radius:.7rem;padding:1.5rem 1.4rem;box-shadow:0 2px 10px rgba(60,40,20,.06)}
+  .card:nth-child(2){border-top-color:var(--basil)}
+  .card:nth-child(3){border-top-color:var(--gold)}
+  .card h3{font-size:1.25rem;margin-bottom:.5rem}
+  .card p{color:#4c4036;font-size:.98rem}
+  .card .price{margin-top:.9rem;font-family:Verdana,Geneva,sans-serif;font-size:.8rem;color:var(--muted)}
+  .menu{background:var(--paper);border:1px solid var(--line);border-radius:.9rem;padding:2rem clamp(1.2rem,4vw,2.6rem)}
+  .menu h3{font-size:1.3rem;color:var(--tomato-dark);margin:1.4rem 0 .6rem}
+  .menu h3:first-child{margin-top:0}
+  .menu ul{list-style:none}
+  .menu li{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;border-bottom:1px dotted var(--line)}
+  .menu li:last-child{border-bottom:none}
+  .menu .dots{flex:1}
+  .menu .amt{font-family:Verdana,Geneva,sans-serif;font-size:.85rem;color:var(--muted);white-space:nowrap}
+  .note{font-size:.9rem;color:var(--muted);margin-top:1.2rem}
+  .split{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+  .panel{background:var(--coal);color:var(--cream);border-radius:.9rem;padding:1.8rem}
+  .panel h3{color:var(--gold);margin-bottom:.8rem;font-size:1.25rem}
+  .panel table{width:100%;border-collapse:collapse;font-size:.98rem}
+  .panel td{padding:.35rem 0;border-bottom:1px solid #37291f}
+  .panel td:last-child{text-align:right;white-space:nowrap}
+  .panel .closed{color:#e08a7d}
+  .panel a{color:var(--gold)}
+  .panel p{margin-bottom:.5rem}
+  .photo-ph{background:repeating-linear-gradient(45deg,#efe3cf,#efe3cf 14px,#e7d8bd 14px,#e7d8bd 28px);
+    border:2px dashed #c9b48c;border-radius:.9rem;min-height:180px;display:flex;align-items:center;
+    justify-content:center;text-align:center;color:#7a6748;font-family:Verdana,Geneva,sans-serif;
+    font-size:.85rem;padding:1.5rem}
+  footer{background:var(--coal);color:#cbb99e;margin-top:3.5rem;padding:2.4rem 1.25rem 6rem;text-align:center;font-size:.92rem}
+  footer .brand{color:var(--cream);margin-bottom:.6rem}
+  footer a{color:var(--gold)}
+  .sticky-call{position:fixed;left:0;right:0;bottom:0;background:var(--tomato);color:#fff;text-align:center;
+    padding:1rem;font-family:Verdana,Geneva,sans-serif;font-weight:bold;text-decoration:none;font-size:1.05rem;z-index:20}
+  @media(min-width:760px){.sticky-call{display:none}footer{padding-bottom:2.4rem}}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">DEMO-ENTWURF — Dies ist ein unverbindlicher Website-Entwurf, noch keine offizielle Website.</div>
+
+<header>
+  <div class="brand">Pizza<span>Mi</span> 3</div>
+  <nav>
+    <a href="#speisen">Speisen</a>
+    <a href="#karte">Karte</a>
+    <a href="#zeiten">Öffnungszeiten</a>
+    <a href="#kontakt">Kontakt</a>
+    <a class="call-btn" href="tel:+4927396018">☎ 02739 6018</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="kicker">Pizzeria · Wilnsdorf</div>
+  <h1>Pizza aus frischem Teig.<br><em>Italienisch, ehrlich, lecker.</em></h1>
+  <p>Bei PizzaMi 3 in der Mainzer Straße gibt es Pizza, Pasta, Schnitzel und frische Salate mit hausgemachten Dressings — zum Genießen vor Ort, zum Mitnehmen oder draußen an der frischen Luft.</p>
+  <div class="stars">★★★★★</div>
+  <div class="rating">4,8 Sterne bei über 240 Google-Bewertungen</div>
+  <a class="hero-cta" href="tel:+4927396018">Jetzt anrufen &amp; bestellen</a>
+  <svg class="pizza-art" viewBox="0 0 300 300" role="img" aria-label="Illustration einer Pizza">
+    <circle cx="150" cy="150" r="142" fill="#e8c07a"/>
+    <circle cx="150" cy="150" r="126" fill="#c0392b"/>
+    <circle cx="150" cy="150" r="118" fill="#f2c94c"/>
+    <circle cx="105" cy="100" r="22" fill="#a93226"/><circle cx="195" cy="92" r="22" fill="#a93226"/>
+    <circle cx="150" cy="165" r="22" fill="#a93226"/><circle cx="88" cy="185" r="20" fill="#a93226"/>
+    <circle cx="212" cy="190" r="20" fill="#a93226"/>
+    <ellipse cx="150" cy="105" rx="14" ry="8" fill="#3e6b3a" transform="rotate(-25 150 105)"/>
+    <ellipse cx="115" cy="215" rx="14" ry="8" fill="#3e6b3a" transform="rotate(20 115 215)"/>
+    <ellipse cx="205" cy="140" rx="14" ry="8" fill="#3e6b3a" transform="rotate(40 205 140)"/>
+    <ellipse cx="80" cy="140" rx="12" ry="7" fill="#3e6b3a" transform="rotate(-40 80 140)"/>
+  </svg>
+</div>
+
+<main>
+  <section id="speisen">
+    <h2>Unsere Küche</h2>
+    <div class="rule"></div>
+    <p class="sub">Kulinarische Vielfalt Italiens — freundlich serviert, mitten in Wilnsdorf.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>🍕 Pizza</h3>
+        <p>Aus frischem Teig gebacken — von der klassischen Margherita über Pepperoni bis zur vegetarischen Pizza.</p>
+        <p class="price">[Platzhalter: Preise &amp; Größen]</p>
+      </div>
+      <div class="card">
+        <h3>🍝 Pasta &amp; mehr</h3>
+        <p>Spaghetti Bolognese, Penne all’Arrabbiata, Tagliatelle in Sahnesauce — dazu Schnitzelgerichte für den großen Hunger.</p>
+        <p class="price">[Platzhalter: Preise]</p>
+      </div>
+      <div class="card">
+        <h3>🥗 Frische Salate</h3>
+        <p>Knackige Salate mit hausgemachten Dressings — leicht, frisch und genau richtig als Vorspeise oder Hauptgericht.</p>
+        <p class="price">[Platzhalter: Preise]</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="karte">
+    <h2>Ein Blick in die Karte</h2>
+    <div class="rule"></div>
+    <p class="sub">Eine Auswahl unserer Gerichte. Die vollständige Speisekarte mit allen Preisen folgt hier.</p>
+    <div class="menu">
+      <h3>Pizza</h3>
+      <ul>
+        <li><span>Margherita</span><span class="dots"></span><span class="amt">[Preis]</span></li>
+        <li><span>Pepperoni</span><span class="dots"></span><span class="amt">[Preis]</span></li>
+        <li><span>Vegetarische Pizza</span><span class="dots"></span><span class="amt">[Preis]</span></li>
+      </ul>
+      <h3>Pasta</h3>
+      <ul>
+        <li><span>Spaghetti Bolognese</span><span class="dots"></span><span class="amt">[Preis]</span></li>
+        <li><span>Penne all’Arrabbiata</span><span class="dots"></span><span class="amt">[Preis]</span></li>
+        <li><span>Tagliatelle in Sahnesauce</span><span class="dots"></span><span class="amt">[Preis]</span></li>
+      </ul>
+      <h3>Und außerdem</h3>
+      <ul>
+        <li><span>Schnitzelgerichte</span><span class="dots"></span><span class="amt">[Preis]</span></li>
+        <li><span>Frische Salate, hausgemachte Dressings</span><span class="dots"></span><span class="amt">[Preis]</span></li>
+      </ul>
+      <p class="note">[Platzhalter: vollständige Speisekarte, Allergene &amp; Zusatzstoffe werden vor Veröffentlichung ergänzt.]</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Gut zu wissen</h2>
+    <div class="rule"></div>
+    <p class="sub">Ob Mittagspause, Familienessen oder Feier — wir sind für Sie da.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>🥡 Zum Mitnehmen</h3>
+        <p>Einfach anrufen, bestellen und abholen — oder online zur Abholung vorbestellen.</p>
+      </div>
+      <div class="card">
+        <h3>☀️ Draußen sitzen</h3>
+        <p>Bei schönem Wetter genießen Sie Pizza und Pasta an unseren Außenplätzen.</p>
+      </div>
+      <div class="card">
+        <h3>🎉 Feiern &amp; Catering</h3>
+        <p>Catering und Hochzeitsfeiern sind bei uns möglich — sprechen Sie uns einfach an.</p>
+      </div>
+    </div>
+    <p class="note" style="text-align:center">Bezahlung: bar, Mastercard, VISA, EC-/Debitkarte und Maestro.</p>
+  </section>
+
+  <section>
+    <div class="photo-ph">[Platzhalter: Hier kommen echte Fotos von Pizza, Restaurant und Team hin.]</div>
+  </section>
+
+  <section id="zeiten">
+    <h2>Öffnungszeiten &amp; Kontakt</h2>
+    <div class="rule"></div>
+    <p class="sub">Wir freuen uns auf Ihren Besuch in Wilnsdorf.</p>
+    <div class="split">
+      <div class="panel">
+        <h3>Öffnungszeiten</h3>
+        <table>
+          <tr><td>Montag</td><td>11:30–14:30 · 17:00–22:00</td></tr>
+          <tr><td>Dienstag</td><td>11:30–14:30 · 17:00–22:00</td></tr>
+          <tr><td>Mittwoch</td><td class="closed">Ruhetag</td></tr>
+          <tr><td>Donnerstag</td><td>11:30–14:30 · 17:00–22:00</td></tr>
+          <tr><td>Freitag</td><td>11:30–14:30 · 17:00–22:00</td></tr>
+          <tr><td>Samstag</td><td>11:30–14:30 · 17:00–22:00</td></tr>
+          <tr><td>Sonntag</td><td>11:30–14:30 · 17:00–22:00</td></tr>
+        </table>
+      </div>
+      <div class="panel" id="kontakt">
+        <h3>Kontakt</h3>
+        <p><strong>PizzaMi 3</strong><br>Mainzer Straße 4<br>57234 Wilnsdorf</p>
+        <p>Telefon: <a href="tel:+4927396018">02739 6018</a></p>
+        <p>E-Mail: <a href="mailto:assunta8120@gmail.com">assunta8120@gmail.com</a></p>
+        <p>[Platzhalter: Anfahrt / Parken]</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="brand">Pizza<span style="color:#c0392b">Mi</span> 3</div>
+  <p>Mainzer Straße 4 · 57234 Wilnsdorf · <a href="tel:+4927396018">02739 6018</a></p>
+  <p style="margin-top:.8rem">[Platzhalter: Impressum &amp; Datenschutz werden vor Veröffentlichung ergänzt.]</p>
+  <p style="margin-top:.4rem">Demo-Entwurf — keine offizielle Website.</p>
+</footer>
+
+<a class="sticky-call" href="tel:+4927396018">☎ Jetzt anrufen: 02739 6018</a>
+
+</body>
+</html>

@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pizza Picchiapò St. Gallen — Pizza &amp; Catering (Demo-Entwurf)</title>
+<meta name="description" content="Demo-Entwurf: Pizza Picchiapò, Merkurstrasse 2, 9000 St. Gallen. Pizza al taglio, runde Pizzen, Panini, Calzone, Lasagne und Pasta — plus Catering mit mobilem Pizzaofen. 4,9 Sterne, 70 Bewertungen.">
+<style>
+  :root{
+    --green:#14342a; --green-2:#1c4a38; --ivory:#faf6ec; --ivory-2:#f3ecda;
+    --terra:#bc5527; --terra-dark:#9c431e; --ink:#22302a; --muted:#5d6a61;
+    --line:#ddd0b4; --gold:#c8a24a;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--ivory);line-height:1.65}
+  .sans{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+  h1,h2,h3{line-height:1.15;font-weight:700;color:var(--green)}
+  a{color:var(--terra-dark)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+  /* Demo notice */
+  .demo-bar{background:var(--terra);color:#fff7ee;text-align:center;
+    font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    font-size:.82rem;letter-spacing:.05em;padding:9px 16px}
+  .demo-bar strong{text-transform:uppercase;letter-spacing:.12em}
+
+  /* Top strip */
+  .topstrip{border-bottom:3px double var(--line);background:var(--ivory)}
+  .topstrip .wrap{display:flex;justify-content:space-between;align-items:center;
+    gap:14px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+  .topstrip .brand{font-size:1.05rem;letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+  .topstrip .brand em{color:var(--terra);font-style:normal}
+  .topstrip a.call{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    font-weight:700;text-decoration:none;border:1.5px solid var(--green);
+    color:var(--green);border-radius:999px;padding:8px 18px;font-size:.95rem}
+  .topstrip a.call:hover{background:var(--green);color:var(--ivory)}
+
+  /* Hero — framed, left-aligned, arch motif */
+  .hero{padding:38px 20px 54px}
+  .hero-frame{max-width:1040px;margin:0 auto;border:1px solid var(--gold);
+    outline:3px double var(--line);outline-offset:7px;background:var(--ivory);
+    padding:clamp(30px,6vw,60px)}
+  .hero-grid{display:grid;gap:36px;align-items:center}
+  @media(min-width:820px){.hero-grid{grid-template-columns:1.25fr .75fr}}
+  .kicker{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    text-transform:uppercase;letter-spacing:.3em;font-size:.76rem;color:var(--terra);
+    font-weight:700;margin-bottom:16px}
+  .hero h1{font-size:clamp(2.5rem,8vw,4.2rem);letter-spacing:.01em}
+  .hero h1 .accent{color:var(--terra)}
+  .hero .sub{font-size:clamp(1.05rem,3.2vw,1.28rem);color:var(--muted);
+    margin:18px 0 6px;max-width:540px}
+  .rating{display:inline-flex;align-items:center;gap:10px;margin:22px 0 30px;
+    border:1px solid var(--line);background:var(--ivory-2);border-radius:999px;
+    padding:9px 20px;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    font-size:.98rem;color:var(--green)}
+  .rating .stars{color:var(--gold);letter-spacing:.14em;font-size:1.05rem}
+  .btn{display:inline-block;background:var(--terra);color:#fff7ee;text-decoration:none;
+    font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-weight:700;
+    font-size:1.03rem;padding:15px 32px;border-radius:6px;
+    box-shadow:0 8px 22px rgba(156,67,30,.28);transition:transform .15s ease,background .15s ease}
+  .btn:hover{background:var(--terra-dark);transform:translateY(-2px)}
+  .btn-ghost{background:transparent;color:var(--green);border:2px solid var(--green);
+    box-shadow:none;margin-left:10px}
+  .btn-ghost:hover{background:var(--green);color:var(--ivory)}
+  .hero .addr{margin-top:26px;color:var(--muted);font-size:.96rem;
+    font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+  @media(max-width:560px){.btn{display:block;margin:0 auto 12px;max-width:340px;text-align:center}
+    .btn-ghost{margin-left:auto}.hero{text-align:left}}
+  .arch{width:100%;max-width:330px;margin:0 auto;display:block}
+
+  /* Sections */
+  section{padding:62px 0}
+  .eyebrow{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    text-transform:uppercase;letter-spacing:.28em;font-size:.74rem;color:var(--terra);
+    font-weight:700;margin-bottom:12px}
+  h2{font-size:clamp(1.7rem,5vw,2.4rem);margin-bottom:18px}
+  .lead{font-size:1.12rem;color:var(--muted);max-width:700px}
+  .lead + .lead{margin-top:14px}
+  .divider{display:flex;align-items:center;gap:14px;margin:0 auto;max-width:1040px;padding:0 20px}
+  .divider::before,.divider::after{content:"";flex:1;border-top:1px solid var(--line)}
+  .divider span{color:var(--gold);font-size:.8rem;letter-spacing:.5em}
+
+  /* Catering — dark green, prominent */
+  .catering{background:linear-gradient(165deg,var(--green-2),var(--green) 65%);color:#efe8d6}
+  .catering h2{color:#fff}
+  .catering .eyebrow{color:#e9b48c}
+  .catering .lead{color:#d8e2d4}
+  .catering-grid{display:grid;gap:36px;align-items:center}
+  @media(min-width:820px){.catering-grid{grid-template-columns:1.2fr .8fr}}
+  .catering .points{list-style:none;margin-top:26px;display:grid;gap:12px;
+    font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:1rem}
+  .catering .points li{padding-left:28px;position:relative}
+  .catering .points li::before{content:"◆";position:absolute;left:2px;color:var(--gold);font-size:.72rem;top:5px}
+  .catering .oven{width:100%;max-width:300px;margin:0 auto;display:block}
+  .placeholder{display:inline-block;background:#fff3d6;border:1.5px dashed var(--gold);
+    color:#7a5410;border-radius:8px;padding:2px 10px;font-size:.92rem;
+    font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-weight:600}
+  .catering .placeholder{background:rgba(255,243,214,.14);color:#f2d492}
+  .note{font-size:.88rem;color:var(--muted);margin-top:14px;
+    font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+  .catering .note{color:#b9c8b6}
+
+  /* Offer — menu card */
+  .menu-card{background:#fffdf6;border:1px solid var(--gold);
+    outline:3px double var(--line);outline-offset:6px;
+    padding:clamp(26px,5vw,48px);margin-top:36px}
+  .menu-row{display:flex;align-items:baseline;gap:14px;padding:16px 0;
+    border-bottom:1px solid var(--ivory-2)}
+  .menu-row:last-child{border-bottom:none}
+  .menu-row h3{font-size:1.22rem;white-space:nowrap}
+  .menu-row .dots{flex:1;border-bottom:2px dotted var(--line);transform:translateY(-4px)}
+  .menu-row p{color:var(--muted);font-size:.99rem;text-align:right;max-width:46%}
+  @media(max-width:560px){.menu-row{flex-direction:column;gap:2px}
+    .menu-row .dots{display:none}.menu-row p{text-align:left;max-width:none}}
+
+  /* Steps — numbered rows */
+  .steps{margin-top:34px;border-top:1px solid var(--line)}
+  .step{display:grid;gap:6px 26px;padding:24px 4px;border-bottom:1px solid var(--line)}
+  @media(min-width:720px){.step{grid-template-columns:74px 220px 1fr;align-items:baseline}}
+  .step .num{font-size:2rem;color:var(--terra);font-style:italic;line-height:1}
+  .step h3{font-size:1.16rem}
+  .step p{color:var(--muted);font-size:.99rem}
+
+  /* About */
+  .about-grid{display:grid;gap:30px;align-items:start}
+  @media(min-width:820px){.about-grid{grid-template-columns:1.3fr .7fr}}
+  .fact-box{border:1px solid var(--line);background:#fffdf6;border-radius:6px;padding:26px}
+  .fact-box dl{display:grid;gap:16px;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+  .fact-box dt{font-size:.74rem;text-transform:uppercase;letter-spacing:.22em;color:var(--terra);font-weight:700}
+  .fact-box dd{font-size:1.06rem;color:var(--green);margin-top:2px}
+
+  /* Contact */
+  .contact-card{border:1px solid var(--gold);outline:3px double var(--line);outline-offset:6px;
+    background:#fffdf6;padding:clamp(30px,6vw,52px);text-align:center}
+  .contact-card p{color:var(--muted);max-width:540px;margin:0 auto}
+  .big-phone{font-size:clamp(1.6rem,6vw,2.3rem);font-weight:700;margin:20px 0 26px}
+  .big-phone a{color:var(--green);text-decoration:none}
+  .contact-meta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:32px;
+    font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:.95rem;color:var(--muted)}
+  .contact-meta div{border:1px solid var(--line);background:var(--ivory);
+    border-radius:6px;padding:12px 18px}
+
+  footer.site{background:var(--green);color:#c4d2c2;padding:42px 20px;text-align:center;
+    font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:.88rem}
+  footer.site .name{color:#fff;font-family:Georgia,serif;font-size:1.25rem;margin-bottom:8px}
+  footer.site a{color:#e9b48c}
+  footer.site .placeholder{background:rgba(255,243,214,.14);color:#f2d492}
+</style>
+</head>
+<body>
+
+<div class="demo-bar"><strong>Demo-Entwurf</strong> — nicht die offizielle Website von Pizza Picchiapò</div>
+
+<div class="topstrip">
+  <div class="wrap">
+    <p class="brand">Pizza <em>Picchiapò</em> · St. Gallen</p>
+    <a class="call" href="tel:+41712231623">Anrufen: 071 223 16 23</a>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="hero-frame">
+    <div class="hero-grid">
+      <div>
+        <p class="kicker">Pizza &amp; Catering · St. Gallen</p>
+        <h1>Pizza <span class="accent">Picchiapò</span></h1>
+        <p class="sub">Pizza al taglio, runde Pizzen, Panini, Calzone,
+           Lasagne und Pasta in italienischer Tradition — und für Ihre
+           Veranstaltung: Catering mit mobilem Pizzaofen.</p>
+        <div class="rating">
+          <span class="stars">★★★★★</span>
+          <span><strong>4,9</strong> · 70 Bewertungen</span>
+        </div>
+        <div>
+          <a class="btn" href="tel:+41712231623">Anrufen: 071 223 16 23</a>
+          <a class="btn btn-ghost" href="#catering">Catering anfragen</a>
+        </div>
+        <p class="addr">Merkurstrasse 2 · 9000 St. Gallen</p>
+      </div>
+      <!-- Arched oven motif (inline SVG, no external images) -->
+      <svg class="arch" viewBox="0 0 300 360" aria-hidden="true">
+        <path d="M30 350 L30 150 A120 120 0 0 1 270 150 L270 350 Z" fill="#14342a"/>
+        <path d="M52 350 L52 156 A98 98 0 0 1 248 156 L248 350 Z" fill="#1c4a38"/>
+        <path d="M78 350 L78 196 A72 72 0 0 1 222 196 L222 350 Z" fill="#0d261e"/>
+        <ellipse cx="150" cy="330" rx="62" ry="12" fill="#bc5527" opacity=".55"/>
+        <path d="M118 332 Q104 292 132 268 Q136 296 150 282 Q152 252 168 236 Q172 276 186 292 Q196 312 182 332 Z" fill="#e08a3c"/>
+        <path d="M134 332 Q128 306 146 292 Q150 312 160 300 Q168 316 164 332 Z" fill="#f2c14e"/>
+        <circle cx="150" cy="168" r="52" fill="#f2c14e"/>
+        <circle cx="150" cy="168" r="52" fill="none" stroke="#c97b2d" stroke-width="9"/>
+        <circle cx="130" cy="150" r="11" fill="#bc5527"/>
+        <circle cx="170" cy="146" r="10" fill="#bc5527"/>
+        <circle cx="150" cy="186" r="11" fill="#bc5527"/>
+        <ellipse cx="122" cy="182" rx="10" ry="5.5" fill="#3d6b35" transform="rotate(-24 122 182)"/>
+        <ellipse cx="180" cy="180" rx="10" ry="5.5" fill="#3d6b35" transform="rotate(20 180 180)"/>
+        <path d="M30 350 L270 350" stroke="#c8a24a" stroke-width="4"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section class="catering" id="catering">
+  <div class="wrap">
+    <div class="catering-grid">
+      <div>
+        <p class="eyebrow">Catering mit mobilem Pizzaofen</p>
+        <h2>Der Pizzaofen kommt zu Ihrer Veranstaltung</h2>
+        <p class="lead">Für Firmenanlässe, Geburtstage und Feste bringen wir
+           unseren mobilen Pizzaofen mit — Pizza Picchiapò, direkt bei
+           Ihnen vor Ort.</p>
+        <ul class="points">
+          <li>Mobiler Pizzaofen für Ihre Veranstaltung</li>
+          <li>Pizza al taglio und runde Pizzen für Ihre Gäste</li>
+          <li>Anfrage und Beratung einfach per Telefon</li>
+        </ul>
+        <p style="margin-top:30px"><a class="btn" href="tel:+41712231623">Catering anfragen: 071 223 16 23</a></p>
+        <p class="note">Details wie Mindestgästezahl, Einzugsgebiet und Preise:
+          <span class="placeholder">[Catering-Details]</span></p>
+      </div>
+      <!-- Mobile oven motif (inline SVG) -->
+      <svg class="oven" viewBox="0 0 300 260" aria-hidden="true">
+        <path d="M60 200 L60 110 A90 90 0 0 1 240 110 L240 200 Z" fill="#faf6ec"/>
+        <path d="M88 200 L88 128 A62 62 0 0 1 212 128 L212 200 Z" fill="#14342a"/>
+        <ellipse cx="150" cy="192" rx="46" ry="9" fill="#bc5527" opacity=".6"/>
+        <path d="M126 194 Q118 166 138 150 Q142 170 150 160 Q154 138 164 128 Q168 156 176 168 Q182 182 174 194 Z" fill="#e08a3c"/>
+        <path d="M140 194 Q136 176 148 166 Q152 180 158 172 Q164 184 160 194 Z" fill="#f2c14e"/>
+        <rect x="196" y="34" width="18" height="52" rx="4" fill="#bc5527"/>
+        <circle cx="205" cy="24" r="9" fill="#efe8d6" opacity=".75"/>
+        <circle cx="218" cy="12" r="7" fill="#efe8d6" opacity=".5"/>
+        <rect x="44" y="200" width="212" height="12" rx="4" fill="#bc5527"/>
+        <circle cx="96" cy="230" r="17" fill="#0d261e"/><circle cx="96" cy="230" r="7" fill="#c8a24a"/>
+        <circle cx="204" cy="230" r="17" fill="#0d261e"/><circle cx="204" cy="230" r="7" fill="#c8a24a"/>
+        <path d="M256 206 L288 222" stroke="#c8a24a" stroke-width="6" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Unser Angebot</p>
+    <h2>Italienische Tradition in St. Gallen</h2>
+    <p class="lead">Von der Pizza al taglio bis zur Pasta: Bei Pizza
+       Picchiapò finden Sie die Klassiker der italienischen Küche an der
+       Merkurstrasse 2.</p>
+    <div class="menu-card">
+      <div class="menu-row">
+        <h3>Pizza al taglio</h3><span class="dots"></span>
+        <p>Pizza vom Blech, stückweise geschnitten</p>
+      </div>
+      <div class="menu-row">
+        <h3>Runde Pizzen</h3><span class="dots"></span>
+        <p>Der Klassiker, rund gebacken</p>
+      </div>
+      <div class="menu-row">
+        <h3>Panini</h3><span class="dots"></span>
+        <p>Italienische Sandwiches</p>
+      </div>
+      <div class="menu-row">
+        <h3>Calzone</h3><span class="dots"></span>
+        <p>Gefaltete, gefüllte Pizza</p>
+      </div>
+      <div class="menu-row">
+        <h3>Lasagne</h3><span class="dots"></span>
+        <p>Aus der italienischen Küche</p>
+      </div>
+      <div class="menu-row">
+        <h3>Pasta</h3><span class="dots"></span>
+        <p>In italienischer Tradition</p>
+      </div>
+    </div>
+    <p class="note">Aktuelle Sorten und Preise:
+      <span class="placeholder">[Speisekarte / Preise]</span></p>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"><span>◆ ◆ ◆</span></div>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Pizza al taglio</p>
+    <h2>So funktioniert es</h2>
+    <p class="lead">«Al taglio» heisst «am Schnitt»: Die Pizza wird auf
+       grossen Blechen gebacken und stückweise verkauft — Sie wählen
+       einfach, worauf Sie Lust haben.</p>
+    <div class="steps">
+      <div class="step">
+        <span class="num">1.</span>
+        <h3>Aussuchen</h3>
+        <p>Werfen Sie einen Blick auf die Bleche und wählen Sie Ihre
+           Lieblingssorte.</p>
+      </div>
+      <div class="step">
+        <span class="num">2.</span>
+        <h3>Stück wählen</h3>
+        <p>Sie bestimmen die Grösse Ihres Stücks — vom kleinen Hunger bis
+           zur ganzen Mahlzeit.</p>
+      </div>
+      <div class="step">
+        <span class="num">3.</span>
+        <h3>Geniessen</h3>
+        <p>Frisch geschnitten und bereit zum Geniessen.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"><span>◆ ◆ ◆</span></div>
+
+<section>
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <p class="eyebrow">Über uns</p>
+        <h2>Seit 2011 inhabergeführt</h2>
+        <p class="lead">Pizza Picchiapò ist seit 2011 als Einzelunternehmen
+           eingetragen — ein inhabergeführter Betrieb an der Merkurstrasse 2
+           in St. Gallen.</p>
+        <p class="lead">Ob Pizza al taglio für zwischendurch, Pasta in
+           italienischer Tradition oder Catering mit mobilem Pizzaofen für
+           Ihre Veranstaltung: Rufen Sie uns an, wir beraten Sie gerne.</p>
+        <p class="note">Fotos von Lokal, Ofen und Speisen:
+          <span class="placeholder">[Fotos]</span></p>
+      </div>
+      <div class="fact-box">
+        <dl>
+          <div><dt>Inhaber</dt><dd>Valentino Francini</dd></div>
+          <div><dt>Seit</dt><dd>2011</dd></div>
+          <div><dt>Bewertung</dt><dd>4,9 ★ · 70 Bewertungen</dd></div>
+          <div><dt>Adresse</dt><dd>Merkurstrasse 2, 9000 St. Gallen</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt" style="padding-top:10px">
+  <div class="wrap">
+    <div class="contact-card">
+      <p class="eyebrow">Besuch &amp; Kontakt</p>
+      <h2>Wir freuen uns auf Ihren Anruf</h2>
+      <p>Merkurstrasse 2, 9000 St. Gallen — für Fragen und
+         Catering-Anfragen erreichen Sie uns am schnellsten per Telefon.</p>
+      <p class="big-phone"><a href="tel:+41712231623">071 223 16 23</a></p>
+      <a class="btn" href="tel:+41712231623">Jetzt anrufen</a>
+      <div class="contact-meta">
+        <div>Öffnungszeiten<br><span class="placeholder">[Öffnungszeiten]</span></div>
+        <div>E-Mail<br><span class="placeholder">[E-Mail-Adresse]</span></div>
+        <div>Fotos<br><span class="placeholder">[Fotos vom Lokal]</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <p class="name">Pizza Picchiapò</p>
+  <p>Merkurstrasse 2 · 9000 St. Gallen · <a href="tel:+41712231623">071 223 16 23</a></p>
+  <p style="margin-top:16px"><span class="placeholder">[Impressum]</span>
+     &nbsp;<span class="placeholder">[Datenschutz]</span></p>
+  <p style="margin-top:16px">Demo-Entwurf — nicht die offizielle Website von Pizza Picchiapò.</p>
+</footer>
+
+</body>
+</html>

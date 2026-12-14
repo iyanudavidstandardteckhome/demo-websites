@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cano's Kebap House Basel — Kebap, Döner, Pizza</title>
+<meta name="description" content="Cano's Kebap House an der Rosentalstrasse 25 in Basel: Döner, Dürüm, Lahmacun, Pide und Pizza zum Mitnehmen. 4,8 Sterne bei 312 Google-Bewertungen.">
+<style>
+  :root{
+    --ink:#1c1710; --char:#241c12; --cream:#fdf6ea; --paper:#fffaf0;
+    --amber:#e8960c; --amber-dark:#c57600; --red:#b33a1e; --muted:#6f6152;
+    --line:#e8dcc6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55}
+  .demo-bar{background:var(--red);color:#fff;text-align:center;font-weight:700;font-size:.85rem;padding:.55rem 1rem;letter-spacing:.02em}
+  header{background:linear-gradient(160deg,var(--char) 0%,#3a2a16 100%);color:var(--cream);padding:2.6rem 1.25rem 2.2rem;text-align:center}
+  .flame{width:54px;height:54px;margin:0 auto .8rem;display:block}
+  header h1{font-size:2.3rem;line-height:1.1;letter-spacing:.01em;text-transform:uppercase}
+  header h1 .accent{color:var(--amber)}
+  .tagline{margin-top:.5rem;font-size:1.05rem;color:#f3e3c2}
+  .rating{display:inline-block;margin-top:1.1rem;background:rgba(255,255,255,.08);border:1px solid rgba(232,150,12,.55);border-radius:999px;padding:.4rem 1rem;font-weight:700}
+  .rating .stars{color:var(--amber);letter-spacing:.12em}
+  .cta-row{margin-top:1.4rem;display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;text-decoration:none;font-weight:800;border-radius:999px;padding:.85rem 1.6rem;font-size:1rem}
+  .btn-call{background:var(--amber);color:#241c12}
+  .btn-call:active{background:var(--amber-dark)}
+  .btn-ghost{border:2px solid var(--amber);color:var(--amber)}
+  main{max-width:880px;margin:0 auto;padding:0 1.25rem}
+  section{padding:2.2rem 0 0}
+  h2{font-size:1.55rem;text-transform:uppercase;letter-spacing:.02em;margin-bottom:.4rem}
+  h2::after{content:"";display:block;width:56px;height:4px;background:var(--amber);border-radius:2px;margin-top:.45rem}
+  .lead{color:var(--muted);margin:.7rem 0 1.2rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}
+  .card svg{width:40px;height:40px;margin-bottom:.5rem}
+  .card h3{font-size:1rem}
+  .card p{font-size:.88rem;color:var(--muted);margin-top:.25rem}
+  .placeholder{border:2px dashed var(--amber);border-radius:14px;padding:1rem;text-align:center;color:var(--muted);background:#fff8ea;margin-top:1rem;font-size:.95rem}
+  .why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.8rem}
+  .why .card{text-align:left}
+  .why .big{font-size:1.9rem;font-weight:900;color:var(--amber-dark)}
+  table.hours{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  table.hours td{padding:.65rem 1rem;border-bottom:1px solid var(--line)}
+  table.hours tr:last-child td{border-bottom:none}
+  table.hours td:last-child{text-align:right;font-weight:700}
+  .contact{background:var(--char);color:var(--cream);border-radius:18px;padding:1.6rem;margin-bottom:2.4rem}
+  .contact h2{color:#fff}
+  .contact a{color:var(--amber);font-weight:700;text-decoration:none}
+  .contact p{margin:.45rem 0}
+  footer{background:var(--ink);color:#cbbfa8;text-align:center;padding:1.6rem 1.25rem;font-size:.9rem}
+  footer .demo-note{color:#fff;font-weight:700;margin-bottom:.5rem}
+  .call-fab{position:fixed;right:1rem;bottom:1rem;background:var(--amber);color:#241c12;font-weight:900;text-decoration:none;border-radius:999px;padding:.9rem 1.4rem;box-shadow:0 6px 18px rgba(0,0,0,.28)}
+  @media(min-width:700px){.call-fab{display:none}header h1{font-size:3.1rem}}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">Demo-Entwurf — nicht die offizielle Website</div>
+
+<header>
+  <svg class="flame" viewBox="0 0 64 64" aria-hidden="true"><path fill="#e8960c" d="M32 3c3 9-6 13-6 21a6 6 0 0 0 12 0c0-3-1-5-2-7 6 3 10 9 10 16a14 14 0 1 1-28 0C18 20 28 13 32 3z"/><path fill="#b33a1e" d="M32 26c2 4-3 6-3 10a3.5 3.5 0 0 0 7 0c0-4-3-6-4-10z"/></svg>
+  <h1>Cano's <span class="accent">Kebap</span> House</h1>
+  <p class="tagline">Kebap · Döner · Pizza — Rosentalstrasse, Basel</p>
+  <div class="rating"><span class="stars">★★★★★</span> 4,8 · 312 Google-Bewertungen</div>
+  <div class="cta-row">
+    <a class="btn btn-call" href="tel:+41765155978">Anrufen: 076 515 59 78</a>
+    <a class="btn btn-ghost" href="#angebot">Angebot ansehen</a>
+  </div>
+</header>
+
+<main>
+  <section id="angebot">
+    <h2>Unser Angebot</h2>
+    <p class="lead">Schnellimbiss und Take-Away gleich bei der Messe Basel — frisch zubereitet, zum Mitnehmen.</p>
+    <div class="grid">
+      <div class="card">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path fill="#e8960c" d="M14 12h36l-4 34a8 8 0 0 1-8 7h-12a8 8 0 0 1-8-7z"/><path fill="#b33a1e" d="M14 12h36l-1 9H15z"/></svg>
+        <h3>Döner Kebab</h3><p>Auch als Dürüm, Box oder Teller</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="34" rx="24" ry="16" fill="#f0c169"/><circle cx="24" cy="30" r="4" fill="#b33a1e"/><circle cx="38" cy="38" r="4" fill="#b33a1e"/><circle cx="42" cy="27" r="3" fill="#7a9a3d"/></svg>
+        <h3>Lahmacun</h3><p>Dünn, würzig, frisch aus dem Ofen</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path fill="#f0c169" d="M8 44c8-16 40-16 48 0-8 6-40 6-48 0z"/><path fill="#b33a1e" d="M16 40c10-9 22-9 32 0-10 4-22 4-32 0z"/></svg>
+        <h3>Pide</h3><p>Türkisches Fladenbrot, gefüllt</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="24" fill="#f0c169"/><circle cx="32" cy="32" r="19" fill="#e8a13c"/><circle cx="24" cy="26" r="4" fill="#b33a1e"/><circle cx="40" cy="30" r="4" fill="#b33a1e"/><circle cx="31" cy="41" r="4" fill="#b33a1e"/></svg>
+        <h3>Pizza &amp; Calzone</h3><p>Zum Beispiel Pizza Döner</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path fill="#7a9a3d" d="M32 6C20 16 14 26 14 38a18 18 0 0 0 36 0C50 26 44 16 32 6z"/><path fill="#fdf6ea" d="M32 16v34" stroke="#fdf6ea" stroke-width="3"/></svg>
+        <h3>Vegetarisch</h3><p>Auch ohne Fleisch gut versorgt</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="22" width="40" height="26" rx="4" fill="#e8960c"/><path fill="#b33a1e" d="M12 22l8-10h24l8 10z"/></svg>
+        <h3>Box &amp; Teller</h3><p>Satt werden, ohne lang zu warten</p>
+      </div>
+    </div>
+    <div class="placeholder">[Speisekarte / Preise — hier kommen Ihre echten Gerichte und Preise hin]</div>
+  </section>
+
+  <section>
+    <h2>Warum Cano's?</h2>
+    <p class="lead">Ein inhabergeführter Imbiss im Kleinbasel — von Gästen top bewertet.</p>
+    <div class="why">
+      <div class="card"><div class="big">4,8 ★</div><p>312 Google-Bewertungen sprechen für sich.</p></div>
+      <div class="card"><div class="big">Bei der Messe</div><p>Rosentalstrasse 25 — wenige Schritte von Messe Basel und Art Basel.</p></div>
+      <div class="card"><div class="big">Take-Away</div><p>Anrufen, bestellen, abholen: <a href="tel:+41765155978" style="color:var(--amber-dark);font-weight:700">076 515 59 78</a></p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Öffnungszeiten</h2>
+    <p class="lead">[Öffnungszeiten bestätigen — Entwurf]</p>
+    <table class="hours">
+      <tr><td>Montag</td><td>11:00 – 22:00</td></tr>
+      <tr><td>Dienstag</td><td>10:00 – 22:00</td></tr>
+      <tr><td>Mittwoch</td><td>11:00 – 22:00</td></tr>
+      <tr><td>Donnerstag</td><td>11:00 – 22:00</td></tr>
+      <tr><td>Freitag</td><td>11:00 – 22:00</td></tr>
+      <tr><td>Samstag</td><td>11:00 – 22:00</td></tr>
+      <tr><td>Sonntag</td><td>geschlossen</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <div class="contact">
+      <h2>Standort &amp; Kontakt</h2>
+      <p><strong>Cano's Kebap House</strong><br>Rosentalstrasse 25<br>4058 Basel</p>
+      <p>Telefon: <a href="tel:+41765155978">076 515 59 78</a></p>
+      <p>E-Mail: <a href="mailto:mesutneslihan91@gmail.com">mesutneslihan91@gmail.com</a></p>
+      <p>[Fotos von Laden und Essen]</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p class="demo-note">Demo-Entwurf — nicht die offizielle Website</p>
+  <p>Cano's Kebap House · Rosentalstrasse 25 · 4058 Basel</p>
+  <p>[Impressum] · [Datenschutz]</p>
+</footer>
+
+<a class="call-fab" href="tel:+41765155978">Anrufen</a>
+
+</body>
+</html>

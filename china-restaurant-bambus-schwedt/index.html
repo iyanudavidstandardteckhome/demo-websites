@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>China Restaurant Bambus — Schwedt/Oder | Buffet, Catering, chinesische Küche</title>
+<meta name="description" content="China Restaurant Bambus in Schwedt/Oder: chinesische Küche, Buffet freitags und samstags, Catering ab 10 Personen. Berlinerstraße 53.">
+<style>
+  :root{
+    --green:#14342a; --green2:#1d4a3a; --gold:#c9a24b; --gold-soft:#e6cf9a;
+    --red:#a63a2e; --paper:#f7f2e7; --paper2:#efe5d2; --ink:#26302a; --muted:#71806f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Palatino Linotype',Palatino,Georgia,serif;color:var(--ink);
+    background:var(--paper);line-height:1.6}
+  .demo-bar{background:var(--gold);color:#3d2f0d;text-align:center;
+    font-family:'Helvetica Neue',Arial,sans-serif;font-size:.85rem;font-weight:700;
+    padding:.55rem 1rem;letter-spacing:.02em}
+  header{position:relative;background:linear-gradient(160deg,var(--green2),var(--green) 70%);
+    color:var(--paper);text-align:center;padding:3.4rem 1.25rem 2.8rem;overflow:hidden}
+  .bamboo{position:absolute;top:0;height:100%;opacity:.16;pointer-events:none}
+  .bamboo.left{left:-8px}.bamboo.right{right:-8px;transform:scaleX(-1)}
+  .seal{display:inline-flex;align-items:center;justify-content:center;width:58px;height:58px;
+    border:2px solid var(--gold);border-radius:50%;color:var(--gold-soft);
+    font-size:1.7rem;margin-bottom:.9rem;background:rgba(201,162,75,.08)}
+  .kicker{font-family:'Helvetica Neue',Arial,sans-serif;letter-spacing:.32em;
+    text-transform:uppercase;font-size:.72rem;color:var(--gold-soft);font-weight:700}
+  h1{font-size:clamp(2.3rem,8vw,3.9rem);line-height:1.08;font-weight:600;margin:.4rem 0 .45rem}
+  h1 .bambus{color:var(--gold-soft);font-style:italic}
+  .tagline{font-style:italic;font-size:clamp(1.02rem,3.4vw,1.25rem);color:#d9e2d4}
+  .proof{display:inline-flex;align-items:center;gap:.5rem;margin:1.4rem auto 0;
+    background:rgba(247,242,231,.07);border:1px solid rgba(201,162,75,.6);
+    border-radius:999px;padding:.5rem 1.1rem;
+    font-family:'Helvetica Neue',Arial,sans-serif;font-size:.95rem}
+  .proof .stars{color:var(--gold);letter-spacing:.15em}
+  .call-btn{display:inline-block;margin-top:1.5rem;background:var(--red);
+    color:#fff;text-decoration:none;font-family:'Helvetica Neue',Arial,sans-serif;
+    font-weight:800;font-size:1.08rem;padding:.95rem 2.1rem;border-radius:999px;
+    box-shadow:0 6px 22px rgba(0,0,0,.35)}
+  .hero-meta{margin-top:1rem;font-family:'Helvetica Neue',Arial,sans-serif;
+    font-size:.9rem;color:#b9c8b2}
+  section{max-width:880px;margin:0 auto;padding:2.6rem 1.25rem}
+  h2{font-size:clamp(1.65rem,5.5vw,2.2rem);font-weight:600;margin-bottom:.4rem;color:var(--green)}
+  h2::after{content:"";display:block;width:64px;height:3px;background:var(--gold);
+    border-radius:2px;margin-top:.55rem}
+  .lead{font-size:1.08rem;color:#42503f;max-width:43rem}
+  .badges{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.2rem}
+  .badge{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:.85rem;
+    background:var(--green);color:var(--gold-soft);border-radius:999px;padding:.42rem .95rem}
+  .badge.alt{background:transparent;color:var(--red);border:2px solid var(--red)}
+  .feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:1rem;margin-top:1.6rem}
+  .feature{background:#fff;border:1px solid #e2d5b8;border-radius:14px;
+    padding:1.5rem 1.4rem;box-shadow:0 3px 12px rgba(40,60,40,.07)}
+  .feature .icon{width:44px;height:44px;margin-bottom:.6rem}
+  .feature h3{font-size:1.35rem;color:var(--green);margin-bottom:.35rem}
+  .feature p{font-size:.99rem;color:#4c5a48}
+  .feature .big{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:800;
+    color:var(--red);font-size:1.15rem;margin-top:.7rem}
+  .feature .small{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.88rem;color:var(--muted)}
+  .menu-list{margin-top:1.4rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.8rem}
+  .menu-item{background:var(--paper2);border-left:4px solid var(--gold);
+    border-radius:8px;padding:.95rem 1.1rem}
+  .menu-item h3{font-size:1.12rem;color:var(--green)}
+  .menu-item p{font-size:.94rem;color:#55634f}
+  .dark{background:var(--green);color:var(--paper)}
+  .dark h2{color:var(--paper)}
+  .dark .lead{color:#c4d2bd}
+  .hours{width:100%;border-collapse:collapse;margin-top:1.4rem;
+    font-family:'Helvetica Neue',Arial,sans-serif;font-size:1rem}
+  .hours td{padding:.65rem .4rem;border-bottom:1px solid rgba(247,242,231,.16)}
+  .hours td:last-child{text-align:right;font-weight:700;color:var(--gold-soft)}
+  .note{margin-top:1.2rem;background:rgba(201,162,75,.12);
+    border:1px dashed rgba(201,162,75,.65);border-radius:10px;padding:.9rem 1.1rem;
+    font-family:'Helvetica Neue',Arial,sans-serif;font-size:.95rem}
+  .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:1rem;margin-top:1.6rem}
+  .contact-card{background:#fff;border:1px solid #e2d5b8;border-radius:12px;padding:1.25rem}
+  .contact-card h3{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.8rem;
+    letter-spacing:.22em;text-transform:uppercase;color:var(--red);margin-bottom:.5rem}
+  .contact-card a{color:var(--ink);font-weight:700;text-decoration:none;
+    border-bottom:2px solid var(--gold)}
+  .placeholder{color:var(--muted);font-style:italic;font-size:.92rem}
+  footer{background:#0e2820;color:#9db3a0;text-align:center;
+    padding:2rem 1.25rem 2.4rem;font-family:'Helvetica Neue',Arial,sans-serif;font-size:.88rem}
+  footer .demo-note{color:var(--gold-soft);font-weight:700;margin-bottom:.6rem}
+  footer a{color:#9db3a0}
+  .sticky-call{position:fixed;left:0;right:0;bottom:0;background:var(--red);
+    color:#fff;text-align:center;text-decoration:none;font-weight:800;
+    font-family:'Helvetica Neue',Arial,sans-serif;font-size:1.05rem;padding:1rem;
+    box-shadow:0 -4px 18px rgba(0,0,0,.25)}
+  @media(min-width:720px){.sticky-call{display:none}}
+  body{padding-bottom:3.6rem}
+  @media(min-width:720px){body{padding-bottom:0}}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">Demo-Entwurf — dies ist nicht die offizielle Website des China Restaurant Bambus.</div>
+
+<header>
+  <svg class="bamboo left" viewBox="0 0 60 400" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="14" y="0" width="9" height="400" fill="#c9a24b"/>
+    <rect x="12" y="70" width="13" height="5" fill="#14342a"/><rect x="12" y="160" width="13" height="5" fill="#14342a"/>
+    <rect x="12" y="250" width="13" height="5" fill="#14342a"/><rect x="12" y="340" width="13" height="5" fill="#14342a"/>
+    <rect x="38" y="0" width="7" height="400" fill="#c9a24b"/>
+    <rect x="36" y="110" width="11" height="5" fill="#14342a"/><rect x="36" y="210" width="11" height="5" fill="#14342a"/>
+    <rect x="36" y="310" width="11" height="5" fill="#14342a"/>
+  </svg>
+  <svg class="bamboo right" viewBox="0 0 60 400" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="14" y="0" width="9" height="400" fill="#c9a24b"/>
+    <rect x="12" y="70" width="13" height="5" fill="#14342a"/><rect x="12" y="160" width="13" height="5" fill="#14342a"/>
+    <rect x="12" y="250" width="13" height="5" fill="#14342a"/><rect x="12" y="340" width="13" height="5" fill="#14342a"/>
+    <rect x="38" y="0" width="7" height="400" fill="#c9a24b"/>
+    <rect x="36" y="110" width="11" height="5" fill="#14342a"/><rect x="36" y="210" width="11" height="5" fill="#14342a"/>
+    <rect x="36" y="310" width="11" height="5" fill="#14342a"/>
+  </svg>
+  <div class="seal" aria-hidden="true">竹</div>
+  <p class="kicker">Chinesische Küche · Schwedt/Oder</p>
+  <h1>China Restaurant <span class="bambus">Bambus</span></h1>
+  <p class="tagline">Wer die Esskultur eines fremden Landes erlebt, erhält einen
+  tiefen Einblick in die Lebensweise dieses Volkes.</p>
+  <div class="proof"><span class="stars">★★★★★</span><span><strong>4,9</strong> bei 57 Google-Bewertungen</span></div>
+  <br>
+  <a class="call-btn" href="tel:+493332836610">☎ Reservieren: 03332 836610</a>
+  <p class="hero-meta">Berlinerstraße 53 · 16303 Schwedt/Oder · kostenlose Kundenparkplätze vor dem Haus</p>
+</header>
+
+<section>
+  <h2>Willkommen im Bambus</h2>
+  <p class="lead">Bei uns findet wirklich jeder etwas Passendes: Neben den
+  Klassikern der chinesischen Küche bieten wir vegetarische und vegane
+  Speisen — auch Liebhaber glutenfreier und laktosefreier Gerichte sind
+  bei uns bestens aufgehoben. Unser Restaurant erreichen Sie barrierefrei,
+  für Ihre Feierlichkeiten steht ein separater Raum bereit, und Ihre
+  Haustiere sind bei uns willkommen. <span class="placeholder">[Fotos und
+  Begrüßungstext der Inhaber folgen hier.]</span></p>
+  <div class="badges">
+    <span class="badge">Vegetarisch &amp; vegan</span>
+    <span class="badge">Gluten- &amp; laktosefrei möglich</span>
+    <span class="badge">Barrierefrei</span>
+    <span class="badge">Hunde willkommen</span>
+    <span class="badge alt">4,9 ★ bei Google</span>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <h2>Buffet &amp; Catering</h2>
+  <div class="feature-grid">
+    <div class="feature">
+      <svg class="icon" viewBox="0 0 44 44" aria-hidden="true">
+        <path d="M6 30 a16 12 0 0 1 32 0 Z" fill="#c9a24b"/>
+        <rect x="4" y="30" width="36" height="3.5" rx="1.75" fill="#14342a"/>
+        <circle cx="22" cy="16" r="3" fill="#a63a2e"/>
+        <path d="M14 12 q2 -3 0 -6 M22 11 q2 -3 0 -6 M30 12 q2 -3 0 -6" stroke="#71806f" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+      </svg>
+      <h3>Wochenend-Buffet</h3>
+      <p>Jeden Freitag und Samstag laden wir zum Buffet — eine köstliche
+      Auswahl aus unserer Küche, so viel Sie mögen.</p>
+      <p class="big">Fr &amp; Sa · 17:30 – 21:00 Uhr</p>
+      <p class="small">Erwachsene 13,90 € · Kinder (4–10 J.) 8,90 €</p>
+    </div>
+    <div class="feature">
+      <svg class="icon" viewBox="0 0 44 44" aria-hidden="true">
+        <rect x="6" y="18" width="32" height="18" rx="3" fill="#14342a"/>
+        <rect x="6" y="18" width="32" height="6" rx="3" fill="#c9a24b"/>
+        <path d="M22 18 v-4 a5 5 0 0 1 10 0 M22 18 v-4 a5 5 0 0 0 -10 0" stroke="#a63a2e" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+      </svg>
+      <h3>Catering für Selbstabholer</h3>
+      <p>Für Geburtstagsfeier, Familienfeier oder Jugendweihe: unser
+      Catering-Service ab 10 Personen — einfach anfragen und abholen.</p>
+      <p class="big">Ab 10 Personen</p>
+      <p class="small">Anfragen gern telefonisch: <a href="tel:+493332836610" style="color:inherit;font-weight:700">03332 836610</a></p>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <h2>Aus unserer Küche</h2>
+  <p class="lead">Die vollständige Speisekarte mit Preisen folgt in Kürze —
+  hier ein Vorgeschmack auf unsere Richtungen.</p>
+  <div class="menu-list">
+    <div class="menu-item"><h3>Chinesische Klassiker</h3>
+      <p>Traditionelle Gerichte, frisch zubereitet. <span class="placeholder">[Details folgen]</span></p></div>
+    <div class="menu-item"><h3>Vegetarisch &amp; vegan</h3>
+      <p>Leicht, gesund und voller Geschmack — auch gluten- und laktosefrei.</p></div>
+    <div class="menu-item"><h3>Fisch &amp; Meeresfrüchte</h3>
+      <p>Für Liebhaber des Meeres, dazu knackige Salate.</p></div>
+    <div class="menu-item"><h3>Mittag &amp; Abend</h3>
+      <p>Zur Mittagszeit und am Abend — auch zum Mitnehmen.</p></div>
+  </div>
+</section>
+
+<div class="dark">
+  <section>
+    <h2>Öffnungszeiten</h2>
+    <p class="lead">Kurzfristige Reservierungen bitte telefonisch —
+    Online-Reservierungen beantworten wir innerhalb von 24 Stunden.</p>
+    <table class="hours">
+      <tr><td>Montag – Mittwoch</td><td>11:30 – 15:00 &amp; 17:30 – 22:00 Uhr</td></tr>
+      <tr><td>Donnerstag</td><td>Ruhetag</td></tr>
+      <tr><td>Freitag</td><td>11:30 – 15:00 &amp; 17:30 – 22:00 Uhr</td></tr>
+      <tr><td>Samstag &amp; Sonntag</td><td>11:30 – 22:00 Uhr</td></tr>
+    </table>
+    <p class="note">Zahlung: bar, EC-Karte, Mastercard und VISA.
+    <span class="placeholder">[Donnerstag-Ruhetag bitte bestätigen.]</span></p>
+  </section>
+</div>
+
+<section>
+  <h2>So finden Sie uns</h2>
+  <div class="contact-grid">
+    <div class="contact-card">
+      <h3>Adresse</h3>
+      <p>China Restaurant Bambus<br>Berlinerstraße 53<br>16303 Schwedt/Oder</p>
+      <p class="placeholder">Kostenlose Kundenparkplätze vor dem Restaurant.</p>
+    </div>
+    <div class="contact-card">
+      <h3>Telefon</h3>
+      <p><a href="tel:+493332836610">03332 836610</a><br>
+      <span class="placeholder">Einfach antippen und reservieren.</span></p>
+    </div>
+    <div class="contact-card">
+      <h3>E-Mail</h3>
+      <p><a href="mailto:joliexu802@yahoo.de">joliexu802@yahoo.de</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p class="demo-note">Demo-Entwurf — nicht die offizielle Website. Alle Angaben ohne Gewähr.</p>
+  <p>China Restaurant Bambus · Berlinerstraße 53 · 16303 Schwedt/Oder</p>
+  <p style="margin-top:.5rem"><a href="#">Impressum</a> · <a href="#">Datenschutz</a>
+  <span class="placeholder">[Platzhalter]</span></p>
+</footer>
+
+<a class="sticky-call" href="tel:+493332836610">☎ 03332 836610 anrufen</a>
+
+</body>
+</html>

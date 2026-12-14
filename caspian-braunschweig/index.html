@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caspian — Persisches Restaurant in Braunschweig (Demo-Entwurf)</title>
+<meta name="description" content="Demo-Entwurf: Caspian, persisches Restaurant und Catering in Braunschweig. Familiensache mit Wurzeln in Mazandaran am Kaspischen Meer.">
+<style>
+  :root{
+    --petrol:#0d3b3e; --petrol-deep:#082a2c; --saffron:#e0a32e;
+    --sand:#f6efe3; --sand-dim:#e9dcc3; --ink:#22302e; --muted:#5c6b67;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--sand);line-height:1.6}
+  .demo-bar{background:var(--saffron);color:#3a2a05;text-align:center;
+    font-family:Verdana,Geneva,sans-serif;font-size:.8rem;font-weight:bold;
+    letter-spacing:.04em;padding:.55rem 1rem}
+  header{background:linear-gradient(160deg,var(--petrol) 0%,var(--petrol-deep) 100%);
+    color:var(--sand);text-align:center;padding:3.2rem 1.25rem 2.6rem;position:relative;overflow:hidden}
+  header .stars{position:absolute;inset:0;opacity:.14;pointer-events:none}
+  header .inner{position:relative}
+  .eyebrow{font-family:Verdana,Geneva,sans-serif;font-size:.75rem;letter-spacing:.32em;
+    text-transform:uppercase;color:var(--saffron)}
+  h1{font-size:3rem;font-weight:normal;letter-spacing:.14em;margin:.4rem 0 .2rem}
+  .tagline{font-style:italic;color:var(--sand-dim);font-size:1.1rem}
+  .proof{display:inline-block;margin:1.4rem 0 1.6rem;border:1px solid var(--saffron);
+    border-radius:999px;padding:.35rem 1.1rem;font-family:Verdana,Geneva,sans-serif;font-size:.9rem}
+  .proof b{color:var(--saffron)}
+  .call{display:inline-block;background:var(--saffron);color:#3a2a05;text-decoration:none;
+    font-family:Verdana,Geneva,sans-serif;font-weight:bold;font-size:1.05rem;
+    padding:.85rem 2rem;border-radius:999px}
+  .call:active{transform:scale(.98)}
+  main{max-width:760px;margin:0 auto;padding:2.4rem 1.25rem}
+  section{margin-bottom:2.6rem}
+  h2{font-size:1.55rem;font-weight:normal;color:var(--petrol);text-align:center;margin-bottom:.9rem}
+  h2::after{content:"";display:block;width:64px;height:3px;background:var(--saffron);
+    margin:.55rem auto 0;border-radius:2px}
+  p{margin-bottom:1rem}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-top:1.2rem}
+  .card{background:#fff;border:1px solid var(--sand-dim);border-top:4px solid var(--petrol);
+    border-radius:8px;padding:1.1rem 1.15rem}
+  .card h3{font-size:1.05rem;color:var(--petrol);margin-bottom:.4rem}
+  .card p{font-size:.95rem;color:var(--muted);margin:0}
+  .note{background:#fff;border:1px dashed var(--saffron);border-radius:8px;
+    padding:1rem 1.15rem;font-size:.95rem;color:var(--muted)}
+  .visit{background:var(--petrol);color:var(--sand);border-radius:12px;padding:1.8rem 1.5rem;text-align:center}
+  .visit h2{color:var(--sand)}
+  .visit a{color:var(--saffron)}
+  .visit .call{margin-top:1rem;color:#3a2a05}
+  table.hours{margin:1rem auto;border-collapse:collapse;font-family:Verdana,Geneva,sans-serif;font-size:.92rem}
+  table.hours td{padding:.25rem .9rem;text-align:left}
+  table.hours td:last-child{text-align:right}
+  footer{background:var(--petrol-deep);color:var(--sand-dim);text-align:center;
+    padding:1.6rem 1.25rem;font-size:.85rem;font-family:Verdana,Geneva,sans-serif}
+  footer .demo-note{color:var(--saffron);font-weight:bold;margin-bottom:.6rem}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">DEMO-ENTWURF — dies ist nicht die offizielle Website des Restaurants</div>
+
+<header>
+  <svg class="stars" width="100%" height="100%" aria-hidden="true">
+    <defs>
+      <pattern id="star" width="72" height="72" patternUnits="userSpaceOnUse">
+        <path d="M36 6 L42 30 L66 36 L42 42 L36 66 L30 42 L6 36 L30 30 Z" fill="none" stroke="#e0a32e" stroke-width="1.4"/>
+        <circle cx="36" cy="36" r="4" fill="#e0a32e"/>
+      </pattern>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#star)"/>
+  </svg>
+  <div class="inner">
+    <div class="eyebrow">Persisches Restaurant &amp; Catering · Braunschweig</div>
+    <h1>CASPIAN</h1>
+    <p class="tagline">Persische Küche mit Tradition und Leidenschaft</p>
+    <div class="proof"><b>4,9 ★</b> · 217 Google-Bewertungen</div>
+    <br>
+    <a class="call" href="tel:+4953112882410">☎ Tisch reservieren: 0531 12882410</a>
+  </div>
+</header>
+
+<main>
+  <section>
+    <h2>Familiensache aus Mazandaran</h2>
+    <p>Willkommen im Caspian — Ihrem persischen Restaurant in Braunschweig.
+    Unser Name und unsere Wurzeln stammen aus <strong>Mazandaran</strong> im
+    Norden Irans, direkt am Kaspischen Meer.</p>
+    <p>Caspian ist Familiensache: Wir führen das Restaurant gemeinsam als
+    Familie und bereiten mit viel Leidenschaft traditionelle persische
+    Gerichte zu — mit dem Ziel, unseren Gästen echte persische
+    Gastfreundschaft zu bieten und ihnen die authentische persische Küche
+    näherzubringen.</p>
+    <p class="note">Ausgezeichnet als „Empfohlen von Restaurant Guru 2026“.</p>
+  </section>
+
+  <section>
+    <h2>Aus unserer Küche</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Grill &amp; Kebab</h3>
+        <p>Klassische persische Grill- und Kebab-Spezialitäten, hausgemacht
+        und traditionell zubereitet.</p>
+      </div>
+      <div class="card">
+        <h3>Halal &amp; glutenfrei</h3>
+        <p>Halal-Optionen und glutenfreie Gerichte gehören fest zu unserer
+        Karte — sprechen Sie uns einfach an.</p>
+      </div>
+      <div class="card">
+        <h3>Vegane Spezialitäten</h3>
+        <p>Unter anderem Adam Polo, Salad Shirazi, Mirza Ghazemi und
+        Torshi Makhloot.</p>
+      </div>
+      <div class="card">
+        <h3>Süßes zum Abschluss</h3>
+        <p>Kuchen, Desserts und Eis — dazu Kaffee, Tee und Erfrischungen.</p>
+      </div>
+    </div>
+    <p class="note" style="margin-top:1.2rem">[Platzhalter: vollständige
+    Speisekarte mit Preisen und Fotos wird hier gemeinsam mit dem
+    Restaurant eingefügt.]</p>
+  </section>
+
+  <section>
+    <h2>Catering &amp; Feiern</h2>
+    <p>Ob private Veranstaltung oder Essen zum Mitnehmen: Wir bieten
+    Catering, einen Außenbereich und Parkplätze direkt am Haus. Für Ihre
+    Feier stellen wir Ihnen gern ein persisches Menü zusammen — rufen Sie
+    uns einfach an.</p>
+    <p style="text-align:center"><a class="call" href="tel:+4953112882410">☎ 0531 12882410</a></p>
+  </section>
+
+  <section class="visit">
+    <h2>Besuchen Sie uns</h2>
+    <p>Salzdahlumer Straße 193A<br>38126 Braunschweig</p>
+    <table class="hours">
+      <tr><td>Montag – Donnerstag</td><td>16:30 – 22:00 Uhr</td></tr>
+      <tr><td>Freitag – Sonntag</td><td>12:00 – 22:00 Uhr</td></tr>
+    </table>
+    <p>Telefon: <a href="tel:+4953112882410">0531 12882410</a><br>
+    E-Mail: <a href="mailto:caspianrestaurantbs@gmail.com">caspianrestaurantbs@gmail.com</a></p>
+    <p style="font-size:.9rem">Kartenzahlung möglich (u.&nbsp;a. Mastercard,
+    VISA, EC, Apple&nbsp;Pay).</p>
+    <a class="call" href="tel:+4953112882410">☎ Jetzt anrufen</a>
+  </section>
+</main>
+
+<footer>
+  <div class="demo-note">Demo-Entwurf — nicht die offizielle Website des Caspian Braunschweig.</div>
+  <div>[Platzhalter: Impressum] · [Platzhalter: Datenschutz] · [Platzhalter: Fotos]</div>
+</footer>
+
+</body>
+</html>

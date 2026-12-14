@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>H&amp;S Brothers Meal Freiburg — Orientalisch, vegetarisch &amp; vegan (Demo-Entwurf)</title>
+<meta name="description" content="Demo-Entwurf: H&amp;S Brothers Meal, orientalisch vegetarisch und vegan im Freiburger Stühlinger. 4,9 Sterne, 800+ Bewertungen. Guntramstraße 24, 79106 Freiburg.">
+<style>
+  :root{
+    --olive:#334d1f; --olive-dark:#223512; --leaf:#6a9a3f; --leaf-soft:#e7f0d8;
+    --sand:#f6efdd; --sand-2:#efe3c8; --ink:#26301c; --muted:#5f6b52;
+    --aubergine:#5b2a4a; --gold:#c98a1b; --card:#fffef9; --line:#dde3c8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);background:var(--sand);line-height:1.6}
+  h1,h2,h3{line-height:1.12;font-weight:800;letter-spacing:-.01em}
+  a{color:var(--olive)}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+
+  .demo-bar{background:var(--aubergine);color:#f6e8f0;text-align:center;
+    font-size:.82rem;letter-spacing:.04em;padding:9px 16px}
+  .demo-bar strong{color:#ffd98a}
+
+  /* Hero: left-aligned, split layout (distinct from Beatzzeria) */
+  .hero{background:
+      radial-gradient(ellipse 60% 50% at 92% 0%, rgba(106,154,63,.5), transparent 60%),
+      radial-gradient(ellipse 50% 45% at 0% 110%, rgba(201,138,27,.35), transparent 60%),
+      linear-gradient(135deg,var(--olive) 0%,var(--olive-dark) 100%);
+    color:#fff;padding:56px 0 64px}
+  .hero-grid{display:grid;gap:36px;align-items:center}
+  @media(min-width:820px){.hero-grid{grid-template-columns:1.25fr .75fr}}
+  .kicker{text-transform:uppercase;letter-spacing:.28em;font-size:.74rem;
+    color:#cfe3ae;font-weight:700;margin-bottom:14px}
+  .hero h1{font-size:clamp(2.4rem,8vw,4rem)}
+  .hero h1 .amp{color:#ffd98a}
+  .hero .sub{font-size:clamp(1.02rem,3.2vw,1.28rem);color:#e9f2d8;
+    margin:16px 0 20px;max-width:560px}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+  .tag{border:1px solid rgba(255,255,255,.45);border-radius:999px;
+    padding:5px 14px;font-size:.85rem;color:#f2f7e4}
+  .rating{display:inline-flex;align-items:center;gap:10px;margin-bottom:28px;
+    background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.35);
+    border-radius:14px;padding:10px 18px;font-size:.98rem}
+  .rating .stars{color:#ffd98a;letter-spacing:.14em}
+  .btn{display:inline-block;background:#ffd98a;color:#3a2a05;text-decoration:none;
+    font-weight:800;font-size:1.02rem;padding:15px 30px;border-radius:14px;
+    box-shadow:0 10px 24px rgba(0,0,0,.3);transition:transform .15s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.65);
+    box-shadow:none;margin-left:10px}
+  @media(max-width:560px){.btn{display:block;text-align:center;margin:0 auto 12px;max-width:360px}.btn-ghost{margin-left:auto}}
+  .hero .addr{margin-top:22px;color:#d8e6bc;font-size:.95rem}
+  .bowl-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+    border-radius:26px;padding:30px 26px;text-align:center}
+  .bowl-card svg{width:190px;max-width:70%;height:auto;margin:0 auto 14px;display:block}
+  .bowl-card p{color:#e9f2d8;font-size:.96rem}
+  .bowl-card b{color:#fff}
+
+  section{padding:60px 0}
+  section.alt{background:var(--leaf-soft)}
+  .eyebrow{text-transform:uppercase;letter-spacing:.26em;font-size:.73rem;
+    color:var(--leaf);font-weight:800;margin-bottom:12px}
+  h2{font-size:clamp(1.65rem,5vw,2.35rem);margin-bottom:16px;color:var(--olive-dark)}
+  .lead{font-size:1.1rem;color:var(--muted);max-width:700px}
+  .lead + .lead{margin-top:14px}
+
+  .grid{display:grid;gap:18px;margin-top:32px}
+  @media(min-width:720px){.grid{grid-template-columns:repeat(3,1fr)}.grid.two{grid-template-columns:repeat(2,1fr)}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:20px;
+    padding:26px 24px;box-shadow:0 4px 18px rgba(51,77,31,.07)}
+  .card .ico{width:46px;height:46px;margin-bottom:14px}
+  .card h3{font-size:1.16rem;margin-bottom:8px;color:var(--olive-dark)}
+  .card p{color:var(--muted);font-size:.99rem}
+  blockquote{background:var(--card);border:1px solid var(--line);
+    border-top:5px solid var(--leaf);border-radius:16px;padding:24px 26px;
+    font-size:1.06rem;font-style:italic}
+  blockquote footer{margin-top:12px;font-style:normal;font-size:.85rem;color:var(--muted)}
+  blockquote .stars{color:var(--gold);letter-spacing:.14em}
+
+  .steps{display:grid;gap:18px;margin-top:32px}
+  @media(min-width:720px){.steps{grid-template-columns:repeat(3,1fr)}}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 24px}
+  .step .num{display:inline-flex;width:36px;height:36px;border-radius:50%;
+    background:var(--leaf);color:#fff;font-weight:800;align-items:center;
+    justify-content:center;margin-bottom:12px}
+  .step h3{margin-bottom:8px;font-size:1.12rem;color:var(--olive-dark)}
+  .step p{color:var(--muted);font-size:.98rem}
+
+  .dishes{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .dish{background:var(--card);border:1.5px solid var(--leaf);color:var(--olive-dark);
+    border-radius:999px;padding:9px 20px;font-weight:700;font-size:.98rem}
+
+  .placeholder{display:inline-block;background:#fff3d6;border:1.5px dashed var(--gold);
+    color:#7a5410;border-radius:8px;padding:2px 10px;font-size:.92rem;font-weight:700}
+  .note{font-size:.9rem;color:var(--muted);margin-top:14px}
+
+  .contact{display:grid;gap:0;border-radius:24px;overflow:hidden;
+    box-shadow:0 12px 34px rgba(34,53,18,.18)}
+  @media(min-width:820px){.contact{grid-template-columns:1.1fr .9fr}}
+  .contact-main{background:linear-gradient(150deg,var(--olive),var(--olive-dark));
+    color:#fff;padding:42px 34px}
+  .contact-main h2{color:#fff}
+  .contact-main p{color:#e9f2d8;max-width:480px}
+  .contact-main .big{font-size:clamp(1.4rem,5.5vw,2rem);font-weight:800;margin:20px 0 6px}
+  .contact-main .big a{color:#fff;text-decoration:none}
+  .contact-main .mail{font-size:1.05rem;margin-bottom:26px}
+  .contact-main .mail a{color:#ffd98a}
+  .contact-side{background:var(--card);padding:42px 34px}
+  .contact-side h3{color:var(--olive-dark);margin-bottom:14px;font-size:1.15rem}
+  .contact-side p{color:var(--muted);margin-bottom:16px}
+
+  footer.site{background:var(--olive-dark);color:#c3d4a6;padding:38px 20px;
+    text-align:center;font-size:.9rem}
+  footer.site .name{color:#fff;font-size:1.25rem;font-weight:800;margin-bottom:8px}
+  footer.site a{color:#ffd98a}
+</style>
+</head>
+<body>
+
+<div class="demo-bar"><strong>Demo-Entwurf</strong> — nicht die offizielle Website von H&amp;S Brothers Meal</div>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker">Orientalisch · Stühlinger, Freiburg</p>
+      <h1>H<span class="amp">&amp;</span>S Brothers Meal</h1>
+      <p class="sub">Frische orientalische Küche, vegetarisch und vegan —
+         bei Haida und Salam werden Sie wie Familie behandelt.</p>
+      <div class="tags">
+        <span class="tag">Vegetarisch</span>
+        <span class="tag">Vegan</span>
+        <span class="tag">Täglich frisch</span>
+        <span class="tag">Kompostierbare Teller</span>
+      </div>
+      <div class="rating">
+        <span class="stars">★★★★★</span>
+        <span><strong>4,9</strong> · 800+ Bewertungen auf Google</span>
+      </div>
+      <div>
+        <a class="btn" href="tel:+4976142963435">Anrufen: 0761 42963435</a>
+        <a class="btn btn-ghost" href="mailto:hsbrothersmeal@gmail.com">E-Mail schreiben</a>
+      </div>
+      <p class="addr">Guntramstraße 24 · 79106 Freiburg im Breisgau (Stühlinger)</p>
+    </div>
+    <div class="bowl-card">
+      <!-- Salad bowl mark (inline SVG, no external images) -->
+      <svg viewBox="0 0 200 150" aria-hidden="true">
+        <ellipse cx="100" cy="52" rx="82" ry="26" fill="#e7f0d8"/>
+        <circle cx="58" cy="46" r="17" fill="#6a9a3f"/>
+        <circle cx="92" cy="38" r="19" fill="#8fbf5a"/>
+        <circle cx="126" cy="40" r="17" fill="#4c7a2e"/>
+        <circle cx="150" cy="50" r="13" fill="#a8d17c"/>
+        <circle cx="74" cy="52" r="8" fill="#c0392b"/>
+        <circle cx="112" cy="50" r="8" fill="#c0392b"/>
+        <circle cx="140" cy="56" r="6" fill="#e67e22"/>
+        <ellipse cx="94" cy="56" rx="14" ry="7" fill="#f2e3c2"/>
+        <path d="M18 58 Q100 84 182 58 Q172 124 100 128 Q28 124 18 58Z" fill="#5b2a4a"/>
+        <path d="M18 58 Q100 84 182 58 L178 72 Q100 96 22 72Z" fill="#7a3d63"/>
+        <ellipse cx="100" cy="136" rx="42" ry="7" fill="rgba(0,0,0,.25)"/>
+      </svg>
+      <p><b>Frische Salate, Hummus, Tabouleh &amp; Fattoush</b> —
+         und jeden Tag ein anderes warmes Gericht.</p>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Willkommen</p>
+    <h2>Wie bei Familie</h2>
+    <p class="lead">Im Stühlinger, in der Guntramstraße 24, kochen Haida und
+      Salam orientalisch, vegetarisch und vegan — frisch, großzügig und zu
+      fairen Preisen. Gäste beschreiben es immer wieder gleich: Man wird
+      hier wie Familie behandelt und wunderbar bekocht.</p>
+    <p class="lead">Dazu kommen frische vegane Salate, Hummus, Tabouleh und
+      Fattoush — serviert auf kompostierbaren Tellern.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <p class="eyebrow">Das sagen unsere Gäste</p>
+    <h2>4,9 Sterne — und das aus gutem Grund</h2>
+    <div class="grid">
+      <div class="card">
+        <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="#e7f0d8"/><path d="M24 36 C12 28 12 14 24 12 C36 14 36 28 24 36Z" fill="#6a9a3f"/><path d="M24 34 L24 16" stroke="#fffef9" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <h3>Frisch &amp; vegan</h3>
+        <p>Frische vegane Salate, Hummus, Tabouleh und Fattoush — auf
+           HappyCow mit der Bestnote bewertet.</p>
+      </div>
+      <div class="card">
+        <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="#e7f0d8"/><path d="M24 38 C15 32 13 24 17 17 C20 12 28 12 31 17 C35 24 33 32 24 38Z" fill="#5b2a4a"/><circle cx="20" cy="21" r="2.4" fill="#ffd98a"/><circle cx="28" cy="21" r="2.4" fill="#ffd98a"/></svg>
+        <h3>Wie Familie</h3>
+        <p>Haida und Salam behandeln ihre Gäste wie Familie — und kochen
+           wunderbar, zu sehr fairen Preisen.</p>
+      </div>
+      <div class="card">
+        <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="#e7f0d8"/><ellipse cx="24" cy="20" rx="13" ry="5" fill="#8fbf5a"/><path d="M11 21 Q24 27 37 21 Q34 35 24 36 Q14 35 11 21Z" fill="#334d1f"/></svg>
+        <h3>Nachhaltig serviert</h3>
+        <p>Serviert wird auf kompostierbaren Tellern — gut für Sie und
+           gut für die Umwelt.</p>
+      </div>
+    </div>
+    <div class="grid two">
+      <blockquote>
+        „Haida and Salam will treat you like family and nourish you with
+        wonderfully prepared meals at a very reasonable price.“
+        <footer><span class="stars">★★★★★</span> · Tripadvisor-Bewertung</footer>
+      </blockquote>
+      <blockquote>
+        „A hot dish is replaced daily with salad and pita … or you can
+        choose a plate with all kinds of salads and pay according to the
+        size of the plate.“
+        <footer><span class="stars">★★★★★</span> · Tripadvisor-Bewertung</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">So funktioniert's</p>
+    <h2>Jeden Tag frisch, Sie wählen die Größe</h2>
+    <div class="steps">
+      <div class="step">
+        <span class="num">1</span>
+        <h3>Tagesgericht entdecken</h3>
+        <p>Ein warmes Gericht wechselt täglich — serviert mit Salat und
+           Pita. Was es heute gibt, erfahren Sie bei uns vor Ort oder
+           telefonisch.</p>
+      </div>
+      <div class="step">
+        <span class="num">2</span>
+        <h3>Salatteller zusammenstellen</h3>
+        <p>Oder Sie wählen einen Teller mit allerlei frischen Salaten —
+           ganz nach Ihrem Geschmack.</p>
+      </div>
+      <div class="step">
+        <span class="num">3</span>
+        <h3>Nach Tellergröße zahlen</h3>
+        <p>Bezahlt wird nach der Größe Ihres Tellers — fair und
+           unkompliziert.</p>
+      </div>
+    </div>
+    <p class="note">Heutiges Tagesgericht und Preise:
+      <span class="placeholder">[Tagesgericht / Preise]</span></p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <p class="eyebrow">Vegetarisch &amp; vegan</p>
+    <h2>Frische, die man schmeckt</h2>
+    <p class="lead">Unsere Gäste lieben die frischen veganen Salate und
+      orientalischen Klassiker — zum Beispiel:</p>
+    <div class="dishes">
+      <span class="dish">Hummus</span>
+      <span class="dish">Tabouleh</span>
+      <span class="dish">Fattoush</span>
+      <span class="dish">Frische vegane Salate</span>
+      <span class="dish">Salat &amp; Pita</span>
+    </div>
+    <p class="note">Vollständige Speisekarte:
+      <span class="placeholder">[Speisekarte]</span></p>
+  </div>
+</section>
+
+<section id="besuch">
+  <div class="wrap">
+    <div class="contact">
+      <div class="contact-main">
+        <p class="eyebrow" style="color:#cfe3ae">Besuch &amp; Kontakt</p>
+        <h2>Im Stühlinger zu Hause</h2>
+        <p>Guntramstraße 24, 79106 Freiburg im Breisgau — kommen Sie
+           vorbei oder rufen Sie uns einfach an.</p>
+        <p class="big"><a href="tel:+4976142963435">0761 42963435</a></p>
+        <p class="mail"><a href="mailto:hsbrothersmeal@gmail.com">hsbrothersmeal@gmail.com</a></p>
+        <a class="btn" href="tel:+4976142963435">Jetzt anrufen</a>
+      </div>
+      <div class="contact-side">
+        <h3>Gut zu wissen</h3>
+        <p>Öffnungszeiten<br><span class="placeholder">[Öffnungszeiten]</span></p>
+        <p>Fotos vom Lokal und den Gerichten<br>
+           <span class="placeholder">[Fotos]</span></p>
+        <p>Adresse<br>Guntramstraße 24<br>79106 Freiburg im Breisgau (Stühlinger)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <p class="name">H&amp;S Brothers Meal</p>
+  <p>Guntramstraße 24 · 79106 Freiburg im Breisgau ·
+     <a href="tel:+4976142963435">0761 42963435</a> ·
+     <a href="mailto:hsbrothersmeal@gmail.com">hsbrothersmeal@gmail.com</a></p>
+  <p style="margin-top:14px"><span class="placeholder">[Impressum]</span>
+     &nbsp;<span class="placeholder">[Datenschutz]</span></p>
+  <p style="margin-top:14px">Demo-Entwurf — nicht die offizielle Website von H&amp;S Brothers Meal.</p>
+</footer>
+
+</body>
+</html>

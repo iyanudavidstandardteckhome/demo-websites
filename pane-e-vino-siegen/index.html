@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ristorante Pizzeria Pane e Vino — Siegen</title>
+<meta name="description" content="Pane e Vino Siegen: italienisches Restaurant mit hausgemachter Pasta, Pizzarella aus 24-Stunden-Teig und glutenfreien Optionen. Morleystraße 4, 57072 Siegen.">
+<style>
+  :root{
+    --green:#1e3a2f; --green-2:#27493a; --cream:#faf6ee; --cream-2:#f3ecdd;
+    --gold:#c9a24b; --gold-soft:#e6d3a3; --ink:#2b2b26; --muted:#6b6a60;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--cream);line-height:1.65}
+  .sans{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+  .demo-bar{background:#8a2b1d;color:#fff;text-align:center;padding:.65rem 1rem;font-size:.92rem}
+  .demo-bar strong{letter-spacing:.04em}
+  header{background:linear-gradient(160deg,var(--green) 0%,var(--green-2) 100%);color:var(--cream);text-align:center;padding:4.5rem 1.25rem 3.5rem;position:relative;overflow:hidden}
+  header::after{content:"";position:absolute;inset:auto 0 0 0;height:6px;background:linear-gradient(90deg,var(--gold),var(--gold-soft),var(--gold))}
+  .kicker{letter-spacing:.35em;text-transform:uppercase;font-size:.78rem;color:var(--gold-soft)}
+  h1{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:400;margin:.6rem 0 .2rem}
+  h1 em{color:var(--gold-soft)}
+  .tagline{font-style:italic;font-size:clamp(1.05rem,2.6vw,1.3rem);color:#e9e2d0;max-width:36rem;margin:0 auto}
+  .rating{display:inline-block;margin:1.6rem auto 0;background:rgba(250,246,238,.12);border:1px solid var(--gold);border-radius:999px;padding:.45rem 1.2rem;font-size:1rem}
+  .rating .stars{color:var(--gold);letter-spacing:.15em}
+  .cta-row{margin-top:1.8rem;display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;text-decoration:none;border-radius:999px;padding:.85rem 1.9rem;font-size:1.02rem;transition:transform .15s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-gold{background:var(--gold);color:var(--green);font-weight:bold}
+  .btn-outline{border:1px solid var(--cream);color:var(--cream)}
+  .addr{margin-top:1.4rem;color:#d8d0ba;font-size:.98rem}
+  main{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+  section{padding:3.2rem 0 0}
+  h2{font-size:clamp(1.7rem,4vw,2.3rem);font-weight:400;color:var(--green);text-align:center}
+  .rule{width:4.5rem;height:2px;background:var(--gold);margin:.9rem auto 1.6rem}
+  .lead{max-width:42rem;margin:0 auto;text-align:center;font-size:1.08rem;color:#44443c}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.2rem;margin-top:2rem}
+  .card{background:#fff;border:1px solid #e7dfc9;border-top:4px solid var(--gold);border-radius:.6rem;padding:1.6rem 1.5rem;box-shadow:0 2px 10px rgba(30,58,47,.06)}
+  .card h3{color:var(--green);font-size:1.25rem;margin-bottom:.5rem;font-weight:400}
+  .card p{color:#4c4c44;font-size:.99rem}
+  .card .icon{font-size:1.9rem;display:block;margin-bottom:.6rem}
+  .menu-box{background:var(--cream-2);border:1px solid #e7dfc9;border-radius:.6rem;padding:2rem;margin-top:2rem}
+  .menu-box ul{list-style:none;max-width:34rem;margin:0 auto}
+  .menu-box li{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;border-bottom:1px dotted #cbbd93}
+  .menu-box li:last-child{border-bottom:none}
+  .menu-box .price{color:var(--muted);font-style:italic;white-space:nowrap}
+  .note{text-align:center;color:var(--muted);font-style:italic;margin-top:1.1rem;font-size:.95rem}
+  .quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.2rem;margin-top:2rem}
+  blockquote{background:#fff;border-left:4px solid var(--gold);border-radius:.4rem;padding:1.3rem 1.4rem;font-style:italic;color:#3d3d35}
+  blockquote cite{display:block;margin-top:.6rem;font-style:normal;font-size:.88rem;color:var(--muted)}
+  table.hours{margin:2rem auto 0;border-collapse:collapse;min-width:min(26rem,100%)}
+  table.hours td{padding:.5rem 1.2rem;border-bottom:1px solid #e7dfc9}
+  table.hours td:first-child{color:var(--green);font-weight:bold}
+  .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.2rem;margin-top:2rem;padding-bottom:3.5rem}
+  .contact-grid .card a{color:var(--green);font-weight:bold;text-decoration:none}
+  .contact-grid .card a:hover{text-decoration:underline}
+  footer{background:var(--green);color:#d8d0ba;text-align:center;padding:2.4rem 1.25rem;font-size:.95rem}
+  footer .demo-note{color:#fff;background:#8a2b1d;border-radius:.4rem;padding:.8rem 1rem;max-width:44rem;margin:0 auto 1.4rem}
+  footer a{color:var(--gold-soft)}
+</style>
+</head>
+<body>
+
+<div class="demo-bar sans"><strong>ENTWURF / DEMO:</strong> Dies ist ein unverbindlicher Website-Entwurf und nicht die offizielle Website des Restaurants. Angaben ohne Gewähr.</div>
+
+<header>
+  <p class="kicker sans">Ristorante · Pizzeria · Siegen</p>
+  <h1>Pane <em>e</em> Vino</h1>
+  <p class="tagline">Italienische Esskultur, von drei jungen Italienern mit Liebe gekocht — hausgemachte Pasta, Pizzarella aus 24-Stunden-Teig und ein Glas Wein dazu.</p>
+  <p class="rating sans"><span class="stars">★★★★★</span> 4,8 · über 280 Bewertungen</p>
+  <div class="cta-row sans">
+    <a class="btn btn-gold" href="tel:+4927130310009">📞 Tisch reservieren: 0271 30310009</a>
+    <a class="btn btn-outline" href="#speisen">Unsere Küche</a>
+  </div>
+  <p class="addr sans">Morleystraße 4 · 57072 Siegen</p>
+</header>
+
+<main>
+  <section id="geschichte">
+    <h2>Unsere Geschichte</h2>
+    <div class="rule"></div>
+    <p class="lead">„Aus ihrer Liebe zur italienischen Esskultur haben drei junge Italiener ein neues Restaurant eröffnet — das Pane e Vino.“ In warmem, gemütlichem Ambiente mit 150 Plätzen, Außenbereich und Klimaanlage servieren wir Küche, wie sie in Italien zu Hause schmeckt: ehrlich, frisch und mit Zeit zubereitet.</p>
+  </section>
+
+  <section id="speisen">
+    <h2>Unsere Spezialitäten</h2>
+    <div class="rule"></div>
+    <div class="cards">
+      <div class="card">
+        <span class="icon">🍝</span>
+        <h3>Hausgemachte Pasta</h3>
+        <p>Mindestens zwei Pastasorten machen wir selbst — darunter Tagliatelle und Ravioli. Glutenfreie Nudeln gibt es bei uns standardmäßig dazu.</p>
+      </div>
+      <div class="card">
+        <span class="icon">🍕</span>
+        <h3>Pizzarella</h3>
+        <p>Unsere Pizza entsteht aus steingemahlenem italienischem Bio-Mehl. Der Teig ruht 24 Stunden und wird mit Lievito Madre, dem traditionellen italienischen Sauerteig, angesetzt.</p>
+      </div>
+      <div class="card">
+        <span class="icon">🌿</span>
+        <h3>Für jeden etwas</h3>
+        <p>Glutenfreier Pizzateig auf Vorbestellung (10 Stunden vorher), dazu vegane und laktosefreie Optionen — und saisonal unsere Herbst- &amp; Winterkarte.</p>
+      </div>
+    </div>
+
+    <div class="menu-box">
+      <h2 style="font-size:1.5rem">Aus unserer Küche</h2>
+      <div class="rule"></div>
+      <ul>
+        <li><span>Vitello tonnato</span><span class="price">Preis folgt</span></li>
+        <li><span>Saltimbocca alla romana</span><span class="price">Preis folgt</span></li>
+        <li><span>Filetto gorgonzola</span><span class="price">Preis folgt</span></li>
+        <li><span>Tagliatelle all’uovo</span><span class="price">Preis folgt</span></li>
+        <li><span>Tagliolino mit sizilianischer roter Pesto-Sauce und Burrata</span><span class="price">Preis folgt</span></li>
+      </ul>
+      <p class="note">Die vollständige Speise- und Weinkarte mit Preisen wird hier ergänzt. [Platzhalter]</p>
+    </div>
+  </section>
+
+  <section id="gaeste">
+    <h2>Das sagen unsere Gäste</h2>
+    <div class="rule"></div>
+    <div class="quotes">
+      <blockquote>„Sehr guter Italiener.“<cite>— Gastbewertung auf Tripadvisor</cite></blockquote>
+      <blockquote>„Tagliata top.“<cite>— Gastbewertung auf Tripadvisor</cite></blockquote>
+      <blockquote>„Pane e Vino bietet standardmäßig glutenfreie Nudeln an.“<cite>— Gastnotiz auf Find Me Gluten Free</cite></blockquote>
+    </div>
+  </section>
+
+  <section id="feiern">
+    <h2>Feiern &amp; Catering</h2>
+    <div class="rule"></div>
+    <p class="lead">Hochzeiten, Firmenfeiern und private Anlässe: Mit 150 Plätzen, Catering und unserem separaten Bereich „Il Privè“ samt Vinothek ist bei uns Platz für Ihren besonderen Abend. Sonntags laden wir von 12:30 bis 14:00 Uhr zum Familiesontag mit kreativen Workshops für Kinder ein.</p>
+    <div class="cta-row sans" style="margin-top:1.6rem">
+      <a class="btn btn-gold" href="tel:+4927130310009">Feier anfragen: 0271 30310009</a>
+    </div>
+  </section>
+
+  <section id="zeiten">
+    <h2>Öffnungszeiten</h2>
+    <div class="rule"></div>
+    <table class="hours sans">
+      <tr><td>Montag</td><td>12:00 – 14:30 Uhr</td></tr>
+      <tr><td>Dienstag – Donnerstag</td><td>12:00 – 14:30 &amp; 18:00 – 22:00 Uhr</td></tr>
+      <tr><td>Freitag</td><td>12:00 – 14:30 &amp; 18:00 – 22:30 Uhr</td></tr>
+      <tr><td>Samstag</td><td>18:00 – 22:30 Uhr</td></tr>
+      <tr><td>Sonntag</td><td>12:00 – 14:30 &amp; 18:00 – 22:00 Uhr</td></tr>
+    </table>
+    <p class="note">Zeiten bitte vor dem Besuch telefonisch bestätigen. [Entwurf]</p>
+  </section>
+
+  <section id="kontakt">
+    <h2>So finden Sie uns</h2>
+    <div class="rule"></div>
+    <div class="contact-grid">
+      <div class="card">
+        <h3>Adresse</h3>
+        <p>Ristorante Pizzeria Pane e Vino<br>Morleystraße 4<br>57072 Siegen</p>
+      </div>
+      <div class="card">
+        <h3>Reservieren</h3>
+        <p>Telefon: <a href="tel:+4927130310009">0271 30310009</a><br>
+        E-Mail: <a href="mailto:siegen.paneevino@gmail.com">siegen.paneevino@gmail.com</a></p>
+      </div>
+      <div class="card">
+        <h3>Gut zu wissen</h3>
+        <p>Barrierefrei · Außenbereich · kostenloses WLAN · Hunde willkommen · Speisen auch zum Mitnehmen. Zahlung u. a. mit EC, Visa, Mastercard, Amex und Apple Pay.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="sans">
+  <p class="demo-note"><strong>ENTWURF / DEMO:</strong> Diese Seite ist ein unverbindlicher Gestaltungsentwurf, erstellt als Vorschlag für das Restaurant. Sie ist keine offizielle Website; alle Angaben sind ohne Gewähr und werden vor einer Veröffentlichung mit dem Inhaber abgestimmt.</p>
+  <p>Ristorante Pizzeria Pane e Vino · Morleystraße 4 · 57072 Siegen · <a href="tel:+4927130310009">0271 30310009</a></p>
+  <p style="margin-top:.6rem">[Impressum — Platzhalter] · [Datenschutz — Platzhalter] · Fotos folgen [Platzhalter]</p>
+</footer>
+
+</body>
+</html>

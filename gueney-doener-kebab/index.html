@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Güney Döner Kebab Freiburg — Döner &amp; Pizza in der Altstadt (Demo-Entwurf)</title>
+<meta name="description" content="Demo-Entwurf: Güney Döner Kebab, türkischer Imbiss in der Freiburger Altstadt. 4,8 Sterne, 390+ Bewertungen. Bismarckallee 5, 79098 Freiburg.">
+<style>
+  :root{
+    --coal:#141210; --coal-2:#1e1a16; --coal-3:#292219;
+    --amber:#f0a51e; --saffron:#ffc84d; --ember:#d97c1e;
+    --paper:#f7efe2; --muted:#c9b99c; --line:#3d3222;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    color:var(--paper);background:var(--coal);line-height:1.6}
+  h1,h2,h3{font-family:'Arial Narrow','Liberation Sans Narrow','Helvetica Neue Condensed',Arial,sans-serif;
+    text-transform:uppercase;letter-spacing:.03em;line-height:1.05;font-weight:800}
+  a{color:var(--saffron)}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+
+  /* Demo notice */
+  .demo-bar{background:var(--amber);color:#241703;text-align:center;
+    font-size:.82rem;font-weight:700;letter-spacing:.04em;padding:9px 16px}
+
+  /* Hero */
+  .hero{position:relative;overflow:hidden;text-align:center;
+    padding:70px 20px 82px;
+    background:
+      radial-gradient(ellipse 80% 55% at 50% -5%, rgba(240,165,30,.38), transparent 62%),
+      radial-gradient(ellipse 60% 45% at 90% 115%, rgba(217,124,30,.22), transparent 60%),
+      linear-gradient(175deg,#211a12 0%, var(--coal) 60%, #0d0b09 100%)}
+  .hero .mark{width:76px;height:76px;margin:0 auto 18px;display:block}
+  .hero .kicker{text-transform:uppercase;letter-spacing:.34em;font-size:.76rem;
+    color:var(--saffron);font-weight:700;margin-bottom:14px}
+  .hero h1{font-size:clamp(2.7rem,10vw,5rem)}
+  .hero h1 .amber{color:var(--amber)}
+  .hero .sub{font-size:clamp(1.02rem,3.4vw,1.3rem);color:var(--muted);
+    margin:16px auto 8px;max-width:560px}
+  .rating{display:inline-flex;align-items:center;gap:10px;margin:24px 0 32px;
+    background:rgba(240,165,30,.1);border:1px solid rgba(240,165,30,.55);
+    padding:9px 20px;font-size:.98rem}
+  .rating .stars{color:var(--amber);letter-spacing:.14em;font-size:1.05rem}
+  .btn{display:inline-block;background:var(--amber);color:#241703;text-decoration:none;
+    font-weight:800;font-size:1.05rem;padding:16px 34px;
+    box-shadow:0 10px 26px rgba(0,0,0,.5);transition:transform .15s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-ghost{background:transparent;color:var(--paper);
+    border:2px solid rgba(247,239,226,.5);box-shadow:none;margin-left:10px}
+  .hero .addr{margin-top:28px;color:var(--muted);font-size:.95rem}
+  @media(max-width:560px){.btn{display:block;margin:0 auto 12px;max-width:340px}.btn-ghost{margin-left:auto}}
+
+  /* Sections */
+  section{padding:64px 0}
+  section.alt{background:var(--coal-2)}
+  .eyebrow{text-transform:uppercase;letter-spacing:.3em;font-size:.74rem;
+    color:var(--amber);font-weight:700;margin-bottom:12px}
+  h2{font-size:clamp(1.9rem,5.5vw,2.7rem);margin-bottom:18px}
+  .lead{font-size:1.12rem;color:var(--muted);max-width:680px}
+  .lead + .lead{margin-top:14px}
+  .rule{width:64px;height:4px;background:var(--amber);margin:0 0 22px}
+
+  .grid{display:grid;gap:18px;margin-top:34px}
+  @media(min-width:720px){.grid{grid-template-columns:repeat(3,1fr)}.grid.two{grid-template-columns:repeat(2,1fr)}}
+  .card{background:var(--coal-3);border:1px solid var(--line);
+    border-top:4px solid var(--amber);padding:26px 24px}
+  .card .ico{width:44px;height:44px;margin-bottom:14px}
+  .card h3{font-size:1.3rem;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:.99rem}
+
+  blockquote{background:var(--coal-3);border:1px solid var(--line);
+    border-left:5px solid var(--amber);padding:28px 28px;
+    font-size:clamp(1.2rem,4vw,1.55rem);font-weight:700;line-height:1.35}
+  blockquote footer{margin-top:14px;font-size:.86rem;color:var(--muted);font-weight:400}
+
+  .placeholder{display:inline-block;background:rgba(240,165,30,.12);
+    border:1.5px dashed var(--amber);color:var(--saffron);
+    padding:2px 10px;font-size:.92rem;font-weight:700}
+  .note{font-size:.88rem;color:var(--muted);margin-top:12px}
+
+  .contact-card{background:linear-gradient(170deg,#2a2013,var(--coal-2));
+    border:1px solid var(--line);border-top:5px solid var(--amber);
+    padding:44px 30px;text-align:center}
+  .contact-card p{color:var(--muted);max-width:520px;margin:0 auto 8px}
+  .contact-card .big-phone{font-size:clamp(1.6rem,6vw,2.3rem);font-weight:800;margin:18px 0 26px}
+  .contact-card .big-phone a{color:var(--paper);text-decoration:none}
+  .contact-meta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px;font-size:.95rem}
+  .contact-meta div{background:rgba(240,165,30,.07);border:1px solid var(--line);padding:12px 18px}
+
+  footer.site{background:#0d0b09;color:var(--muted);padding:38px 20px;
+    text-align:center;font-size:.88rem;border-top:1px solid var(--line)}
+  footer.site .name{color:var(--paper);font-size:1.35rem;margin-bottom:8px;
+    font-family:'Arial Narrow','Liberation Sans Narrow',Arial,sans-serif;
+    text-transform:uppercase;letter-spacing:.05em;font-weight:800}
+  footer.site a{color:var(--saffron)}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">Demo-Entwurf — nicht die offizielle Website von Güney Döner Kebab</div>
+
+<header class="hero">
+  <!-- Döner spit mark (inline SVG, no external images) -->
+  <svg class="mark" viewBox="0 0 100 100" aria-hidden="true">
+    <rect x="48" y="4" width="4" height="92" fill="#c9b99c"/>
+    <path d="M50 12 L74 24 Q78 50 70 76 L50 90 L30 76 Q22 50 26 24 Z" fill="#d97c1e"/>
+    <path d="M50 12 L74 24 Q78 50 70 76 L50 90 Z" fill="#b85f14"/>
+    <path d="M30 38 Q50 46 70 38" fill="none" stroke="#f0a51e" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M31 54 Q50 62 69 54" fill="none" stroke="#f0a51e" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M35 69 Q50 76 65 69" fill="none" stroke="#ffc84d" stroke-width="3.4" stroke-linecap="round"/>
+  </svg>
+  <p class="kicker">Döner Kebab &amp; Pizza · Freiburg Altstadt</p>
+  <h1>Güney<br><span class="amber">Döner Kebab</span></h1>
+  <p class="sub">Türkischer Imbiss in der Bismarckallee — frisches Fleisch,
+     hausgemachtes Fladenbrot und Pizza, täglich frisch.</p>
+  <div class="rating">
+    <span class="stars">★★★★★</span>
+    <span><strong>4,8</strong> · 390+ Bewertungen auf Google</span>
+  </div>
+  <div>
+    <a class="btn" href="tel:+497618817272">Anrufen: 0761 8817272</a>
+    <a class="btn btn-ghost" href="#besuch">So finden Sie uns</a>
+  </div>
+  <p class="addr">Bismarckallee 5 · 79098 Freiburg im Breisgau</p>
+</header>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Frisch gemacht</p>
+    <div class="rule"></div>
+    <h2>Was unsere Gäste schätzen</h2>
+    <p class="lead">In den Bewertungen unserer Gäste tauchen immer wieder
+      dieselben Themen auf: frische Zutaten, gutes Fleisch — und unser
+      hausgemachtes Fladenbrot.</p>
+    <div class="grid">
+      <div class="card">
+        <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6 L38 14 Q41 28 35 40 L24 46 L13 40 Q7 28 10 14 Z" fill="#d97c1e"/><path d="M13 22 Q24 27 35 22" fill="none" stroke="#ffc84d" stroke-width="2.6" stroke-linecap="round"/><path d="M14 31 Q24 36 34 31" fill="none" stroke="#ffc84d" stroke-width="2.6" stroke-linecap="round"/></svg>
+        <h3>Gutes Fleisch</h3>
+        <p>Der Döner vom Spieß ist das Herzstück — und genau dafür
+           kommen unsere Gäste immer wieder.</p>
+      </div>
+      <div class="card">
+        <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="27" rx="17" ry="12" fill="#f0a51e"/><ellipse cx="24" cy="24" rx="17" ry="12" fill="#ffc84d"/><circle cx="17" cy="21" r="1.8" fill="#d97c1e"/><circle cx="27" cy="18" r="1.8" fill="#d97c1e"/><circle cx="31" cy="26" r="1.8" fill="#d97c1e"/></svg>
+        <h3>Hausgemachtes Fladenbrot</h3>
+        <p>Unser Fladenbrot machen wir selbst — das schmeckt man bei
+           jedem Bissen.</p>
+      </div>
+      <div class="card">
+        <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18" fill="#f0a51e"/><circle cx="24" cy="24" r="14" fill="#ffc84d"/><circle cx="18" cy="19" r="3.4" fill="#b85f14"/><circle cx="30" cy="22" r="3.4" fill="#b85f14"/><circle cx="23" cy="31" r="3.4" fill="#b85f14"/></svg>
+        <h3>Auch Pizza</h3>
+        <p>Neben Döner Kebab gibt es bei uns auch Pizza — täglich
+           frisch und lecker.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <p class="eyebrow">Unser Wort</p>
+    <div class="rule"></div>
+    <h2>Täglich frisch und lecker</h2>
+    <blockquote>
+      „Güney döner kebap und Pizza täglich frisch und lecker“
+      <footer>— so beschreiben wir uns selbst auf unserer Facebook-Seite</footer>
+    </blockquote>
+    <p class="lead" style="margin-top:24px">Genau dafür stehen wir in der
+      Freiburger Altstadt: ehrlicher Imbiss, frisch zubereitet, ohne
+      Schnörkel — und mit Bewertungen, die für sich sprechen.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Angebot</p>
+    <div class="rule"></div>
+    <h2>Döner Kebab &amp; Pizza</h2>
+    <p class="lead">Ob Döner im hausgemachten Fladenbrot oder eine frische
+      Pizza: Bei uns in der Bismarckallee bekommen Sie beides — mitten in
+      der Altstadt, schnell und unkompliziert.</p>
+    <p class="lead">Fragen zum Angebot? Rufen Sie einfach kurz an.</p>
+    <p style="margin-top:26px"><a class="btn" href="tel:+497618817272">Anrufen: 0761 8817272</a></p>
+    <p class="note">Alle Gerichte und Preise:
+      <span class="placeholder">[Speisekarte / Preise]</span></p>
+  </div>
+</section>
+
+<section class="alt" id="besuch">
+  <div class="wrap">
+    <div class="contact-card">
+      <p class="eyebrow">Besuch &amp; Kontakt</p>
+      <h2>Mitten in der Altstadt</h2>
+      <p>Bismarckallee 5, 79098 Freiburg im Breisgau — mitten in der
+         Altstadt.</p>
+      <p class="big-phone"><a href="tel:+497618817272">0761 8817272</a></p>
+      <a class="btn" href="tel:+497618817272">Jetzt anrufen</a>
+      <div class="contact-meta">
+        <div>Öffnungszeiten<br><span class="placeholder">[Öffnungszeiten]</span></div>
+        <div>E-Mail<br><span class="placeholder">[E-Mail-Adresse]</span></div>
+        <div>Fotos<br><span class="placeholder">[Fotos vom Lokal]</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <p class="name">Güney Döner Kebab</p>
+  <p>Bismarckallee 5 · 79098 Freiburg im Breisgau · <a href="tel:+497618817272">0761 8817272</a></p>
+  <p style="margin-top:14px"><span class="placeholder">[Impressum]</span>
+     &nbsp;<span class="placeholder">[Datenschutz]</span></p>
+  <p style="margin-top:14px">Demo-Entwurf — nicht die offizielle Website von Güney Döner Kebab.</p>
+</footer>
+
+</body>
+</html>

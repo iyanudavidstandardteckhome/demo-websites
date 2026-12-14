@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Balkan Grill Pristhine Freiburg — Ćevapčići &amp; Pljeskavica (Demo-Entwurf)</title>
+<meta name="description" content="Demo-Entwurf: Balkan Grill Pristhine in Freiburg-Haslach. 5,0 Sterne, 66 Bewertungen. Markgrafenstr. 4A, 79115 Freiburg.">
+<style>
+  :root{
+    --plum:#3d1226; --plum-2:#571b36; --bordeaux:#7a2440;
+    --wood:#8a5a33; --wood-dark:#5f3c20; --ember:#e08a2e; --ember-soft:#f2b25c;
+    --cream:#faf1e3; --cream-2:#f3e4cb; --card:#fffaf0;
+    --ink:#2e1a12; --muted:#71594a; --line:#e3cda8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);background:var(--cream);line-height:1.6}
+  h1,h2,h3{line-height:1.12;font-weight:800;text-transform:uppercase;letter-spacing:.02em}
+  a{color:var(--bordeaux)}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+
+  /* Demo notice */
+  .demo-bar{background:#1d0a14;color:#f0dcc0;text-align:center;
+    font-size:.82rem;letter-spacing:.04em;padding:9px 16px}
+  .demo-bar strong{color:var(--ember-soft)}
+
+  /* Hero — left-aligned, wood-plank + plum, rating medallion */
+  .hero{position:relative;overflow:hidden;color:#fff;
+    padding:64px 0 72px;
+    background:
+      radial-gradient(ellipse 65% 55% at 88% 8%, rgba(224,138,46,.38), transparent 62%),
+      radial-gradient(ellipse 55% 45% at 4% 105%, rgba(122,36,64,.55), transparent 60%),
+      repeating-linear-gradient(90deg, rgba(255,255,255,.028) 0 2px, transparent 2px 92px),
+      linear-gradient(155deg,var(--plum-2) 0%, var(--plum) 58%, #270b19 100%)}
+  .hero-grid{display:grid;gap:36px;align-items:center}
+  @media(min-width:820px){.hero-grid{grid-template-columns:1.55fr .85fr}}
+  .kicker{text-transform:uppercase;letter-spacing:.34em;font-size:.76rem;
+    font-weight:700;color:var(--ember-soft);margin-bottom:16px}
+  .hero h1{font-size:clamp(2.3rem,8vw,4rem)}
+  .hero h1 .accent{color:var(--ember-soft)}
+  .hero .sub{font-size:clamp(1.02rem,3.2vw,1.25rem);color:#f6e3cd;
+    margin:18px 0 30px;max-width:540px}
+  .btn{display:inline-block;background:var(--ember);color:#33180a;text-decoration:none;
+    font-weight:800;font-size:1.05rem;padding:16px 32px;border-radius:12px;
+    box-shadow:0 10px 26px rgba(0,0,0,.4);transition:transform .15s ease, box-shadow .15s ease}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(0,0,0,.45)}
+  .btn-ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6);
+    box-shadow:none;margin-left:10px}
+  .hero .addr{margin-top:24px;color:#e8cdb0;font-size:.95rem}
+  @media(max-width:560px){.btn{display:block;text-align:center;margin:0 auto 12px;max-width:360px}
+    .btn-ghost{margin-left:auto}}
+
+  /* Rating medallion */
+  .medallion{justify-self:center;text-align:center;width:min(270px,80vw);
+    aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;gap:2px;padding:28px;
+    background:radial-gradient(circle at 50% 32%, #6d2140, var(--plum) 72%);
+    border:3px solid var(--ember);
+    box-shadow:0 0 0 8px rgba(224,138,46,.16), 0 22px 44px rgba(0,0,0,.45)}
+  .medallion .flame{width:40px;height:40px;margin-bottom:4px}
+  .medallion .score{font-size:3.1rem;font-weight:800;line-height:1;color:#fff}
+  .medallion .stars{color:var(--ember-soft);letter-spacing:.22em;font-size:1.15rem}
+  .medallion .count{color:#f6e3cd;font-size:.95rem}
+  .medallion .perfect{text-transform:uppercase;letter-spacing:.24em;
+    font-size:.68rem;font-weight:700;color:var(--ember-soft);margin-top:6px}
+
+  /* Wood divider */
+  .woodline{height:14px;
+    background:repeating-linear-gradient(90deg,
+      var(--wood) 0 118px, var(--wood-dark) 118px 122px),
+      linear-gradient(var(--wood),var(--wood-dark))}
+
+  /* Sections */
+  section{padding:64px 0}
+  section.alt{background:var(--cream-2)}
+  .eyebrow{text-transform:uppercase;letter-spacing:.3em;font-size:.74rem;
+    color:var(--bordeaux);font-weight:800;margin-bottom:12px}
+  h2{font-size:clamp(1.55rem,5vw,2.2rem);margin-bottom:18px}
+  .lead{font-size:1.12rem;color:var(--muted);max-width:700px}
+  .lead + .lead{margin-top:14px}
+  .lead strong{color:var(--ink)}
+
+  .grid{display:grid;gap:18px;margin-top:34px}
+  @media(min-width:720px){.grid{grid-template-columns:repeat(3,1fr)}
+    .grid.two{grid-template-columns:repeat(2,1fr)}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:28px 24px;box-shadow:0 4px 18px rgba(80,40,15,.07);
+    border-top:5px solid var(--wood)}
+  .card .ico{width:46px;height:46px;margin-bottom:14px}
+  .card h3{font-size:1.12rem;margin-bottom:8px;text-transform:none;letter-spacing:0}
+  .card p{color:var(--muted);font-size:.99rem}
+
+  /* Rating proof strip */
+  .proof{background:linear-gradient(155deg,var(--plum-2),var(--plum));
+    color:#fff;border-radius:18px;padding:40px 28px;text-align:center}
+  .proof h2{color:#fff}
+  .proof .stats{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:28px}
+  .proof .stat{background:rgba(255,255,255,.09);border:1px solid rgba(242,178,92,.45);
+    border-radius:14px;padding:20px 26px;min-width:170px}
+  .proof .stat b{display:block;font-size:2rem;line-height:1.1;color:var(--ember-soft)}
+  .proof .stat span{font-size:.9rem;color:#f6e3cd}
+  .proof .note{color:#e8cdb0}
+
+  .placeholder{display:inline-block;background:#fff3d6;border:1.5px dashed var(--ember);
+    color:#7a4a10;border-radius:8px;padding:2px 10px;font-size:.92rem;font-weight:600}
+  .note{font-size:.88rem;color:var(--muted);margin-top:14px}
+
+  /* Contact */
+  .contact-card{background:linear-gradient(160deg,var(--bordeaux),var(--plum));
+    color:#fff;border-radius:18px;padding:42px 30px;text-align:center}
+  .contact-card h2{color:#fff}
+  .contact-card p{color:#f6e3cd;max-width:520px;margin:0 auto 8px}
+  .contact-card .big-phone{font-size:clamp(1.5rem,6vw,2.2rem);font-weight:800;margin:18px 0 26px}
+  .contact-card .big-phone a{color:#fff;text-decoration:none}
+  .contact-meta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:28px;font-size:.95rem}
+  .contact-meta div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);
+    border-radius:12px;padding:12px 18px}
+
+  footer.site{background:#1d0a14;color:#cdb096;padding:38px 20px;text-align:center;font-size:.88rem}
+  footer.site .name{color:#fff;font-size:1.15rem;font-weight:800;
+    text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+  footer.site a{color:var(--ember-soft)}
+</style>
+</head>
+<body>
+
+<div class="demo-bar"><strong>Demo-Entwurf</strong> — nicht die offizielle Website des Balkan Grill Pristhine</div>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker">Balkan Grill · Freiburg-Haslach</p>
+      <h1>Balkan Grill <span class="accent">Pristhine</span></h1>
+      <p class="sub">Ćevapčići und Pljeskavica, frisch vom Grill — der
+         Geheimtipp in Haslach, den unsere Gäste mit der vollen Punktzahl
+         bewerten.</p>
+      <div>
+        <a class="btn" href="tel:+491732541792">Anrufen: 0173 2541792</a>
+        <a class="btn btn-ghost" href="#besuch">So finden Sie uns</a>
+      </div>
+      <p class="addr">Markgrafenstr. 4A · 79115 Freiburg im Breisgau</p>
+    </div>
+    <div class="medallion" aria-label="Bewertung: 5,0 Sterne, 66 Bewertungen">
+      <!-- Flame mark (inline SVG, no external images) -->
+      <svg class="flame" viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M24 3 C27 12 36 17 36 28 a12 12 0 1 1 -24 0 C12 19 19 14 21 8 C22.5 12 24 13.5 25.5 14 C24.8 10 24.2 6.5 24 3Z" fill="#e08a2e"/>
+        <path d="M24 20 C26.5 24.5 30 26.5 30 31 a6 6 0 1 1 -12 0 C18 26.5 21.5 24.5 24 20Z" fill="#f2b25c"/>
+      </svg>
+      <span class="score">5,0</span>
+      <span class="stars">★★★★★</span>
+      <span class="count">66 Bewertungen</span>
+      <span class="perfect">Volle Punktzahl</span>
+    </div>
+  </div>
+</header>
+<div class="woodline" aria-hidden="true"></div>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Ein echter Geheimtipp</p>
+    <h2>Den man weiterempfiehlt</h2>
+    <p class="lead">Gäste nennen uns einen <strong>echten Geheimtipp</strong> —
+      und das meinen sie als Kompliment: Wer uns einmal gefunden hat, kommt
+      wieder und bringt andere mit.</p>
+    <p class="lead">Gelobt wird vor allem, was vom Grill kommt:
+      <strong>Ćevapčići und Pljeskavica, sehr lecker und frisch
+      zubereitet.</strong> Genau dafür stehen wir in der Markgrafenstraße
+      in Haslach.</p>
+    <div class="grid">
+      <div class="card">
+        <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#f3e4cb"/><path d="M24 9 C26.5 16 33 19.5 33 27.5 a9 9 0 1 1 -18 0 C15 20.5 20 17 21.5 13 C22.6 16 23.7 17.2 24.9 17.8 C24.4 14.8 24.1 11.8 24 9Z" fill="#7a2440"/></svg>
+        <h3>Frisch vom Grill</h3>
+        <p>Unsere Spezialitäten werden frisch zubereitet — das ist es,
+           was Gäste in ihren Bewertungen immer wieder hervorheben.</p>
+      </div>
+      <div class="card">
+        <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#f3e4cb"/><path d="M24 11 l3.8 7.9 8.7 1.2 -6.3 6.1 1.5 8.6 L24 30.7 l-7.7 4.1 1.5-8.6 -6.3-6.1 8.7-1.2Z" fill="#e08a2e"/></svg>
+        <h3>5,0 ★ · 66 Bewertungen</h3>
+        <p>Die volle Punktzahl im Durchschnitt — 97&nbsp;% unserer
+           Bewertungen sind Fünf-Sterne-Bewertungen.</p>
+      </div>
+      <div class="card">
+        <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#f3e4cb"/><path d="M24 38 C15 30 13.5 24.5 13.5 19.5 a10.5 10.5 0 1 1 21 0 C34.5 24.5 33 30 24 38Z" fill="#8a5a33"/><circle cx="24" cy="19.5" r="4" fill="#faf1e3"/></svg>
+        <h3>Mitten in Haslach</h3>
+        <p>Markgrafenstr. 4A, 79115 Freiburg — einfach anrufen unter
+           <a href="tel:+491732541792">0173 2541792</a> oder vorbeikommen.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <p class="eyebrow">Unsere Spezialitäten</p>
+    <h2>Vom Grill, wie es sein soll</h2>
+    <p class="lead">Zwei Klassiker, für die unsere Gäste uns besonders
+      loben — mehr braucht ein guter Grill nicht zu versprechen.</p>
+    <div class="grid two">
+      <div class="card">
+        <!-- Skewer mark (inline SVG) -->
+        <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#f3e4cb"/><path d="M10 38 L38 10" stroke="#8a5a33" stroke-width="2.6" stroke-linecap="round"/><rect x="15" y="24" width="9" height="7" rx="3" fill="#7a2440" transform="rotate(-45 19.5 27.5)"/><rect x="22" y="17" width="9" height="7" rx="3" fill="#a83a57" transform="rotate(-45 26.5 20.5)"/><rect x="29" y="10" width="9" height="7" rx="3" fill="#7a2440" transform="rotate(-45 33.5 13.5)"/></svg>
+        <h3>Ćevapčići</h3>
+        <p>Von Gästen als sehr lecker und frisch zubereitet gelobt —
+           der Klassiker vom Balkan-Grill.</p>
+      </div>
+      <div class="card">
+        <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#f3e4cb"/><ellipse cx="24" cy="26" rx="13" ry="8" fill="#7a2440"/><path d="M14 23 q5 -3.5 10 0 q5 3.5 10 0" fill="none" stroke="#f2b25c" stroke-width="2.4" stroke-linecap="round"/><path d="M15 29 q4.5 -3 9 0 q4.5 3 9 0" fill="none" stroke="#f2b25c" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <h3>Pljeskavica</h3>
+        <p>Ebenfalls ein Gäste-Favorit: frisch gegrillt und in den
+           Bewertungen immer wieder besonders erwähnt.</p>
+      </div>
+    </div>
+    <p class="note">Die vollständige Speisekarte mit allen Gerichten und Preisen:
+      <span class="placeholder">[Speisekarte / Preise]</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="proof">
+      <p class="eyebrow" style="color:#f2b25c">Das sagen die Zahlen</p>
+      <h2>Volle Punktzahl von unseren Gästen</h2>
+      <div class="stats">
+        <div class="stat"><b>5,0 ★</b><span>Durchschnittsbewertung</span></div>
+        <div class="stat"><b>66</b><span>Bewertungen</span></div>
+        <div class="stat"><b>97&nbsp;%</b><span>Fünf-Sterne-Bewertungen</span></div>
+      </div>
+      <p class="note">Ein Geheimtipp bleibt nur so lange geheim, bis ihn
+         jemand weitererzählt — danke an alle, die uns bewertet haben.</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="besuch">
+  <div class="wrap">
+    <div class="contact-card">
+      <p class="eyebrow" style="color:#f2b25c">Besuch &amp; Kontakt</p>
+      <h2>In Haslach zu Hause</h2>
+      <p>Markgrafenstr. 4A, 79115 Freiburg im Breisgau — rufen Sie uns
+         einfach an, wir freuen uns auf Sie.</p>
+      <p class="big-phone"><a href="tel:+491732541792">0173 2541792</a></p>
+      <a class="btn" href="tel:+491732541792">Jetzt anrufen</a>
+      <div class="contact-meta">
+        <div>Öffnungszeiten<br><span class="placeholder">[Öffnungszeiten]</span></div>
+        <div>E-Mail<br><span class="placeholder">[E-Mail-Adresse]</span></div>
+        <div>Fotos<br><span class="placeholder">[Fotos vom Lokal]</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <p class="name">Balkan Grill Pristhine</p>
+  <p>Markgrafenstr. 4A · 79115 Freiburg im Breisgau · <a href="tel:+491732541792">0173 2541792</a></p>
+  <p style="margin-top:14px"><span class="placeholder">[Impressum]</span>
+     &nbsp;<span class="placeholder">[Datenschutz]</span>
+     &nbsp;<span class="placeholder">[Namensschreibweise bestätigen]</span></p>
+  <p style="margin-top:14px">Demo-Entwurf — nicht die offizielle Website des Balkan Grill Pristhine.</p>
+</footer>
+
+</body>
+</html>

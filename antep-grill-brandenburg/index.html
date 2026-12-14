@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antep Grill — Brandenburg an der Havel | Döner, Currywurst, Schnitzel</title>
+<meta name="description" content="Antep Grill in Brandenburg an der Havel: Döner, Currywurst, Schnitzel, Burger und mehr. Halal, auch vegetarisch. Werner-Seelenbinder-Straße 51.">
+<style>
+  :root{
+    --coal:#17130f; --coal2:#221b14; --red:#c62f1d; --red-dark:#9c2113;
+    --saffron:#f2a81d; --cream:#faf3e7; --cream2:#f3e7d3; --ink:#2a211a;
+    --muted:#7a6a58;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--cream);line-height:1.55}
+  .sans{font-family:'Helvetica Neue',Arial,sans-serif}
+  .demo-bar{background:var(--saffron);color:#3a2703;text-align:center;
+    font-family:'Helvetica Neue',Arial,sans-serif;font-size:.85rem;font-weight:700;
+    padding:.55rem 1rem;letter-spacing:.02em}
+  header{background:radial-gradient(ellipse at 50% -20%,#4a2c17 0%,var(--coal) 62%);
+    color:var(--cream);text-align:center;padding:3.2rem 1.25rem 2.6rem}
+  .flame{width:54px;height:72px;margin:0 auto .6rem;display:block}
+  .kicker{font-family:'Helvetica Neue',Arial,sans-serif;letter-spacing:.32em;
+    text-transform:uppercase;font-size:.72rem;color:var(--saffron);font-weight:700}
+  h1{font-size:clamp(2.6rem,9vw,4.4rem);line-height:1.02;font-weight:900;
+    letter-spacing:.01em;margin:.35rem 0 .4rem;text-transform:uppercase}
+  h1 .grill{color:var(--red);-webkit-text-stroke:1px #e0563f}
+  .tagline{font-style:italic;font-size:clamp(1.05rem,3.4vw,1.3rem);color:var(--cream2)}
+  .proof{display:inline-flex;align-items:center;gap:.5rem;margin:1.4rem auto 0;
+    background:rgba(250,243,231,.08);border:1px solid rgba(242,168,29,.55);
+    border-radius:999px;padding:.5rem 1.1rem;
+    font-family:'Helvetica Neue',Arial,sans-serif;font-size:.95rem}
+  .proof .stars{color:var(--saffron);letter-spacing:.15em}
+  .call-btn{display:inline-block;margin-top:1.5rem;background:var(--red);
+    color:#fff;text-decoration:none;font-family:'Helvetica Neue',Arial,sans-serif;
+    font-weight:800;font-size:1.1rem;padding:.95rem 2.1rem;border-radius:999px;
+    box-shadow:0 6px 22px rgba(198,47,29,.45)}
+  .call-btn:active{background:var(--red-dark)}
+  .hero-meta{margin-top:1rem;font-family:'Helvetica Neue',Arial,sans-serif;
+    font-size:.9rem;color:#cdbca4}
+  section{max-width:880px;margin:0 auto;padding:2.6rem 1.25rem}
+  h2{font-size:clamp(1.7rem,5.5vw,2.3rem);text-transform:uppercase;letter-spacing:.02em;
+    margin-bottom:.4rem}
+  h2::after{content:"";display:block;width:64px;height:4px;background:var(--red);
+    border-radius:2px;margin-top:.55rem}
+  .lead{font-size:1.08rem;color:#4c3f31;max-width:42rem}
+  .badges{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.2rem}
+  .badge{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:.85rem;
+    background:var(--coal);color:var(--saffron);border-radius:999px;padding:.42rem .95rem}
+  .badge.alt{background:transparent;color:var(--red-dark);border:2px solid var(--red)}
+  .menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:1rem;margin-top:1.6rem}
+  .card{background:#fff;border:1px solid #ead9bd;border-top:5px solid var(--red);
+    border-radius:12px;padding:1.25rem 1.2rem;box-shadow:0 3px 12px rgba(60,40,15,.07)}
+  .card .icon{width:40px;height:40px;margin-bottom:.55rem}
+  .card h3{font-size:1.25rem;margin-bottom:.3rem}
+  .card p{font-size:.97rem;color:#57493a}
+  .card .price{margin-top:.7rem;font-family:'Helvetica Neue',Arial,sans-serif;
+    font-size:.85rem;color:var(--muted);font-style:italic}
+  .dark{background:var(--coal);color:var(--cream)}
+  .dark .lead{color:#d8c8ae}
+  .dark h2::after{background:var(--saffron)}
+  .hours{width:100%;border-collapse:collapse;margin-top:1.4rem;
+    font-family:'Helvetica Neue',Arial,sans-serif;font-size:1rem}
+  .hours td{padding:.65rem .4rem;border-bottom:1px solid rgba(250,243,231,.16)}
+  .hours td:last-child{text-align:right;font-weight:700;color:var(--saffron)}
+  .note{margin-top:1.2rem;background:rgba(242,168,29,.12);
+    border:1px dashed rgba(242,168,29,.6);border-radius:10px;padding:.9rem 1.1rem;
+    font-family:'Helvetica Neue',Arial,sans-serif;font-size:.95rem}
+  .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:1rem;margin-top:1.6rem}
+  .contact-card{background:#fff;border:1px solid #ead9bd;border-radius:12px;padding:1.25rem}
+  .contact-card h3{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.8rem;
+    letter-spacing:.22em;text-transform:uppercase;color:var(--red-dark);margin-bottom:.5rem}
+  .contact-card a{color:var(--ink);font-weight:700;text-decoration:none;
+    border-bottom:2px solid var(--saffron)}
+  .placeholder{color:var(--muted);font-style:italic;font-size:.92rem}
+  footer{background:var(--coal2);color:#b7a58c;text-align:center;
+    padding:2rem 1.25rem 2.4rem;font-family:'Helvetica Neue',Arial,sans-serif;font-size:.88rem}
+  footer .demo-note{color:var(--saffron);font-weight:700;margin-bottom:.6rem}
+  footer a{color:#b7a58c}
+  .sticky-call{position:fixed;left:0;right:0;bottom:0;background:var(--red);
+    color:#fff;text-align:center;text-decoration:none;font-weight:800;
+    font-family:'Helvetica Neue',Arial,sans-serif;font-size:1.05rem;padding:1rem;
+    box-shadow:0 -4px 18px rgba(0,0,0,.25)}
+  @media(min-width:720px){.sticky-call{display:none}}
+  body{padding-bottom:3.6rem}
+  @media(min-width:720px){body{padding-bottom:0}}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">Demo-Entwurf — dies ist nicht die offizielle Website des Antep Grill.</div>
+
+<header>
+  <svg class="flame" viewBox="0 0 54 72" aria-hidden="true">
+    <path d="M27 2 C30 16 46 24 46 44 a19 19 0 1 1 -38 0 C8 30 18 24 20 12 c3 6 6 8 8 9 C27 14 26 8 27 2 Z" fill="#c62f1d"/>
+    <path d="M27 30 c3 7 10 10 10 19 a10 10 0 1 1 -20 0 c0-7 6-10 8-16 1 3 2 4 3 5 0-3 0-6-1-8 Z" fill="#f2a81d"/>
+  </svg>
+  <p class="kicker">Türkischer Grill · Brandenburg an der Havel</p>
+  <h1>Antep <span class="grill">Grill</span></h1>
+  <p class="tagline">Frisch vom Grill — Döner, Currywurst, Schnitzel &amp; Burger</p>
+  <div class="proof"><span class="stars">★★★★★</span><span><strong>5,0</strong> bei 224 Google-Bewertungen</span></div>
+  <br>
+  <a class="call-btn" href="tel:+491732465161">☎ Jetzt anrufen: 0173 2465161</a>
+  <p class="hero-meta">Werner-Seelenbinder-Straße 51 · 14770 Brandenburg an der Havel</p>
+</header>
+
+<section>
+  <h2>Frisch vom Grill, wie in Antep</h2>
+  <p class="lead">Der Antep Grill steht für türkische Grillküche mitten in
+  Brandenburg an der Havel — vom Döner über Currywurst und Schnitzel bis
+  zum Burger. Alles frisch zubereitet, dazu knackige Salate, Pommes und
+  ein guter Kaffee oder Tee. <span class="placeholder">[Fotos und
+  Begrüßungstext des Inhabers folgen hier.]</span></p>
+  <div class="badges">
+    <span class="badge">Halal</span>
+    <span class="badge">Auch vegetarisch</span>
+    <span class="badge alt">5,0 ★ bei Google</span>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <h2>Von der Karte</h2>
+  <p class="lead">Unsere Klassiker — die vollständige Speisekarte mit
+  Preisen folgt in Kürze.</p>
+  <div class="menu-grid">
+    <div class="card">
+      <svg class="icon" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 L33 13 a17 13 0 0 1 -26 0 Z" fill="#c62f1d"/><rect x="17" y="24" width="6" height="12" rx="2" fill="#7a6a58"/></svg>
+      <h3>Döner</h3>
+      <p>Der Klassiker vom Spieß — im Fladenbrot, mit frischem Salat und
+      Sauce nach Wahl.</p>
+      <p class="price">Preise folgen [Platzhalter]</p>
+    </div>
+    <div class="card">
+      <svg class="icon" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 26 q14 -16 28 0 q-14 7 -28 0 Z" fill="#c62f1d"/><path d="M10 22 q10 -9 20 0" stroke="#f2a81d" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+      <h3>Currywurst</h3>
+      <p>Mit würziger Currysauce — auf Wunsch mit Pommes frites.</p>
+      <p class="price">Preise folgen [Platzhalter]</p>
+    </div>
+    <div class="card">
+      <svg class="icon" viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="21" rx="15" ry="11" fill="#f2a81d"/><ellipse cx="20" cy="20" rx="11" ry="7.5" fill="#e08a12"/></svg>
+      <h3>Schnitzel</h3>
+      <p>Goldbraun paniert und frisch gebraten, mit Beilage nach Wahl.</p>
+      <p class="price">Preise folgen [Platzhalter]</p>
+    </div>
+    <div class="card">
+      <svg class="icon" viewBox="0 0 40 40" aria-hidden="true"><path d="M5 16 a15 9 0 0 1 30 0 Z" fill="#f2a81d"/><rect x="5" y="18" width="30" height="4" rx="2" fill="#5d8a3c"/><rect x="5" y="24" width="30" height="5" rx="2.5" fill="#8a4b21"/><path d="M5 31 h30 a15 6 0 0 1 -30 0 Z" fill="#f2a81d"/></svg>
+      <h3>Burger</h3>
+      <p>Saftig gegrillt, frisch belegt — für den großen und kleinen Hunger.</p>
+      <p class="price">Preise folgen [Platzhalter]</p>
+    </div>
+    <div class="card">
+      <svg class="icon" viewBox="0 0 40 40" aria-hidden="true"><path d="M9 14 h22 l-3 20 a3 3 0 0 1 -3 2 H15 a3 3 0 0 1 -3 -2 Z" fill="#c62f1d"/><rect x="13" y="4" width="4" height="14" rx="2" fill="#f2a81d"/><rect x="19" y="2" width="4" height="16" rx="2" fill="#f2a81d"/><rect x="25" y="5" width="4" height="13" rx="2" fill="#f2a81d"/></svg>
+      <h3>Pommes &amp; Salate</h3>
+      <p>Knusprige Pommes frites und frische Salate als Beilage oder
+      leichtes Hauptgericht.</p>
+      <p class="price">Preise folgen [Platzhalter]</p>
+    </div>
+    <div class="card">
+      <svg class="icon" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 14 h22 v10 a8 8 0 0 1 -8 8 h-6 a8 8 0 0 1 -8 -8 Z" fill="#221b14"/><path d="M29 17 h3 a5 5 0 0 1 0 10 h-3" fill="none" stroke="#221b14" stroke-width="3"/><path d="M13 10 q2 -3 0 -6 M20 10 q2 -3 0 -6" stroke="#c62f1d" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+      <h3>Kaffee &amp; Tee</h3>
+      <p>Zum Abschluss oder zwischendurch: frisch gebrühter Kaffee und Tee.</p>
+      <p class="price">Preise folgen [Platzhalter]</p>
+    </div>
+  </div>
+</section>
+
+<div class="dark">
+  <section>
+    <h2>Öffnungszeiten</h2>
+    <p class="lead">Fast jeden Tag für Sie da — morgens bis abends.</p>
+    <table class="hours">
+      <tr><td>Montag – Samstag</td><td>08:00 – 21:00 Uhr</td></tr>
+      <tr><td>Sonntag</td><td>10:00 – 21:00 Uhr</td></tr>
+    </table>
+    <p class="note">Bitte beachten: Bei uns ist <strong>Barzahlung</strong>
+    angesagt. <span class="placeholder">[Abholung / Lieferung — Details
+    folgen.]</span></p>
+  </section>
+</div>
+
+<section>
+  <h2>So finden Sie uns</h2>
+  <div class="contact-grid">
+    <div class="contact-card">
+      <h3>Adresse</h3>
+      <p>Antep Grill<br>Werner-Seelenbinder-Straße 51<br>
+      14770 Brandenburg an der Havel</p>
+    </div>
+    <div class="contact-card">
+      <h3>Telefon</h3>
+      <p><a href="tel:+491732465161">0173 2465161</a><br>
+      <span class="placeholder">Einfach antippen und anrufen.</span></p>
+    </div>
+    <div class="contact-card">
+      <h3>E-Mail</h3>
+      <p><a href="mailto:yusufsevinc590@gmail.com">yusufsevinc590@gmail.com</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p class="demo-note">Demo-Entwurf — nicht die offizielle Website. Alle Angaben ohne Gewähr.</p>
+  <p>Antep Grill · Werner-Seelenbinder-Straße 51 · 14770 Brandenburg an der Havel</p>
+  <p style="margin-top:.5rem"><a href="#">Impressum</a> · <a href="#">Datenschutz</a>
+  <span class="placeholder">[Platzhalter]</span></p>
+</footer>
+
+<a class="sticky-call" href="tel:+491732465161">☎ 0173 2465161 anrufen</a>
+
+</body>
+</html>

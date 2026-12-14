@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurant Parthenon Eutin — Griechische Küche</title>
+<style>
+  :root{
+    --blue:#0b4f8a; --blue-dark:#073a66; --sky:#e8f2fa; --sand:#f6efe3;
+    --gold:#c9a227; --ink:#1d2a36; --muted:#5a6b7a; --white:#ffffff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--sand);line-height:1.6}
+  .demo-notice{background:var(--gold);color:#2b2103;text-align:center;padding:.55rem 1rem;font-family:Arial,Helvetica,sans-serif;font-size:.85rem;font-weight:bold;letter-spacing:.02em}
+  header{background:linear-gradient(160deg,var(--blue-dark),var(--blue));color:var(--white);text-align:center;padding:3rem 1.25rem 2.4rem}
+  .columns{display:flex;justify-content:center;gap:14px;margin-bottom:1.4rem}
+  .columns svg{width:26px;height:64px}
+  header h1{font-size:2.6rem;font-weight:normal;letter-spacing:.14em;text-transform:uppercase}
+  header .sub{font-style:italic;color:#cfe4f5;margin-top:.4rem;font-size:1.1rem}
+  .rating{display:inline-block;margin-top:1.1rem;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:.35rem 1.1rem;font-family:Arial,Helvetica,sans-serif;font-size:.92rem}
+  .rating .stars{color:#ffd75e;letter-spacing:.15em}
+  .call-btn{display:inline-block;margin-top:1.4rem;background:var(--gold);color:#2b2103;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-weight:bold;padding:.85rem 2rem;border-radius:999px;font-size:1.05rem}
+  .call-btn:hover{background:#dcb73a}
+  main{max-width:880px;margin:0 auto;padding:2.4rem 1.25rem 1rem}
+  section{background:var(--white);border-radius:14px;padding:1.9rem 2rem;margin-bottom:1.6rem;box-shadow:0 2px 10px rgba(7,58,102,.08)}
+  h2{color:var(--blue-dark);font-size:1.5rem;font-weight:normal;letter-spacing:.06em;text-transform:uppercase;border-bottom:2px solid var(--sky);padding-bottom:.55rem;margin-bottom:1rem}
+  .tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+  .tag{background:var(--sky);color:var(--blue-dark);border-radius:999px;padding:.28rem .9rem;font-family:Arial,Helvetica,sans-serif;font-size:.88rem}
+  .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.7rem 1.6rem;font-family:Arial,Helvetica,sans-serif;font-size:.98rem}
+  .services li{list-style:none;padding-left:1.5rem;position:relative}
+  .services li::before{content:"✓";position:absolute;left:0;color:var(--blue);font-weight:bold}
+  .placeholder{border:2px dashed var(--gold);background:#fdf8ea;border-radius:10px;padding:1rem 1.2rem;font-family:Arial,Helvetica,sans-serif;font-size:.95rem;color:#6b5a14}
+  .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+  .contact-grid h3{font-family:Arial,Helvetica,sans-serif;font-size:.82rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:.35rem}
+  .contact-grid a{color:var(--blue);text-decoration:none;font-weight:bold}
+  footer{background:var(--blue-dark);color:#cfe4f5;text-align:center;padding:1.8rem 1.25rem;font-family:Arial,Helvetica,sans-serif;font-size:.9rem}
+  footer .demo-foot{color:#ffd75e;font-weight:bold;margin-bottom:.5rem}
+  @media(max-width:560px){header h1{font-size:1.9rem}section{padding:1.4rem 1.2rem}}
+</style>
+</head>
+<body>
+<div class="demo-notice">Demo-Entwurf — nicht die offizielle Website</div>
+
+<header>
+  <div class="columns" aria-hidden="true">
+    <svg viewBox="0 0 26 64"><rect x="2" y="0" width="22" height="5" fill="#cfe4f5"/><rect x="5" y="8" width="4" height="44" fill="#ffffff"/><rect x="11" y="8" width="4" height="44" fill="#ffffff"/><rect x="17" y="8" width="4" height="44" fill="#ffffff"/><rect x="2" y="55" width="22" height="5" fill="#cfe4f5"/></svg>
+    <svg viewBox="0 0 26 64"><rect x="2" y="0" width="22" height="5" fill="#ffd75e"/><rect x="5" y="8" width="4" height="44" fill="#ffffff"/><rect x="11" y="8" width="4" height="44" fill="#ffffff"/><rect x="17" y="8" width="4" height="44" fill="#ffffff"/><rect x="2" y="55" width="22" height="5" fill="#ffd75e"/></svg>
+    <svg viewBox="0 0 26 64"><rect x="2" y="0" width="22" height="5" fill="#cfe4f5"/><rect x="5" y="8" width="4" height="44" fill="#ffffff"/><rect x="11" y="8" width="4" height="44" fill="#ffffff"/><rect x="17" y="8" width="4" height="44" fill="#ffffff"/><rect x="2" y="55" width="22" height="5" fill="#cfe4f5"/></svg>
+  </div>
+  <h1>Parthenon</h1>
+  <p class="sub">Griechisches Restaurant in Eutin</p>
+  <div class="rating"><span class="stars">★★★★★</span> 4,8 von 5 auf Google</div>
+  <br>
+  <a class="call-btn" href="tel:+4945218470503">☎ 04521 8470503 — Tisch reservieren</a>
+</header>
+
+<main>
+  <section>
+    <h2>Willkommen</h2>
+    <p>Im Restaurant Parthenon in der Lübecker Straße in Eutin genießen Sie griechische Küche — vom Gyros und Grillgerichten über Fisch bis zu frischen Salaten und Desserts. Ob gemütliches Abendessen, Essen zum Mitnehmen oder eine Feier mit der ganzen Familie: Bei uns sind Sie herzlich willkommen.</p>
+    <div class="tags">
+      <span class="tag">Gyros</span><span class="tag">Grill</span><span class="tag">Fisch</span>
+      <span class="tag">Schaschlik</span><span class="tag">Steak</span><span class="tag">Salat</span>
+      <span class="tag">Dessert &amp; Eis</span><span class="tag">Kaffee</span><span class="tag">Wein</span>
+      <span class="tag">Craft-Bier</span>
+    </div>
+    <p style="margin-top:1rem">Auch glutenfreie, halal, laktosefreie und vegane Optionen stehen zur Auswahl — sprechen Sie uns einfach an.</p>
+  </section>
+
+  <section>
+    <h2>Speisekarte</h2>
+    <div class="placeholder"><strong>Platzhalter:</strong> Hier erscheint Ihre vollständige Speisekarte mit allen Gerichten und Preisen — wird gemeinsam mit Ihnen eingetragen.</div>
+  </section>
+
+  <section>
+    <h2>Service</h2>
+    <ul class="services">
+      <li>Außenbereich</li>
+      <li>Parkplätze am Haus</li>
+      <li>Essen zum Mitnehmen</li>
+      <li>Lieferservice</li>
+      <li>Hochzeiten &amp; Feiern</li>
+      <li>Haustiere erlaubt</li>
+      <li>Barrierefrei</li>
+      <li>Online-Reservierung möglich</li>
+    </ul>
+    <p style="margin-top:1rem;font-family:Arial,Helvetica,sans-serif;font-size:.95rem;color:var(--muted)">Zahlung: Barzahlung, kontaktlos, MasterCard, VISA und EC-Karte.</p>
+  </section>
+
+  <section>
+    <h2>Öffnungszeiten</h2>
+    <div class="placeholder"><strong>Platzhalter:</strong> Ihre aktuellen Öffnungszeiten werden hier eingetragen — bitte kurz bestätigen, dann steht alles korrekt auf der Seite.</div>
+  </section>
+
+  <section>
+    <h2>Kontakt &amp; Anfahrt</h2>
+    <div class="contact-grid">
+      <div>
+        <h3>Adresse</h3>
+        <p>Restaurant Parthenon<br>Lübecker Straße 28<br>23701 Eutin</p>
+      </div>
+      <div>
+        <h3>Telefon</h3>
+        <p><a href="tel:+4945218470503">04521 8470503</a><br>Reservierungen gern telefonisch</p>
+      </div>
+      <div>
+        <h3>E-Mail</h3>
+        <p><a href="mailto:Abdialiqasem@gmail.com">Abdialiqasem@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p class="demo-foot">Demo-Entwurf — nicht die offizielle Website</p>
+  <p>Restaurant Parthenon · Lübecker Straße 28 · 23701 Eutin · <a href="tel:+4945218470503" style="color:#ffffff">04521 8470503</a></p>
+</footer>
+</body>
+</html>
